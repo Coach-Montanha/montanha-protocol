@@ -25,7 +25,7 @@ Todo o ecossistema opera sob a regra de blindagem estrita:
 Se você identificar qualquer vulnerabilidade de segurança, brecha de injeção ou dado sensível que tenha escapado em branches ou pull requests:
 
 1. **NÃO crie uma Issue pública**.
-2. Abra um relatório através do [GitHub Security Advisories](https://github.com/Coach-Montanha/eco-protocol/security/advisories) ou envie um relatório privado para os mantenedores.
+2. Abra um relatório através do [GitHub Security Advisories](https://github.com/Coach-Montanha/montanha-protocol/security/advisories) ou envie um relatório privado para os mantenedores.
 3. O time aplicará a correção cirúrgica e o expurgo imediato do histórico via `git-filter-repo` em até 24 horas.
 
 ---

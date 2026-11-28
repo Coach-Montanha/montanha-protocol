@@ -3,7 +3,7 @@
     [string]$Platform = "antigravity"
 )
 
-$RepoBase = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main"
+$RepoBase = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main"
 $MasterSkills = @(
     "a-agente", "a-atendimento", "a-browser", "a-coach-montanha", "a-conteudo",
     "a-desktop", "a-gsd", "a-healing", "a-impeccable", "a-infra",

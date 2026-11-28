@@ -3,7 +3,7 @@
 
 SKILL="${1:-all}"
 PLATFORM="${2:-antigravity}"
-REPO_BASE="https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main"
+REPO_BASE="https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main"
 
 MASTER_SKILLS=(
     "a-agente" "a-atendimento" "a-browser" "a-coach-montanha" "a-conteudo"

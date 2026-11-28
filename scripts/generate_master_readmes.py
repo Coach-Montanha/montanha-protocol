@@ -376,7 +376,7 @@ def generate_markdown(skill):
     
     return f"""# {skill["title"]}
 
-> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 > **Comandos rápidos**: {commands_md}
 
 ---
@@ -408,7 +408,7 @@ Se você deseja usar apenas esta master skill no seu assistente de IA favorito:
 Execute no terminal do sistema:
 ```powershell
 # Windows PowerShell
-$url = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/{skill['id']}/SKILL.md"
+$url = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/{skill['id']}/SKILL.md"
 $dest = "$HOME\\.gemini\\config\\skills\\{skill['id']}\\SKILL.md"
 New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
 Invoke-WebRequest -Uri $url -OutFile $dest
@@ -417,13 +417,13 @@ Invoke-WebRequest -Uri $url -OutFile $dest
 ```bash
 # Linux / macOS
 mkdir -p ~/.gemini/config/skills/{skill['id']}
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/{skill['id']}/SKILL.md -o ~/.gemini/config/skills/{skill['id']}/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/{skill['id']}/SKILL.md -o ~/.gemini/config/skills/{skill['id']}/SKILL.md
 ```
 
 ### 2. No Claude Code
 ```bash
 mkdir -p ~/.claude/skills/{skill['id']}
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/{skill['id']}/SKILL.md -o ~/.claude/skills/{skill['id']}/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/{skill['id']}/SKILL.md -o ~/.claude/skills/{skill['id']}/SKILL.md
 ```
 
 ### 3. No Cursor / Windsurf / ChatGPT Custom Instructions
@@ -448,7 +448,7 @@ Basta digitar `{skill['commands'][0]}` ou pedir a tarefa diretamente:
 ---
 
 ## 📄 Licença
-Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 """
 
 TARGET_DIRS = [

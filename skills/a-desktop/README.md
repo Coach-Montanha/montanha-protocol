@@ -1,6 +1,6 @@
 # 🖥️ `/a-desktop` — Automação Nativa Windows, Emuladores Android & Remote
 
-> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 > **Comandos rápidos**: `/a-desktop`
 
 ---
@@ -43,7 +43,7 @@ Se você deseja usar apenas esta master skill no seu assistente de IA favorito:
 Execute no terminal do sistema:
 ```powershell
 # Windows PowerShell
-$url = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-desktop/SKILL.md"
+$url = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-desktop/SKILL.md"
 $dest = "$HOME\.gemini\config\skills\a-desktop\SKILL.md"
 New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
 Invoke-WebRequest -Uri $url -OutFile $dest
@@ -52,13 +52,13 @@ Invoke-WebRequest -Uri $url -OutFile $dest
 ```bash
 # Linux / macOS
 mkdir -p ~/.gemini/config/skills/a-desktop
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-desktop/SKILL.md -o ~/.gemini/config/skills/a-desktop/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-desktop/SKILL.md -o ~/.gemini/config/skills/a-desktop/SKILL.md
 ```
 
 ### 2. No Claude Code
 ```bash
 mkdir -p ~/.claude/skills/a-desktop
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-desktop/SKILL.md -o ~/.claude/skills/a-desktop/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-desktop/SKILL.md -o ~/.claude/skills/a-desktop/SKILL.md
 ```
 
 ### 3. No Cursor / Windsurf / ChatGPT Custom Instructions
@@ -83,4 +83,4 @@ Conecte no meu aparelho Android via ADB, faça o debloat dos aplicativos inútei
 ---
 
 ## 📄 Licença
-Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).

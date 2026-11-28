@@ -1,6 +1,6 @@
 # 📋 `/a-gsd` — Spec-Driven Development (SDD), Memory Bank & Cartografia
 
-> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 > **Comandos rápidos**: `/a-gsd`
 
 ---
@@ -42,7 +42,7 @@ Se você deseja usar apenas esta master skill no seu assistente de IA favorito:
 Execute no terminal do sistema:
 ```powershell
 # Windows PowerShell
-$url = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-gsd/SKILL.md"
+$url = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-gsd/SKILL.md"
 $dest = "$HOME\.gemini\config\skills\a-gsd\SKILL.md"
 New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
 Invoke-WebRequest -Uri $url -OutFile $dest
@@ -51,13 +51,13 @@ Invoke-WebRequest -Uri $url -OutFile $dest
 ```bash
 # Linux / macOS
 mkdir -p ~/.gemini/config/skills/a-gsd
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-gsd/SKILL.md -o ~/.gemini/config/skills/a-gsd/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-gsd/SKILL.md -o ~/.gemini/config/skills/a-gsd/SKILL.md
 ```
 
 ### 2. No Claude Code
 ```bash
 mkdir -p ~/.claude/skills/a-gsd
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-gsd/SKILL.md -o ~/.claude/skills/a-gsd/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-gsd/SKILL.md -o ~/.claude/skills/a-gsd/SKILL.md
 ```
 
 ### 3. No Cursor / Windsurf / ChatGPT Custom Instructions
@@ -82,4 +82,4 @@ Crie uma especificação atômica e o plano de implementação em 4 passos para 
 ---
 
 ## 📄 Licença
-Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).

@@ -1,6 +1,6 @@
 # 🛡️ `/a-seguranca` — Portão Mestre de Segurança Pré-Commit, OWASP & RLAUR
 
-> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 > **Comandos rápidos**: `/a-seguranca` `@gatekeeper`
 
 ---
@@ -44,7 +44,7 @@ Se você deseja usar apenas esta master skill no seu assistente de IA favorito:
 Execute no terminal do sistema:
 ```powershell
 # Windows PowerShell
-$url = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-seguranca/SKILL.md"
+$url = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-seguranca/SKILL.md"
 $dest = "$HOME\.gemini\config\skills\a-seguranca\SKILL.md"
 New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
 Invoke-WebRequest -Uri $url -OutFile $dest
@@ -53,13 +53,13 @@ Invoke-WebRequest -Uri $url -OutFile $dest
 ```bash
 # Linux / macOS
 mkdir -p ~/.gemini/config/skills/a-seguranca
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-seguranca/SKILL.md -o ~/.gemini/config/skills/a-seguranca/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-seguranca/SKILL.md -o ~/.gemini/config/skills/a-seguranca/SKILL.md
 ```
 
 ### 2. No Claude Code
 ```bash
 mkdir -p ~/.claude/skills/a-seguranca
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-seguranca/SKILL.md -o ~/.claude/skills/a-seguranca/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-seguranca/SKILL.md -o ~/.claude/skills/a-seguranca/SKILL.md
 ```
 
 ### 3. No Cursor / Windsurf / ChatGPT Custom Instructions
@@ -84,4 +84,4 @@ Audite meu repositório antes de eu subir para produção, checando se há chave
 ---
 
 ## 📄 Licença
-Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).

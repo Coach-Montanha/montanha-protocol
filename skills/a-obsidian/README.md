@@ -1,6 +1,6 @@
 # 📓 `/a-obsidian` — Gestão do Cofre Obsidian, Notas Atômicas & Canvas
 
-> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+> Master Skill oficial do [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).
 > **Comandos rápidos**: `/a-obsidian` `@obsidian-flow`
 
 ---
@@ -37,7 +37,7 @@ Se você deseja usar apenas esta master skill no seu assistente de IA favorito:
 Execute no terminal do sistema:
 ```powershell
 # Windows PowerShell
-$url = "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-obsidian/SKILL.md"
+$url = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-obsidian/SKILL.md"
 $dest = "$HOME\.gemini\config\skills\a-obsidian\SKILL.md"
 New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
 Invoke-WebRequest -Uri $url -OutFile $dest
@@ -46,13 +46,13 @@ Invoke-WebRequest -Uri $url -OutFile $dest
 ```bash
 # Linux / macOS
 mkdir -p ~/.gemini/config/skills/a-obsidian
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-obsidian/SKILL.md -o ~/.gemini/config/skills/a-obsidian/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-obsidian/SKILL.md -o ~/.gemini/config/skills/a-obsidian/SKILL.md
 ```
 
 ### 2. No Claude Code
 ```bash
 mkdir -p ~/.claude/skills/a-obsidian
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/skills/a-obsidian/SKILL.md -o ~/.claude/skills/a-obsidian/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/skills/a-obsidian/SKILL.md -o ~/.claude/skills/a-obsidian/SKILL.md
 ```
 
 ### 3. No Cursor / Windsurf / ChatGPT Custom Instructions
@@ -77,4 +77,4 @@ Crie uma nota atômica sobre 'Periodização Ondulatória Diária' no cofre, int
 ---
 
 ## 📄 Licença
-Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/eco-protocol).
+Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](https://github.com/Coach-Montanha/montanha-protocol).

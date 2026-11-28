@@ -70,12 +70,12 @@ Você pode instalar a **suíte completa (todas as 18 master skills)** ou **qualq
 
 ### Opção 1: Suíte Completa em 1 Linha (Windows PowerShell)
 ```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.ps1" -OutFile "$env:TEMP\install.ps1"; & "$env:TEMP\install.ps1"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/scripts/install.ps1" -OutFile "$env:TEMP\install.ps1"; & "$env:TEMP\install.ps1"
 ```
 
 ### Opção 2: Suíte Completa em 1 Linha (Linux / macOS)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/scripts/install.sh | bash
 ```
 
 ### Opção 3: Instalar Uma Master Skill Individual
@@ -91,7 +91,7 @@ Deseja instalar apenas uma ferramenta específica (ex: renderizador `/a-video` o
 
 ```bash
 # Linux / macOS (exemplo: instalar apenas a-agente)
-curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.sh | bash -s a-agente
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main/scripts/install.sh | bash -s a-agente
 ```
 
 ### Opção 4: Claude Code / Cursor / Windsurf / ChatGPT
