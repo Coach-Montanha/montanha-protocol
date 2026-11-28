@@ -43,43 +43,65 @@ Inspirado em padrões comprovados de redução de sobrecarga cognitiva (como `ay
 
 O Eco Protocol consolida mais de **180+ skills e automações** em **18 grandes hubs operacionais (`/a-`)**, projetados para execução determinística, zero alucinação e economia extrema de tokens:
 
-| Master Skill | Domínio & Objetivo Principal | Satélites Fundidas | Comando / Alias |
+| Master Skill & Área Dedicada | Domínio & Objetivo Principal | Satélites | Comandos / Aliases |
 |---|---|:---:|---|
-| **`/a-agente`** | Orquestração Multiagente, Swarms, Roteamento Multi-Modelo & Free LLMs | 10 | `/a-agente` · `@agente` |
-| **`/a-atendimento`** | Máquina de Conversão Comercial, SPIN Selling, Growth & Anti-Churn | 10 | `/a-atendimento` |
-| **`/a-browser`** | Navegação Web Furtiva, Scraping Antibot, Playwright & Handover no Edge | 7 | `/a-browser` |
-| **`/a-coach-montanha`**| Fisiologia, Treino de Alta Performance, Nutrição PSMF & LPO Everett | 11 | `/a-coach-montanha` · `@coach` |
-| **`/a-conteudo`** | Esteira Editorial de 30 Dias, Roteiros, Carrosséis & Jung | 10 | `/a-conteudo` · `@criador` |
-| **`/a-desktop`** | Automação Windows via Acessibilidade (Rust) & Emuladores Android ADB | 12 | `/a-desktop` |
-| **`/a-gsd`** | Spec-Driven Development (SDD), Memory Bank & Cartografia de Código | 11 | `/a-gsd` |
-| **`/a-healing`** | Autocura Autônoma, Diagnóstico Causa-Raiz Stop-the-Line & Imunização | 8 | `/a-healing` · `/healing` |
-| **`/a-impeccable`** | UI/UX Craftsmanship, Anti-Slop de IA, Molas a 60 FPS & HIG Apple | 16 | `/a-impeccable` |
-| **`/a-infra`** | Infraestrutura Auto-Hospedada Local (PocketBase, Hono), Docker & Anti-SaaS | 14 | `/a-infra` |
-| **`/a-legal`** | Triagem Jurídica sob Legislação Brasileira, LGPD & Orquestração Pix | 3 | `/a-legal` |
-| **`/a-obsidian`** | Gestão do Cofre Obsidian, Notas Atômicas, Wikilinks & Canvas | 6 | `/a-obsidian` · `@obsidian-flow` |
-| **`/a-procedimento`** | Extração e Padronização de SOPs, Atas e Regras Determinísticas | 6 | `/a-procedimento` |
-| **`/a-reversa`** | Engenharia Reversa (Deep/Visual/Full) & Réplica Clean-Room em 5 Fases | 22 | `/a-reversa` · `/replica` |
-| **`/a-seguranca`** | Portão Mestre Pré-Commit, Auditoria OWASP, Revisão de PRs & RLAUR | 13 | `/a-seguranca` · `@gatekeeper` |
-| **`/a-tutor`** | Tutor Socrático Ativo, Idiomas, Flashcards & Whisper Offline | 7 | `/a-tutor` |
-| **`/a-understand`** | Cartografia de Codebases, Grafos de Conhecimento AST & Inspeção Remota | 14 | `/a-understand` |
-| **`/a-video`** | Renderizador Local 9:16, Legendas Hormozi & Motion Graphics | 20 | `/a-video` · `/insta` · `@insta` |
+| [🤖 **`/a-agente`**](skills/a-agente/README.md) | Orquestração Multiagente, Swarms, Godmode & Free LLMs | 10 | `/a-agente` · `@agente` |
+| [🤝 **`/a-atendimento`**](skills/a-atendimento/README.md) | Máquina de Conversão Comercial, SPIN Selling, Growth & Anti-Churn | 10 | `/a-atendimento` |
+| [🌐 **`/a-browser`**](skills/a-browser/README.md) | Navegação Web Furtiva, Scraping Antibot, Playwright & Handover | 7 | `/a-browser` |
+| [🏋️ **`/a-coach-montanha`**](skills/a-coach-montanha/README.md)| Fisiologia, Treino de Alta Performance, Nutrição PSMF & LPO | 11 | `/a-coach-montanha` · `@coach` |
+| [✍️ **`/a-conteudo`**](skills/a-conteudo/README.md) | Esteira Editorial de 30 Dias, Roteiros, Carrosséis & Jung | 10 | `/a-conteudo` · `@criador` |
+| [🖥️ **`/a-desktop`**](skills/a-desktop/README.md) | Automação Windows via Acessibilidade (Rust) & Android ADB | 12 | `/a-desktop` |
+| [📋 **`/a-gsd`**](skills/a-gsd/README.md) | Spec-Driven Development (SDD), Memory Bank & Cartografia | 11 | `/a-gsd` |
+| [🩺 **`/a-healing`**](skills/a-healing/README.md) | Autocura Autônoma, Diagnóstico Causa-Raiz Stop-the-Line | 8 | `/a-healing` · `/healing` |
+| [✨ **`/a-impeccable`**](skills/a-impeccable/README.md) | UI/UX Craftsmanship, Anti-Slop de IA, Molas a 60 FPS & Apple | 16 | `/a-impeccable` |
+| [🧱 **`/a-infra`**](skills/a-infra/README.md) | Infraestrutura Local Auto-Hospedada (PocketBase, Hono) & Docker | 14 | `/a-infra` |
+| [⚖️ **`/a-legal`**](skills/a-legal/README.md) | Triagem Jurídica sob Legislação Brasileira, LGPD & Pix | 3 | `/a-legal` |
+| [📓 **`/a-obsidian`**](skills/a-obsidian/README.md) | Gestão do Cofre Obsidian, Notas Atômicas, Wikilinks & Canvas | 6 | `/a-obsidian` · `@obsidian-flow` |
+| [📑 **`/a-procedimento`**](skills/a-procedimento/README.md) | Extração e Padronização de SOPs, Atas e Regras Determinísticas | 6 | `/a-procedimento` |
+| [🧬 **`/a-reversa`**](skills/a-reversa/README.md) | Engenharia Reversa (Deep/Visual/Full) & Réplica Clean-Room | 22 | `/a-reversa` · `/replica` |
+| [🛡️ **`/a-seguranca`**](skills/a-seguranca/README.md) | Portão Mestre Pré-Commit, Auditoria OWASP, Revisão PRs & RLAUR | 13 | `/a-seguranca` · `@gatekeeper` |
+| [🎓 **`/a-tutor`**](skills/a-tutor/README.md) | Tutor Socrático Ativo, Idiomas, Flashcards & Whisper Offline | 7 | `/a-tutor` |
+| [🧠 **`/a-understand`**](skills/a-understand/README.md) | Cartografia de Codebases, Grafos de Conhecimento AST & Remoto | 14 | `/a-understand` |
+| [🎬 **`/a-video`**](skills/a-video/README.md) | Renderizador Local 9:16, Legendas Hormozi & Motion Graphics | 20 | `/a-video` · `/insta` · `@insta` |
+
+> 💡 *Clique em qualquer Master Skill na tabela acima para abrir sua área dedicada com documentação detalhada, satélites, variáveis e exemplos de prompts.*
 
 ---
 
 ## 📦 Como Instalar e Usar
 
-### Opção 1: Em 1 Linha (Windows PowerShell)
+Você pode instalar a **suíte completa (todas as 18 master skills)** ou **qualquer master skill individualmente**.
+
+### Opção 1: Suíte Completa em 1 Linha (Windows PowerShell)
 ```powershell
 Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.ps1" -OutFile "$env:TEMP\install.ps1"; & "$env:TEMP\install.ps1"
 ```
 
-### Opção 2: Em 1 Linha (Linux / macOS)
+### Opção 2: Suíte Completa em 1 Linha (Linux / macOS)
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.sh | bash
 ```
 
-### Opção 3: Cursor / Claude Code / ChatGPT / Custom Instructions
-Copie o conteúdo de [`prompts/eco-protocol.me`](prompts/eco-protocol.me) e cole diretamente nas instruções personalizadas do seu agente ou no arquivo de regras do seu projeto (`AGENTS.md` ou `CLAUDE.md`).
+### Opção 3: Instalar Uma Master Skill Individual
+Deseja instalar apenas uma skill específica (ex: `/a-video` ou `/a-agente`)? Basta passar o parâmetro:
+
+```powershell
+# Windows PowerShell (Exemplo: apenas o renderizador de vídeo)
+& "$env:TEMP\install.ps1" -Skill a-video
+
+# Ou para Claude Code:
+& "$env:TEMP\install.ps1" -Skill a-video -Platform claude
+```
+
+```bash
+# Linux / macOS (Exemplo: apenas orquestração de multiagentes)
+curl -fsSL https://raw.githubusercontent.com/Coach-Montanha/eco-protocol/main/scripts/install.sh | bash -s a-agente
+```
+
+### Opção 4: Claude Code / Cursor / Windsurf / ChatGPT
+- **Claude Code**: As skills ficam em `~/.claude/skills/<nome-da-skill>/SKILL.md`.
+- **Cursor / Windsurf**: Adicione o conteúdo do `SKILL.md` desejado dentro de `.cursorrules` ou na pasta `.cursor/skills/`.
+- **Custom Instructions (ChatGPT / Claude Web)**: Copie o conteúdo de [`prompts/eco-protocol.me`](prompts/eco-protocol.me).
 
 ---
 
