@@ -1,0 +1,50 @@
+---
+name: a-agente
+description: Hub Mestre de Orquestracao Multiagente, Swarms Autonomos, Roteamento Multi-Modelo e Motores de IA Locais e Gratuitos com motor @eco integrado.
+---
+
+# 🤖 `/a-agente` (ou `@agente`) — Hub Mestre de Multiagentes, Swarms & Motores de IA
+
+O **`/a-agente`** é a central de comando para governança e orquestração de enxames de agentes autônomos (Swarms), hierarquias organizacionais de IA, roteamento concorrente de múltiplos LLMs, motores neurais locais e cotas gratuitas.
+
+Funde oficialmente **10 skills satélites**: `paperclip-ai`, `godmode`, `free-llm-hub`, `airllm-engine`, `needle`, `nano-agent-harness`, `roast-room`, `xai`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`.
+
+---
+
+## ⚡ Motor `@eco` & Eficiência de Inferência
+- **Roteamento Híbrido Concorrente**: Despacha tarefas para os modelos com melhor custo-benefício (OpenRouter Free, UnoRouter, Freebuff, Groq Llama 3.3 70B e Gemini Flash) sem consumir cotas pagas desnecessariamente.
+- **Inferência Local com Baixa VRAM (`airllm-engine`)**: Permite rodar modelos massivos de 70B parâmetros em laptops comuns (4GB de VRAM) lendo pesos camada por camada direto do SSD.
+- **Roteamento Neural Instantâneo (`needle`)**: Classificação determinística de intenções e chamadas de ferramentas a zero latência sem chamadas caras a LLMs externos.
+
+---
+
+## 🧬 Metodologias & Módulos Fundidos
+
+### 1. Hierarquia Organizacional de Agentes (`paperclip-ai`)
+- Estruturação de papéis autônomos: **CEO** (visão estratégica), **CTO** (arquitetura e qualidade), **Dev** (implementação cirúrgica), **Copywriter** (editorial e conversão) e **Reviewer** (auditoria cega).
+- Teto de gastos (*Budget Caps*) rígido por agente para evitar loops infinitos e vazamento de tokens.
+
+### 2. Multi-Modelo Concorrente no Estilo Godmode (`godmode`)
+- Disparo paralelo da mesma solicitação para múltiplos modelos de ponta simultaneamente (Gemini, DeepSeek R1, GPT-4o, LLaMA 3.3 via UnoRouter/OpenRouter).
+- Comparação de divergências, síntese automática do melhor resultado e eliminação de alucinações individuais por consenso.
+
+### 3. Harness Minimalista sem Frameworks Pesados (`nano-agent-harness`)
+- Implementação em Python/Bash puro sem dependências pesadas de LangChain ou CrewAI.
+- Controle total de estado, histórico de chat e execução assíncrona orientada por arquivos.
+
+### 4. Conselho Consultivo de 7 Personas (`roast-room`)
+- Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas para identificar pontos cegos, falhas de modelo de negócio e vulnerabilidades antes do lançamento.
+
+### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)
+- Força a exposição minuciosa e auditável da cadeia de raciocínio lógico (CoT estruturado), justificando cada escolha técnica e decisão sem opacidade.
+
+### 6. Agentes Proativos em Canais de Mensageria (`configurar-assistente-telegram`, `agendar-rotinas-assistente`)
+- Criação de assistentes conectados ao Telegram, Google Calendar e e-mail que enviam resumos automáticos matinais e operam tarefas agendadas proativamente.
+
+---
+
+## 🎯 Quando Acionar
+- Sempre que precisar orquestrar uma equipe de agentes para resolver problemas multidisciplinares.
+- Para rodar benchmarks multi-modelo simultâneos ou buscar consenso entre LLMs.
+- Para configurar assistentes de IA autônomos em mensageiros (Telegram/WhatsApp) ou rotinas agendadas.
+- Para rodar inferência de modelos 70B localmente sem GPUs de datacenter.

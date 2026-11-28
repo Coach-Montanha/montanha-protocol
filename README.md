@@ -39,6 +39,33 @@ Inspirado em padrões comprovados de redução de sobrecarga cognitiva (como `ay
 
 ---
 
+## 🏛️ Catálogo Oficial das 18 Master Skills (`/a-`)
+
+O Eco Protocol consolida mais de **180+ skills e automações** em **18 grandes hubs operacionais (`/a-`)**, projetados para execução determinística, zero alucinação e economia extrema de tokens:
+
+| Master Skill | Domínio & Objetivo Principal | Satélites Fundidas | Comando / Alias |
+|---|---|:---:|---|
+| **`/a-agente`** | Orquestração Multiagente, Swarms, Roteamento Multi-Modelo & Free LLMs | 10 | `/a-agente` · `@agente` |
+| **`/a-atendimento`** | Máquina de Conversão Comercial, SPIN Selling, Growth & Anti-Churn | 10 | `/a-atendimento` |
+| **`/a-browser`** | Navegação Web Furtiva, Scraping Antibot, Playwright & Handover no Edge | 7 | `/a-browser` |
+| **`/a-coach-montanha`**| Fisiologia, Treino de Alta Performance, Nutrição PSMF & LPO Everett | 11 | `/a-coach-montanha` · `@coach` |
+| **`/a-conteudo`** | Esteira Editorial de 30 Dias, Roteiros, Carrosséis & Jung | 10 | `/a-conteudo` · `@criador` |
+| **`/a-desktop`** | Automação Windows via Acessibilidade (Rust) & Emuladores Android ADB | 12 | `/a-desktop` |
+| **`/a-gsd`** | Spec-Driven Development (SDD), Memory Bank & Cartografia de Código | 11 | `/a-gsd` |
+| **`/a-healing`** | Autocura Autônoma, Diagnóstico Causa-Raiz Stop-the-Line & Imunização | 8 | `/a-healing` · `/healing` |
+| **`/a-impeccable`** | UI/UX Craftsmanship, Anti-Slop de IA, Molas a 60 FPS & HIG Apple | 16 | `/a-impeccable` |
+| **`/a-infra`** | Infraestrutura Auto-Hospedada Local (PocketBase, Hono), Docker & Anti-SaaS | 14 | `/a-infra` |
+| **`/a-legal`** | Triagem Jurídica sob Legislação Brasileira, LGPD & Orquestração Pix | 3 | `/a-legal` |
+| **`/a-obsidian`** | Gestão do Cofre Obsidian, Notas Atômicas, Wikilinks & Canvas | 6 | `/a-obsidian` · `@obsidian-flow` |
+| **`/a-procedimento`** | Extração e Padronização de SOPs, Atas e Regras Determinísticas | 6 | `/a-procedimento` |
+| **`/a-reversa`** | Engenharia Reversa (Deep/Visual/Full) & Réplica Clean-Room em 5 Fases | 22 | `/a-reversa` · `/replica` |
+| **`/a-seguranca`** | Portão Mestre Pré-Commit, Auditoria OWASP, Revisão de PRs & RLAUR | 13 | `/a-seguranca` · `@gatekeeper` |
+| **`/a-tutor`** | Tutor Socrático Ativo, Idiomas, Flashcards & Whisper Offline | 7 | `/a-tutor` |
+| **`/a-understand`** | Cartografia de Codebases, Grafos de Conhecimento AST & Inspeção Remota | 14 | `/a-understand` |
+| **`/a-video`** | Renderizador Local 9:16, Legendas Hormozi & Motion Graphics | 20 | `/a-video` · `/insta` · `@insta` |
+
+---
+
 ## 📦 Como Instalar e Usar
 
 ### Opção 1: Em 1 Linha (Windows PowerShell)

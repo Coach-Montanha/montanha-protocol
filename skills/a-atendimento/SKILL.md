@@ -1,12 +1,12 @@
 ---
 name: a-atendimento
-description: Maquina de Atendimento, Vendas Consultivas (SPIN Selling), Fechamento no WhatsApp e Retencao Anti-Churn com motor @eco integrado.
+description: Maquina de Atendimento, Vendas Consultivas (SPIN Selling), Fechamento no WhatsApp, Growth Marketing e Retencao Anti-Churn com motor @eco integrado.
 ---
 
 # 🤝 `/a-atendimento` — Máquina de Atendimento, Vendas Consultivas & Retenção
 
-O **`/a-atendimento`** é o hub central de conversão comercial, vendas consultivas de alto valor (high-ticket) e retenção humanizada anti-churn no WhatsApp e canais digitais.
-Funde oficialmente **8 skills satélites**: `spin-selling-fitness`, `personal-trainer-prompts`, `playbook-prompts-personal-trainer`, `automatizar-whatsapp-seguro`, `prospeccao-b2b`, `zapfast`, `configurar-httpsms`, `openreply`.
+O **`/a-atendimento`** é o hub central de conversão comercial, vendas consultivas de alto valor (high-ticket), growth marketing e retenção humanizada anti-churn no WhatsApp e canais digitais.
+Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-trainer-prompts`, `playbook-prompts-personal-trainer`, `automatizar-whatsapp-seguro`, `prospeccao-b2b`, `marketing-growth`, `criar-link`, `zapfast`, `configurar-httpsms`, `openreply`.
 
 ---
 
@@ -27,5 +27,11 @@ Funde oficialmente **8 skills satélites**: `spin-selling-fitness`, `personal-tr
 ### 2. Recuperação de Alunos Inativos (Anti-Churn Ativo)
 - Abordagem de cuidado genuíno sem tom de cobrança: "Fala [Nome]! Lembrei de você hoje no box. Tá tudo bem contigo ou rolou algum imprevisto de trabalho/saúde? Sem cobranças, minha preocupação é você não perder o que conquistou. Quer que eu monte uma versão de 35 minutos pro seu treino dessa semana corrida?"
 
-### 3. Prospecção B2B & Parcerias Estratégicas (`prospeccao-b2b`)
+### 3. Growth Marketing & Otimização de Conversão (`marketing-growth`)
+- Auditoria de taxas de conversão (CRO), testes A/B determinísticos de headlines e copys, e otimização de páginas de captura/checkout.
+
+### 4. Geração Inteligente de Links Rastreáveis (`criar-link`)
+- Criação e encurtamento rápido de links com parâmetros UTM de rastreamento de campanhas para conversão direta no WhatsApp e redes sociais.
+
+### 5. Prospecção B2B & Parcerias Estratégicas (`prospeccao-b2b`)
 - Mapeamento de empresas locais, estúdios de fisioterapia e médicos ortopedistas para programas de saúde corporativa e encaminhamento cruzado.

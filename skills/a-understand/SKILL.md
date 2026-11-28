@@ -6,7 +6,7 @@ description: Hub Mestre de Cartografia de Codebases, Arquitetura de Sistemas, Gr
 # 🧠 `/a-understand` — Cartografia de Codebases, Arquitetura & Grafos de Conhecimento
 
 O **`/a-understand`** é o hub mestre para compreensão profunda, visualização em grafos de conhecimento (AST) e rastreamento de fluxos de domínio em projetos de qualquer porte.
-Funde oficialmente **13 skills satélites**: `understand`, `understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, `understand-onboard`, `auto-ontology`, `code-floorplan`, `sequential-thinking`, `context7`.
+Funde oficialmente **14 skills satélites**: `understand`, `understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, `understand-onboard`, `auto-ontology`, `code-floorplan`, `git-url-tricks`, `sequential-thinking`, `context7`.
 
 ---
 
@@ -28,3 +28,5 @@ Funde oficialmente **13 skills satélites**: `understand`, `understand-chat`, `u
    - Constrói grafos conceituais e semânticos sobre documentações técnicas para consultas sem alucinação.
 4. **Análise de Diff & Pull Request (`understand-diff`)**:
    - Audita alterações do Git, identificando módulos impactados e riscos de regressão antes do commit.
+5. **Inspeção Cirúrgica de Repositórios Remotos sem Clone (`git-url-tricks`)**:
+   - Atalhos de URL do GitHub (`github.dev`, `.patch`, `.diff`, `raw.githubusercontent.com`) para auditoria de repositórios externos, visualização em editor web e extração direta de commits a zero consumo de disco.

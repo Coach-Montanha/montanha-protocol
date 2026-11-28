@@ -145,6 +145,12 @@ Unifica `impeccable`, `stageshow` (Benji Taylor), `unslop` (Damir Sokolovsky), `
 Unifica `lpo-crosstraining` (Everett LPO), `opex-coaching-system` (OPEX BMR/TDEE), `brad-pilon-fasting` (Eat Stop Eat), `lyle-mcdonald-nutrition` (PSMF & Stubborn Fat Protocol), `receitas-academia-montanha` (Diversificação de Receitas Fitness), `playbook-prompts-personal-trainer` e `personal-trainer-prompts`:
 - Prescrição científica direta, recomposição corporal, mobilização de gordura teimosa e atendimento humanizado anti-churn de alunos no tom inegociável da skill `minha-voz`.
 
+### 5. 🤖 /a-agente (ou @agente) — Hub Mestre de Multiagentes, Swarms & Motores de IA
+Unifica `paperclip-ai`, `godmode`, `free-llm-hub`, `airllm-engine`, `needle`, `nano-agent-harness`, `roast-room`, `xai`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`:
+- Governança de swarms de agentes autônomos com controle estrito de teto de gastos (*Budget Caps*).
+- Benchmark concorrente multi-modelo no estilo Godmode (Gemini, GPT-4o, DeepSeek, LLaMA) para consenso sem alucinação.
+- Inferência local de modelos de 70B parâmetros em hardware modesto (4GB VRAM) via AirLLM e roteamento de intenções em tempo real via Needle.
+
 ---
 
 # Sistema de Orquestração Autônoma de Skills & Despacho por Intenção
