@@ -1,7 +1,7 @@
 import os
 import re
 
-repo_path = r'c:\Users\Administrator\Documents\Projetos\eco-protocol'
+repo_path = r'c:\Users\Administrator\Documents\Projetos\montanha-protocol'
 sensitive_patterns = [
     (r'(?i)(api[_-]?key|secret|token|password|auth|bearer)[\s:=]+[\'\"][a-zA-Z0-9_\-]{15,}[\'\"]', 'API Key / Secret'),
     (r'(?:\+?55\s?)?(?:\(?\d{2}\)?\s?)?9\d{4}[-\s]?\d{4}', 'Brazilian Phone Number'),

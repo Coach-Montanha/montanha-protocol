@@ -452,7 +452,7 @@ Distribuído sob licença aberta MIT através do ecossistema [Eco Protocol](http
 """
 
 TARGET_DIRS = [
-    r"c:\Users\Administrator\Documents\Projetos\eco-protocol\skills",
+    r"c:\Users\Administrator\Documents\Projetos\montanha-protocol\skills",
     r"C:\Users\Administrator\.gemini\config\plugins\efficiency-toolkit\skills",
     r"C:\Users\Administrator\.gemini\config\skills"
 ]

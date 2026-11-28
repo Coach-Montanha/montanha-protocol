@@ -1,6 +1,6 @@
 import os
 
-assets_dir = r"c:\Users\Administrator\Documents\Projetos\eco-protocol\assets"
+assets_dir = r"c:\Users\Administrator\Documents\Projetos\montanha-protocol\assets"
 os.makedirs(assets_dir, exist_ok=True)
 
 # 1. Hero Banner: montanha-banner.svg
