@@ -26,7 +26,7 @@ Esta master skill consolida e substitui as seguintes ferramentas especializadas:
 - **`papermorph`**: Converte livros e manuais em experiências interativas navegáveis.
 - **`anydoc`**: Conversor universal de DOCX, XLSX e PDF em Markdown limpo sem gastar tokens de visão.
 - **`pdfcraft`**: Processamento local de PDFs para extração de texto, renderização em imagem e compressão.
-- **`pdf-triagem`**: Triador determinístico que identifica se o PDF possui texto nativo ou requer OCR.
+- **`pdf-triagem`**: Triador determinístico em 3 níveis (PDF digital a zero tokens, escaneado impresso via **LiteParse + OCRia-nano-1** local em CPU, ou VLM para manuscritos).
 
 ---
 

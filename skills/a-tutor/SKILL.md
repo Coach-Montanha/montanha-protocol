@@ -11,7 +11,10 @@ Funde oficialmente **7 skills satélites**: `deep-tutor`, `criar-tutor-idioma`, 
 ---
 
 ## ⚡ Motor `@eco` & Ingestão Zero-Tokens Offline
-- **Triagem Determinística de PDFs (`pdf-triagem`, `pdfcraft`)**: Verifica se o PDF possui camada de texto nativa para extração imediata a zero tokens, evitando OCR pesado e caro de IA.
+- **Triagem Determinística de PDFs em 3 Níveis (`pdf-triagem`, `pdfcraft`)**:
+  1. **PDF Digital**: Extração imediata a zero tokens via `anydoc` / `pdfcraft-cli text`.
+  2. **PDF Escaneado Impresso / Tabelado**: OCR local em CPU via **LiteParse + OCRia-nano-1** (`lit parse "documento.pdf" --format markdown --ocr-language por -o "saida.md"`), preservando tabelas e títulos sem GPU.
+  3. **Manuscritos / Gráficos**: Encaminhado para modelo de visão (VLM).
 - **Transcrição 100% Offline e Privada (`reuniao-local-whisper`)**: Transcreve áudios de aulas, palestras e reuniões via `faster-whisper` diretamente na CPU/GPU local, gerando atas com tarefas e decisões tomadas sem enviar dados para a nuvem.
 
 ---
