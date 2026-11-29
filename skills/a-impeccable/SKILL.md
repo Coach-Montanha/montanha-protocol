@@ -6,7 +6,7 @@ description: Hub Mestre de UI/UX, Design Systems, Eliminacao de Slop de IA (Unsl
 # ✨ `/a-impeccable` — Hub Mestre de UI/UX Craftsmanship & Anti-Slop de IA
 
 O **`/a-impeccable`** é a autoridade máxima em design de interface, engenharia de microinterações e acabamento refinado de software frontend no Ecossistema Montanha.
-Funde oficialmente **16 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits`, `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`.
+Funde oficialmente **17 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits` (+ `uiverse-io/galaxy`), `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`.
 
 ---
 

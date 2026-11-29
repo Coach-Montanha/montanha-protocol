@@ -6,7 +6,7 @@ description: Infraestrutura Auto-Hospedada Local, Backend Anti-SaaS (PocketBase,
 # 🧱 `/a-infra` — Infraestrutura Auto-Hospedada, Backend Anti-SaaS & Deploy 24/7
 
 O **`/a-infra`** é a central de arquitetura de servidores locais, microsserviços ultrarrápidos e deploy econômico com custos mínimos ou zero do Ecossistema Montanha.
-Funde oficialmente **16 skills satélites**: `pocketbase`, `hono`, `matriz-anti-saas`, `minimind`, `oracle-cloud-vps`, `docker-app-runner`, `load-testing-k6`, `pake-desktop`, `litpage`, `ghost-cms`, `open-webui`, `free-llm-hub`, `omniroute-gateway`, `opentune-music`, `canary-deploy`, `vibe-production-checklist`, `context7`, `headroom`.
+Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-saas`, `minimind`, `oracle-cloud-vps`, `docker-app-runner`, `load-testing-k6`, `pake-desktop`, `litpage`, `ghost-cms`, `open-webui`, `immich`, `free-llm-hub`, `omniroute-gateway`, `opentune-music`, `canary-deploy`, `vibe-production-checklist`, `context7`, `headroom`.
 
 ---
 
@@ -30,3 +30,5 @@ Funde oficialmente **16 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
    - Treinamento e inferência local de micro-LLMs (26M a 104M) para tarefas de classificação rápida sem depender de internet.
 5. **Streaming & Áudio Anti-SaaS (`opentune-music`)**:
    - Player e reprodutor com letras sincronizadas LRCLIB, equalizador AutoEq e normalização de volume EBU R128.
+6. **Acervo Audiovisual Self-Hosted (`immich`)**:
+   - Gestão privada de fotos e vídeos via Docker Compose para B-rolls e registros de alunos (substituto Anti-SaaS do Google Fotos).

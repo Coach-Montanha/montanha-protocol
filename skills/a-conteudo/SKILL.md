@@ -6,7 +6,7 @@ description: Esteira Editorial Completa de Producao de Conteudo, Carrosseis, Rot
 # ✍️ `/a-conteudo` (ou `@criador`) — Esteira Editorial Completa & Copywriting Magnético
 
 O **`/a-conteudo`** é o hub mestre editorial do Ecossistema Montanha, responsável por planejar, roteirizar e estruturar 30 dias de conteúdo em formatos magnéticos para Instagram, YouTube e redes sociais.
-Funde oficialmente **10 skills satélites**: `esteira-30-dias-conteudo`, `esteira-2-camadas-conteudo`, `arquetipos-persuasao`, `formato-carrossel`, `formato-roteiro`, `stories-10x-copy`, `radar-outliers-virais`, `last30days-skill`, `montar-esteira-conteudo-ia`, `minha-voz`.
+Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteira-2-camadas-conteudo`, `arquetipos-persuasao`, `formato-carrossel`, `formato-roteiro`, `stories-10x-copy`, `radar-outliers-virais`, `last30days-skill`, `montar-esteira-conteudo-ia`, `minha-voz`, `ppt-master`.
 
 ---
 
@@ -36,3 +36,6 @@ Funde oficialmente **10 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 5. *10 Carrosséis 1:1*: Formato diagnóstico e passo a passo.
 6. *Sequências de Stories 10x*: Narrativas diárias com enquetes de engajamento no direct.
 7. *Distribuição Agendada*.
+
+### 4. Decks & Apresentações Nativas B2B/Aulas (`ppt-master`)
+- Conversão de roteiros, notas do Obsidian ou PDFs em arquivos `.pptx` nativos (formas editáveis, gráficos, animações e narração de *speaker notes*) usando templates da marca.

@@ -7,7 +7,7 @@ description: Hub Mestre de Orquestracao Multiagente, Swarms Autonomos, Roteament
 
 O **`/a-agente`** é a central de comando para governança e orquestração de enxames de agentes autônomos (Swarms), hierarquias organizacionais de IA, roteamento concorrente de múltiplos LLMs, motores neurais locais e cotas gratuitas.
 
-Funde oficialmente **10 skills satélites**: `paperclip-ai`, `godmode`, `free-llm-hub`, `airllm-engine`, `needle`, `nano-agent-harness`, `roast-room`, `xai`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`.
+Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-llm-hub`, `airllm-engine`, `needle`, `nano-agent-harness`, `hermes-agent`, `roast-room`, `xai`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`.
 
 ---
 
@@ -38,8 +38,8 @@ Funde oficialmente **10 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 ### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)
 - Força a exposição minuciosa e auditável da cadeia de raciocínio lógico (CoT estruturado), justificando cada escolha técnica e decisão sem opacidade.
 
-### 6. Agentes Proativos em Canais de Mensageria (`configurar-assistente-telegram`, `agendar-rotinas-assistente`)
-- Criação de assistentes conectados ao Telegram, Google Calendar e e-mail que enviam resumos automáticos matinais e operam tarefas agendadas proativamente.
+### 6. Agentes Proativos & Gateway Multi-Canal (`hermes-agent`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`)
+- Criação de assistentes conectados ao WhatsApp, Telegram, Google Calendar e e-mail com loop fechado de aprendizado, memória curada pelo agente e rotinas agendadas proativas.
 
 ---
 
