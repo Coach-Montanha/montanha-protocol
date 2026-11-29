@@ -73,11 +73,12 @@ Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-fir
    - **Code-Floorplan**: Mapeamento em 4 camadas (Setores, Motores, Persistência, Pontes) em vez de leitura cega.
    - **mcptoon / Graphify / Auto-Ontology & MicroKit**: Compactação MCP até 99%, grafos AST pré-refatoração, ontologias sem alucinação e UI 60 FPS.
 
-8a. **Pré-Implementação (`/sequential-thinking`, `/context7`, `ContextZero`)**:
+8a. **Pré-Implementação (`/sequential-thinking`, `/context7`, `ContextZero`, `Goldfish Spec Review`)**:
    - `sequential-thinking` (P1): obrigatório antes de refatoração multi-arquivo ou debug não trivial.
    - `context7` (P1): ao detectar biblioteca (PocketBase, Hono, Playwright, Tailwind, Remix, Prisma, Drizzle), injeta docs versionadas.
    - `ContextZero` (P2): blast radius por símbolo (97% menos tokens).
-   - **Stack**: `sequential-thinking` → `context7` → `ContextZero` → `code-floorplan` → código.
+   - `Goldfish Spec Review` (P1 — **Risk-Gated**, apenas em tier `pro`, nova arquitetura, schema/API, segurança ou `/a-gsd`; pular em tarefas triviais): subagente frio (`zero-context`) revisa a spec/plano antes do código para expor premissas ocultas.
+   - **Stack**: `sequential-thinking` → `context7` → `ContextZero` → `code-floorplan` → `Goldfish Spec Review` → código.
 
 8b. **Verificação Formal LLM (`/deepeval`, `Playwright Test Agents`, `Qodo Cover`)**:
    - `deepeval` (P1): obrigatório em cálculos de saúde/fisiologia, dados clínicos ou RAG (50+ métricas).

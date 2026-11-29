@@ -21,10 +21,11 @@ Funde oficialmente **14 skills satélites**: `gsd`, `gsd-core`, `superpowers`, `
 
 1. **Fase 1 — Discuss & Brainstorm Socrático (`brainstorm`, `superpowers`, `sequential-thinking`)**:
    - Extrai requisitos profundos, identifica trade-offs e decompõe o problema em pensamentos sequenciais estruturados via `sequential-thinking` antes de qualquer código ser escrito.
-2. **Fase 2 — Plan & Cartografia Atômica (`writing-plans`, `code-floorplan`, `context7`)**:
+2. **Fase 2 — Plan & Cartografia Atômica (`writing-plans`, `code-floorplan`, `context7`, `Goldfish Spec Review`)**:
    - Consulta documentação versionada exata (`context7`) para mapear contratos de APIs reais.
    - Mapeia a arquitetura em 4 camadas (Setores, Motores, Persistência, Pontes).
    - Divide a execução em tarefas atômicas de 2 a 5 minutos com critérios de aceitação claros.
+   - **Goldfish Spec Review (Padrão `google/elephant-goldfish-model`)**: Subagente sem contexto prévio (*zero-context*) lê a spec/plano "a frio" antes da Fase 3 para expor premissas não declaradas, lacunas e riscos arquiteturais.
 3. **Fase 3 — Execute & TDD Estrito (`superpowers`)**:
    - Escreve testes primeiro, implementa o código mínimo necessário (filosofia Ponytail) e avança passo a passo.
 4. **Fase 4 — Verify (Validação com Prova & `deepeval`)**:

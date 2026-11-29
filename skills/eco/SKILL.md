@@ -17,7 +17,7 @@ O `/eco` classifica e despacha toda carga de trabalho automaticamente entre dois
 Aplicado para código local, leitura e edição de arquivos, comandos no terminal, bancos SQLite/PocketBase, cofre Obsidian e testes locais.
 - **`flash_lite` (Economia de ~85% de tokens)**: Lookups rápidos, greps, leitura de arquivos, checagens de status e logs.
 - **`flash` (Economia de ~65% de tokens)**: Implementações de código, refatorações, criação de componentes e testes unitários.
-- **`pro` (Raciocínio Profundo)**: Arquitetura multi-arquivos, redesenhos complexos de sistemas e debugging multi-agente.
+- **`pro` (Raciocínio Profundo)**: Arquitetura multi-arquivos, redesenhos complexos de sistemas e debugging multi-agente. Dispara automaticamente **Goldfish Spec Review** (revisor frio `zero-context` pré-código para caçar premissas ocultas; desativado em tarefas simples `flash_lite`/`flash` para não desperdiçar tokens).
 
 ### B. Canal Externo (Despacho Cego Blindado — Router & Router 2 Fundidos)
 Aplicado automaticamente para tarefas pesadas da web (varredura de múltiplos URLs, digestão analítica em lote, pesquisas exaustivas) ou consultas volumosas:
