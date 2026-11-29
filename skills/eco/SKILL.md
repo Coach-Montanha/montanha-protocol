@@ -9,7 +9,7 @@ O protocolo `/eco` (ou `@eco`) é o **motor global padrão e permanente de efici
 
 ---
 
-## 1. Roteamento Autônomo Unificado (OmniRoute + Router + Router 2)
+## 1. Roteamento Autônomo Unificado (OmniRoute + Router + Router 2 + Free-LLM-Hub)
 
 O `/eco` classifica e despacha toda carga de trabalho automaticamente entre dois canais de execução, sem necessidade de comandos manuais separados:
 
@@ -19,13 +19,15 @@ Aplicado para código local, leitura e edição de arquivos, comandos no termina
 - **`flash` (Economia de ~65% de tokens)**: Implementações de código, refatorações, criação de componentes e testes unitários.
 - **`pro` (Raciocínio Profundo)**: Arquitetura multi-arquivos, redesenhos complexos de sistemas e debugging multi-agente. Dispara automaticamente **Goldfish Spec Review** (revisor frio `zero-context` pré-código para caçar premissas ocultas; desativado em tarefas simples `flash_lite`/`flash` para não desperdiçar tokens).
 
-### B. Canal Externo (Despacho Cego Blindado — Router & Router 2 Fundidos)
+### B. Canal Externo (Despacho Cego Blindado — Router, Router 2 & Free-LLM-Hub)
 Aplicado automaticamente para tarefas pesadas da web (varredura de múltiplos URLs, digestão analítica em lote, pesquisas exaustivas) ou consultas volumosas:
 - **Prioridade 1 — Groq (`llama-3.3-70b-versatile`)**: Respostas instantâneas (< 1s) sem gastar tokens locais de raciocínio (Zero CoT) no Antigravity.
-- **Fallback Automático — Gemini 2.5 Flash API**: Acionado se a janela de contexto exceder o limite do Groq ou houver rate limit.
+- **Prioridade 2 — Free-LLM-Hub (`free-llm-hub`)**: Conexão com pools de cotas gratuitas e tiers livres (Freebuff, UnoRouter, OpenRouter Free Tiers) para modelos de ponta (DeepSeek R1, LLaMA 3.3 70B, Qwen) em análises extensivas a custo zero de tokens.
+- **Fallback Automático — Gemini 2.5 Flash API**: Acionado se a janela de contexto exceder o limite do Groq/Freebuff ou houver rate limit.
+- **Inspeção Cirúrgica Web (`git-url-tricks`)**: Prioriza extração via URLs brutas do GitHub (`raw.githubusercontent.com`, `.diff`, `.patch`) em vez de clonar repositórios inteiros (`git clone`), cortando I/O de disco e leitura excessiva de arquivos.
 - **Braço Operacional de Código Pesado (Freebuff Engine)**: Acionado de forma condicional para tarefas de refatoração massiva de código e geração de scaffolds volumosos a custo zero de tokens.
   - *Blindagem de Segurança RLAUR*: Sanitização prévia obrigatória — jamais expor segredos, `.env`, chaves de API, credenciais ou dados pessoais de clientes/alunos.
-  - *Quality Gate Local*: Todo retorno é auditado localmente por `gatekeeper` (segurança) e `unslop` (anti-slop de UI) antes da persistência.
+  - *Quality Gate Local*: Todo retorno é auditado localmente por `gatekeeper` (segurança) e `unslop` (higienização de código e anti-slop) antes da persistência.
 - **Diretriz de Retorno**: Formato bruto, cirúrgico e direto (JSON ou Markdown limpo), sem saudações, cortesias ou preâmbulos.
 
 ---
@@ -47,12 +49,13 @@ Docs/Atas/PDFs     → anydoc → llmlingua-2 (40–80%) → análise
 
 ---
 
-## 3. Ingestão Local Zero-Tokens (`anydoc` + `pdfcraft` + `defuddle`)
+## 3. Ingestão Local Zero-Tokens (`pdf-triagem` + `pdfcraft` + `anydoc` + `defuddle`)
 
 Proibido gastar tokens de modelos multimodais caros ou de OCR na leitura de documentos e páginas web quando ferramentas locais offline estiverem disponíveis:
-- **PDFs e Formulários**: Processar e extrair texto localmente via `pdfcraft` e CLI nativa antes de qualquer inferência.
-- **Arquivos Office (Word, Excel, PPT) e CSVs**: Converter instantaneamente em Markdown limpo (GitHub-Flavored) via `anydoc`.
-- **Páginas e Artigos Web**: Extrair corpo limpo em Markdown sem ruído de layout via `defuddle`.
+- **Triagem Determinística de PDFs (`pdf-triagem`)**: Executa triagem local instantânea em Python antes de qualquer inferência. Se o documento contiver camada de texto vetorial, extrai diretamente com zero tokens via `pypdf`/`fitz`. Apenas PDFs escaneados ou baseados exclusivamente em imagens são encaminhados para `pdfcraft` (OCR cirúrgico), economizando até 95% de tokens.
+- **Formulários e PDFs Complexos (`pdfcraft`)**: Processar e extrair texto localmente via CLI nativa offline.
+- **Arquivos Office (Word, Excel, PPT) e CSVs (`anydoc`)**: Converter instantaneamente em Markdown limpo (GitHub-Flavored) sem gastar tokens com parsers remotos.
+- **Páginas e Artigos Web (`defuddle` / `git-url-tricks`)**: Extrair corpo limpo em Markdown sem ruído de layout via `defuddle`. Para o GitHub, usar endpoints `raw` e `.patch` via `git-url-tricks`.
 
 ---
 
@@ -76,9 +79,10 @@ Toda e qualquer alteração de código, refatoração estrutural ou criação de
 
 ---
 
-## 5. Higienização Determinística Pré-Commit (`turnitout`)
+## 5. Higienização Determinística & Descarte de Slop (`turnitout` + `unslop`)
 
-- Códigos e textos gerados devem ser higienizados localmente com `turnitout` para remover marcas d'água de IA, metadados C2PA e caracteres invisíveis Unicode (*zero-width spaces*), prevenindo quebras em compiladores e falsos positivos em linters.
+- **Remoção de Rastreamento & Artefatos (`turnitout`)**: Códigos e textos gerados devem ser higienizados localmente para remover marcas d'água de IA, metadados C2PA e caracteres invisíveis Unicode (*zero-width spaces*), prevenindo quebras em compiladores e falsos positivos em linters.
+- **Higienização Estrutural Anti-Slop (`unslop`)**: Aplica filtro em 4 eixos (UI, Microcopy, Código e Prosa) para eliminar código inflado gerado por IA, wrappers sem utilidade, clichês verbosos e abstrações redundantes antes de persistir no disco. O código gerado deve ser enxuto, direto e estritamente aderente ao problema.
 
 ---
 
@@ -105,9 +109,11 @@ Fundido diretamente no `@eco` a partir da metodologia de Boris Cherny (criador d
 
 ---
 
-## 8. Engenharia de Contexto, Cartografia & Planejamento Atômico (`gsd-core` + `ralph-loop` + `code-floorplan` + `vibe-coding-toolkit` + `mcptoon` + `graphify`)
+## 8. Engenharia de Contexto, Cartografia & Planejamento Atômico (`gsd-core` + `ralph-loop` + `code-floorplan` + `vibe-coding-toolkit` + `mcptoon` + `graphify` + `nano-agent-harness` + `rust-anything`)
 
 - **GSD-Core & Memory Bank (`vibe-coding-toolkit`)**: Planejamento modular Spec-Driven (Discuss, Plan, Execute, Verify) com fatias atômicas de 2 a 5 minutos. Descarrega o estado da memória para arquivos leves no disco (`PROJECT.md`, `STATE.md`, `ROADMAP.md`), prevenindo a degradação de contexto (*Zero Context Decay*).
+- **Subagentes Ultraleves (`nano-agent-harness`)**: Harness minimalista em Python/Bash nativo para orquestrar agentes e delegar tarefas secundárias sem importar frameworks pesados (LangChain/CrewAI), reduzindo tokens de setup a quase zero.
+- **Binários Nativos de Alta Performance (`rust-anything` / `craft-anything`)**: Recomenda e executa a conversão de rotinas repetitivas ou scripts pesados de Python/Node em executáveis nativos em Rust (<6MB), garantindo execução sub-milissegundo offline e zero consumo de tokens de runtime.
 - **Ralph-Loop (Iteração Autônoma Persistente)**: Loop contínuo de auto-correção orientado pelo sistema de arquivos, iterando até alcançar 100% dos testes passando (`exit 0`) sem desperdiçar rodadas de prompts do usuário.
 - **Code-Floorplan**: Mapeamento visual em 4 camadas estruturais (Setores, Motores, Persistência, Pontes) para substituir leituras integrais de arquivos por plantas baixas cirúrgicas.
 - **mcptoon**: Compressão dinâmica de esquemas MCP em até 99% para blindar o orçamento de contexto.
@@ -116,17 +122,17 @@ Fundido diretamente no `@eco` a partir da metodologia de Boris Cherny (criador d
 
 ---
 
-## 9. Inteligência de Código e Raciocínio Estruturado (`sequential-thinking` + `context7` + `ContextZero`)
+## 9. Inteligência de Código e Raciocínio Estruturado (`sequential-thinking` + `context7` + `ContextZero` + `auto-ontology`)
 
 Camada de inteligência pré-implementação — acionada automaticamente antes de qualquer tarefa de código com impacto multi-arquivo:
 
 - **`sequential-thinking` (MCP Oficial — P1)**: Força raciocínio step-by-step estruturado antes de agir. Reduz backtracking 30–50% e erros de rota em tarefas arquiteturais. Auto-trigger em refatorações multi-arquivo e debugging não trivial.
 - **`context7` (Upstash MCP — P1)**: Injeta documentação versionada e precisa de bibliotecas no contexto antes de qualquer implementação. Elimina alucinações de API em stacks do ecossistema (PocketBase, Hono, Playwright, Tailwind). Auto-trigger ao detectar nome de biblioteca conhecida no pedido.
-- **`ContextZero` (Knowledge Graph Local — P2)**: PostgreSQL local com grafo de símbolos e dependências do codebase. Blast radius calculation: em vez de abrir 8 arquivos inteiros (~4.800 tokens), retorna os 3 arquivos afetados (~120 tokens). Complementa `graphify` e `code-floorplan`.
+- **`ContextZero` & `auto-ontology` (Grafo Semântico Local — P2)**: PostgreSQL local e ontologia automatizada (NVIDIA/auto-ontology) para modelar símbolos, dependências e regras de negócio. Blast radius calculation: em vez de abrir múltiplos arquivos inteiros (~4.800 tokens), retorna os nós e arestas estritamente afetados (~120 tokens), eliminando alucinações em sistemas complexos.
 
 **Stack canônico pré-implementação:**
 ```
-Tarefa → sequential-thinking → context7 → ContextZero → code-floorplan → código
+Tarefa → sequential-thinking → context7 → ContextZero/auto-ontology → code-floorplan → código
 ```
 
 ---
@@ -230,7 +236,20 @@ O `/eco` integra nativamente os pilares de otimização cognitiva e redução de
 
 ---
 
-## 15. Telemetria de Tokens & Relatório de Economia Obrigatório
+## 15. Harmonização de Comandos Nativos de Fluxo (`/plan`, `/compact`, `/grill-me`, `/goal`, `/debugging-and-error-recovery`)
+
+O `/eco` harmoniza e recomenda o acionamento dos comandos de fluxo do Antigravity conforme o estágio da tarefa para evitar retrabalho e proteger o contexto:
+
+1. **`/compact` (Higiene de Contexto Longo — P0)**: Recomendar proativamente quando a conversa ultrapassar múltiplos turnos extensos para condensar o histórico e liberar tokens na janela, operando em sincronia com `headroom` e `context-compress`.
+2. **`/debugging-and-error-recovery` (Stop-the-Line — P0)**: Nativo do `@eco` (Seção 7). Interrompe qualquer chute cego diante de erros, forçando isolamento da causa-raiz, reprodução determinística e prova de regressão.
+3. **`/plan` & `/grill-me` (Alinhamento & Spec-Driven Development — P1)**: 
+   - No `tier pro` (arquitetura, mudanças multi-arquivos, refatorações críticas), acionar `/grill-me` para esclarecer premissas ocultas antes do plano e `/plan` para estruturar o artefato de execução antes de qualquer alteração de código. Isso elimina o maior desperdício de tokens: ter que reescrever código mal especificado.
+   - Em tarefas atômicas ou cirúrgicas (`flash_lite` / `flash`), manter execução direta para não introduzir overhead desnecessário (regra Ponytail & Karpathy).
+4. **`/goal` (Execuções Autônomas Longas com Trava de Orçamento — P2)**: Indicado para objetivos que demandam persistência prolongada sem intervenção humana contínua. Deve ser acionado sob as travas do `paperclip-ai` (teto financeiro/orçamento de tokens) e Ralph Loop determinístico para evitar execuções descontroladas.
+
+---
+
+## 16. Telemetria de Tokens & Relatório de Economia Obrigatório
 
 Em cumprimento à diretriz global permanente do `@eco`, toda resposta ao usuário deve concluir com a aferição transparente da economia gerada pelo motor:
 - **Gasto Real**: Tokens consumidos na requisição otimizada com `@eco` (execução local, scripts pontuais, mcptoon, qualquer ingestão zero-tokens).

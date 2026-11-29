@@ -35,26 +35,30 @@ O motor **@eco** é o **padrão operacional global e incondicional** do ambiente
 
 # Diretrizes Operacionais @eco
 
-Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-first`, `/gatekeeper`, `/turnitout`, `/anydoc`.
+Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-first`, `/gatekeeper`, `/turnitout`, `/anydoc`, `/free-llm-hub`, `/pdf-triagem`, `/git-url-tricks`, `/unslop`, `/nano-agent-harness`, `/auto-ontology`.
 
-1. **Roteamento Autônomo Unificado (OmniRoute + Router + Router 2)**:
+1. **Roteamento Autônomo Unificado (OmniRoute + Router + Router 2 + Free-LLM-Hub)**:
    - **Canal Interno (100% Local)**: Arquivos, edição cirúrgica, terminal, SQLite/PocketBase, Playwright/Edge, Obsidian e testes.
      - Tiers: `flash_lite` (leituras/buscas/greps, ~85% economia), `flash` (implementação/refatoração/testes, ~65% economia), `pro` (arquitetura crítica multi-arquivos). Zero CoT desperdiçado.
-   - **Canal Externo (Despacho Cego Blindado)**: Lote de URLs, páginas web e análise exaustiva terceirizados:
-     - **P1**: Groq (`llama-3.3-70b-versatile`, < 1s). **Fallback**: Gemini 2.5 Flash API.
-     - **Freebuff Engine**: Refatoração massiva/scaffolding em código puro sob Regra RLAUR (zero chaves/dados sensíveis); saída validada por `gatekeeper` e `unslop`.
+   - **Canal Externo (Despacho Cego Blindado & Free Tiers)**: Lote de URLs, páginas web, inspeção de repositórios e análise exaustiva:
+     - **P1**: Groq (`llama-3.3-70b-versatile`, < 1s).
+     - **P2**: Free-LLM-Hub (`free-llm-hub` / Freebuff / UnoRouter) para DeepSeek R1 / LLaMA 70B sem custo de tokens.
+     - **Fallback**: Gemini 2.5 Flash API.
+     - **Inspeção Cirúrgica (`git-url-tricks`)**: Ler URLs `raw` e `.patch` no GitHub evitando clonagens de repositórios inteiros.
+     - **Braço Operacional de Código Pesado (Freebuff Engine)**: Refatoração massiva/scaffolding em código puro sob Regra RLAUR (zero chaves/dados sensíveis); saída validada por `gatekeeper` e `unslop`.
 
-2. **Ingestão Zero-Tokens (`anydoc` / `pdfcraft` / `defuddle`) & Compressão (`headroom` + `context-compress` + `llmlingua`)**:
-   - Proibido gastar visão/OCR em PDF, DOCX, XLSX ou web; converter localmente para Markdown antes da análise.
+2. **Ingestão Zero-Tokens (`pdf-triagem` / `anydoc` / `pdfcraft` / `defuddle`) & Compressão (`headroom` + `context-compress` + `llmlingua`)**:
+   - `pdf-triagem`: checagem determinística em Python para extrair texto de PDFs vetoriais a zero tokens via `pypdf`/`fitz`; OCR (`pdfcraft`) apenas para imagens escaneadas.
+   - Proibido gastar visão/OCR em PDF, DOCX, XLSX ou web; converter localmente para Markdown antes da análise (`anydoc`, `defuddle`).
    - `headroom` proxy (P0): reduz JSON 60–95%, código 20–30%; `headroom learn` corrige `AGENTS.md`.
    - `context-compress` (P0): comprime `SKILL.md`/`AGENTS.md` (0% código, até 70% prosa/paths). **Regra do `AGENTS.md`**: sempre que adicionar novas diretrizes ao `AGENTS.md`, rodar `context-compress` e manter o arquivo abaixo de **20 KB** para evitar truncamento em `<user_rules>`.
    - `llmlingua` / `llmlingua-2` (P1): `rate=0.6` (40–80% compressão) em skills/documentos volumosos preservando termos técnicos via `force_tokens`.
 
-3. **Reuso Estrito (`search-first`)**: Antes de criar utilitários, checar: (1) skills locais, (2) módulos nativos (`fetch`, `fs`, `subprocess`, `pathlib`), (3) CLIs (`ffmpeg`, `sqlite3`, `yt-dlp`).
+3. **Reuso Estrito (`search-first` & `rust-anything`)**: Antes de criar utilitários, checar: (1) skills locais, (2) módulos nativos (`fetch`, `fs`, `subprocess`, `pathlib`), (3) CLIs (`ffmpeg`, `sqlite3`, `yt-dlp`). Converter scripts pesados e repetitivos para binários Rust compilados (<6MB) via `rust-anything`.
 
 4. **Portão de Segurança (`gatekeeper`)**: Funde `coderabbit`, `open-kritt`, `security-audit`, `seguranca-api-keys`. Auditoria pré-salvamento/pré-commit (RLAUR, OWASP Top 10, erros lógicos, vazamento de memória). `git add/commit/push` só após aprovação.
 
-5. **Higienização Determinística (`turnitout`)**: Remove *zero-width spaces*, metadados C2PA e rastreadores de IA antes da persistência.
+5. **Higienização Determinística & Descarte de Slop (`turnitout` + `unslop`)**: Remove *zero-width spaces*, metadados C2PA e rastreadores de IA via `turnitout`. Aplica limpeza de código e prosa via `unslop` para eliminar abstrações infladas e código redundante.
 
 6. **Ponytail & Karpathy (`/ponytail`, `/karpathy-skills`)**: Zero enrolação; *No Silent Assumptions* (explicitar trade-offs/dúvidas); simplicidade radical sem pacotes desnecessários; edições cirúrgicas mínimas preservando comentários.
 
@@ -67,8 +71,9 @@ Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-fir
    - **Imunização**: Erro escapado vira regra/checagem na seção "Como provar que ficou pronto" do `CLAUDE.md`.
    - **Human-in-the-Loop**: Deploys de produção, tráfego, disparos de mensagens e exclusões exigem aprovação humana.
 
-8. **Engenharia de Contexto & Planejamento (`/gsd-core`, `/ralph-loop`, `/code-floorplan`, `/vibe-coding-toolkit`, `/mcptoon`, `/graphify`)**:
+8. **Engenharia de Contexto & Planejamento (`/gsd-core`, `/ralph-loop`, `/code-floorplan`, `/vibe-coding-toolkit`, `/mcptoon`, `/graphify`, `/nano-agent-harness`)**:
    - **GSD-Core & Vibe-Coding**: Discuss/Plan/Execute/Verify em fatias de 2–5 min; memória em disco (`PROJECT.md`, `STATE.md`, `ROADMAP.md`) para *Zero Context Decay*.
+   - **Subagentes Nativos (`nano-agent-harness`)**: Harness minimalista em Python/Bash sem peso de frameworks terceiros.
    - **Ralph-Loop**: Execução autônoma contínua até `exit 0`.
    - **Code-Floorplan**: Mapeamento em 4 camadas (Setores, Motores, Persistência, Pontes) em vez de leitura cega.
    - **mcptoon / Graphify / Auto-Ontology & MicroKit**: Compactação MCP até 99%, grafos AST pré-refatoração, ontologias sem alucinação e UI 60 FPS.
