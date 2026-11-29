@@ -39,3 +39,9 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 
 ### 4. Decks & Apresentações Nativas B2B/Aulas (`ppt-master`)
 - Conversão de roteiros, notas do Obsidian ou PDFs em arquivos `.pptx` nativos (formas editáveis, gráficos, animações e narração de *speaker notes*) usando templates da marca.
+
+### 5. Protocolo 19 Códigos Virais (Oney Araújo — `formato-roteiro`)
+- **Regra dos 2 Segundos + Benefício**: Gancho visual/verbal nos primeiros 2s seguido de benefício explícito para segurar retenção até 100%.
+- **Funil & Nicho**: Linguagem simples ("de 5ª série") no topo de funil; *"atacar outras bolhas sem sair da sua"* puxando tendências para o nosso nicho.
+- **Engajamento & Distribuição**: Responder comentários com **perguntas** (1→3) e distribuir em **3 em 1** (Reels + TikTok + Shorts) sem metadados/marca d'água.
+- **Banco de Referência**: Títulos, ganchos e CTAs consolidados em `Obsidian-Cofre-Montanha/Referencias/Codigo-Viral-19-Codigos-Oney-Araujo.md`.
