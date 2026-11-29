@@ -197,8 +197,9 @@ Unifica `paperclip-ai`, `godmode`, `free-llm-hub`, `airllm-engine`, `needle`, `n
 
 # Padrões Inegociáveis de Entrega & Sincronização
 
-1. **Links para Download Sempre Presentes**:
-   - Em toda e qualquer entrega, geração ou edição de arquivos, apresente **obrigatoriamente o link direto de download HTTP** (`http://127.0.0.1:8080/download?path=<caminho>`) para disparo instantâneo no navegador/Edge, acompanhado do link local (`file:///<caminho>`) para abertura direta no editor.
+1. **Links para Download Sempre Presentes (Blindagem Anti-KaTeX)**:
+   - Em toda e qualquer entrega, geração ou edição de arquivos, apresente **obrigatoriamente o link direto de download HTTP** (`http://127.0.0.1:8080/download?path=<caminho_url_encoded>`) para disparo instantâneo no navegador/Edge, acompanhado do link local (`file:///<caminho_url_encoded>`) para abertura direta no editor.
+   - **Regra inegociável de formatação de URL (Proibido `\[`):** Sempre converta barras invertidas `\` para `/` e codifique colchetes e espaços (`[` → `%5B`, `]` → `%5D`, espaço → `%20`, `&` → `%26`) nas URLs. Nunca emita `\[` cru no texto nem use `$\rightarrow$` para setas simples (use `→` Unicode), pois `\[` dispara o parser LaTeX/KaTeX e quebra toda a renderização da resposta.
 
 2. **Git Push Obrigatório (`sempre faça gitpush`)**:
    - Ao concluir alterações, correções ou novas features em qualquer repositório, execute **sempre e automaticamente** o ciclo de sincronização:
