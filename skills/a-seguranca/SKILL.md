@@ -22,8 +22,10 @@ Funde oficialmente **13 skills satélites**: `gatekeeper`, `Claude-BugHunter`, `
 
 1. **Matrizes de Ataque & Bug Bounty (`Claude-BugHunter`)**:
    - Varredura orientada por relatórios reais do HackerOne e matrizes de ataque para identificar brechas em APIs, rotas e formulários.
-2. **OWASP Top 10 sem Falsos Positivos (`open-kritt`, `security-audit`)**:
+2. **OWASP Top 10 & Trust Boundary sem Falsos Positivos (`open-kritt`, `security-audit`, `cloudflare/security-audit-skill`)**:
    - Verificação rigorosa de SQL Injection, Command Injection, Quebra de Autenticação (IDOR), SSRF e falhas de CORS.
+   - **Regra de Evidência Verificada**: Um candidato sem fronteira de confiança (*trust boundary*) violada, principal/recurso afetado e evidência reproduzível não é achado confirmado.
+   - **Dual-Mode & Sandboxing**: Operar em modo *Guidance* (leitura/triagem) por padrão e *Full Audit* apenas sob demanda explícita, executando alvos somente em sandbox isolado (sem rede externa, env vazio e `scratch/` isolado).
 3. **Revisão Sistemática de Código Pré-Merge (`review`, `coderabbit`)**:
    - Auditoria automatizada de pull requests e diffs locais, checagem de complexidade ciclomática, vazamentos de memória e aderência a padrões arquiteturais.
 4. **Defesa de CI/CD (`ghostaction-defense`)**:

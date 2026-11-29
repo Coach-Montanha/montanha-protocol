@@ -18,16 +18,19 @@ Funde oficialmente **17 skills satélites**: `impeccable`, `unslop` (Unslop Anyt
 
 ## 🧬 Protocolos & Padrões Fundidos
 
-### 1. Auditoria Unslop Anything (Visual + Estrutural)
+### 1. Auditoria Unslop Anything & Hallmark Floor (`unslop`, `hallmark`)
 Elimina sumariamente qualquer vestígio de estética "vibecoded" genérica de IA:
-1. *Superfície e Cores*: Substitui gradientes roxos/azuis de IA por paletas sóbrias com a regra 60-30-10 (60% neutro, 30% suporte escuro, 10% acento calibrado).
-2. *Bordas & Glows*: Substitui brilhos artificiais por bordas sutis de 1px (`border-white/[0.08]`) e sombras suaves multicamadas.
-3. *Microcopy Anti-Clichê (`unslop-ui`)*:
-   - Elimina tags flutuantes tipo `INTRODUCING...` e numerações falsas `01 //`.
+1. *Superfície e Cores*: Tokens obrigatórios em `:root`; substitui gradientes roxos/azuis de IA por paletas sóbrias com a regra 60-30-10 (60% neutro, 30% suporte escuro, 10% acento calibrado).
+2. *Bordas & Glows*: Substitui brilhos artificiais e card dentro de card por bordas sutis de 1px (`border-white/[0.08]`) e sombras suaves multicamadas.
+3. *CSS & Layout Floor (`hallmark`)*:
+   - Proibido `transition: all` e animar `width`, `height`, `top` ou `left` (use `transform`/`opacity`).
+   - `overflow-x: clip` em `html` e `body` (nunca `hidden` nem `100vw`); `:focus-visible` imediato e `prefers-reduced-motion: reduce` em toda animação.
+   - Hero (headline + 1 frase + CTA) visível em `1280×800` sem scroll; container travado em `1920px`; nunca uma palavra em itálico dentro de título romano.
+4. *Microcopy Anti-Clichê (`unslop-ui`)*:
+   - Elimina eyebrows em caixa alta/small-caps, tags tipo `INTRODUCING...`, numerações falsas `01 //`, métricas/depoimentos inventados e status dots decorativos.
    - Remove "botsplaining" (*"clique no botão acima para..."*) e subtítulos redundantes.
-   - Limpa badges falsos de status (`v2.4 / live`) desconectados de lógica real.
-4. *Iconografia Limpa*: Substitui emojis usados como ícones de botões por SVGs consistentes (`lucide-react` ou `@tabler/icons`).
-5. *Tipografia Refinada*: Números tabulares monoespaçados (`tabular-nums`) para dados e métricas; Inter/SF Pro para leitura.
+5. *Iconografia Limpa*: Substitui emojis usados como ícones de botões por SVGs consistentes (`lucide-react` ou `@tabler/icons`).
+6. *Tipografia Refinada*: Números tabulares monoespaçados (`tabular-nums`) para dados e métricas; Inter/SF Pro para leitura.
 
 ### 2. Física de Molas a 60 FPS (`emil-design-eng`, `stageshow`)
 - Microinterações baseadas em molas naturais (`damping: 25`, `stiffness: 300`) em vez de transições lineares duras ou curvas cúbicas artificiais.

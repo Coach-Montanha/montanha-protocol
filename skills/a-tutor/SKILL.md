@@ -27,3 +27,5 @@ Funde oficialmente **7 skills satélites**: `deep-tutor`, `criar-tutor-idioma`, 
    - Conversação contextualizada simulando situações reais (viagens, conferências internacionais, atendimento a alunos estrangeiros) com correções fonéticas e gramaticais imediatas.
 3. **Documentários Técnicos Interativos (`papermorph`)**:
    - Transforma relatórios e artigos densos em visualizações didáticas no navegador.
+4. **Ilustrações Técnicas Isométricas Interativas (`wheresryan22/anatomy`)**:
+   - *"The object is the explanation"*: explica sistemas, arquiteturas e algoritmos complexos como objetos físicos isométricos interativos em SVG/WebGL em vez de caixas e setas genéricas.
