@@ -19,6 +19,7 @@ Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-t
 ## 🧬 Metodologias & Scripts Fundidos
 
 ### 1. SPIN Selling Fitness (Vendas Consultivas de Alta Conversão)
+- **Compra como Engenharia**: O cliente moderno avalia lógica, prova e risco antes de decidir — conduza o diagnóstico com estrutura clara e execução diária consistente.
 - **Situação**: Diagnosticar rotina e histórico ("Quantas vezes por semana você tem conseguido treinar hoje?").
 - **Problema**: Evidenciar a dor oculta ("O que fez você parar nas tentativas anteriores? Dores, falta de tempo ou treino monótono?").
 - **Implicação**: Amplificar visceralmente o custo da inércia ("Se você continuar mais 6 meses nessa mesma rotina, como vai estar sua disposição e saúde no final do ano?").

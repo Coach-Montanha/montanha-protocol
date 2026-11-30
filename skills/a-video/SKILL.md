@@ -34,3 +34,8 @@ Funde oficialmente **20 skills satélites**: `montanha-video-studio`, `claude-an
 
 ### 4. Master Prompt Brand Reveal 9:16 (`prompt-brand-reveal-916`)
 - Vinhetas de revelação de marca em 5s vertical 4K, com física de molas elásticas, glow halo e sound design síncrono.
+
+### 5. Padrões de Edição Viral 9:16 (Bônus *Código Viral*)
+- **Captura 4K Nativa**: Gravar sempre na câmera nativa em 4K antes de importar/cortar para manter nitidez.
+- **Split-Screen & Fundo Verde**: Dividir tela (principal + B-roll/reação) e sobrepor prints/posts para comentários visuais rápidos.
+- **Legendas Limpas**: Tipografia de alta legibilidade (ex.: Montserrat), sombra de contraste e **sem efeitos/transições piscantes** que cansam a leitura.

@@ -45,3 +45,8 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Funil & Nicho**: Linguagem simples ("de 5ª série") no topo de funil; *"atacar outras bolhas sem sair da sua"* puxando tendências para o nosso nicho.
 - **Engajamento & Distribuição**: Responder comentários com **perguntas** (1→3) e distribuir em **3 em 1** (Reels + TikTok + Shorts) sem metadados/marca d'água.
 - **Banco de Referência**: Títulos, ganchos e CTAs consolidados em `Obsidian-Cofre-Montanha/Referencias/Codigo-Viral-19-Codigos-Oney-Araujo.md`.
+
+### 6. Formatos Virais & Batching (`Módulo 2` & `Viral Planner`)
+- **Zero Auto-Apresentação no Topo de Funil**: Nunca abrir vídeo/perfil com *"oi, eu sou..."*; abrir direto na dor ou curiosidade do nicho.
+- **Formatos *Faceless* (Sem Aparecer)**: Roteiro pronto antes de gravar (nunca improvisar escrevendo e falando); priorizar narração humana com ênfase sobre B-roll/tela.
+- **Batching (Viral Planner)**: Separar criação (roteiro + legenda) da gravação em lote para manter constância diária.
