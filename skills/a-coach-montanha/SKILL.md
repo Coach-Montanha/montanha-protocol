@@ -55,6 +55,10 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
   3. *Bird-Dog*: Extensão perna/braço opostos com tronco imóvel e punho cerrado para co-contração neural.
 - **Kelly Starrett Joint Torque**:
   - "Rasgar o chão com os pés" no agachamento e "quebrar a barra ao meio" no supino e overhead.
+- **Regulação Somática & Tensões Emocionais (*Workshop Anatomia Emocional*)**:
+  - Alunos com rigidez crônica em **mandíbula/cervical**, **diafragma travado** ou **peito apertado** frequentemente carregam sobrecarga simpática (não apenas encurtamento mecânico).
+  - Aplicar desbloqueios simples antes do treino ou na recuperação: toque no masseter/digástrico, expiração prolongada, abertura/toque torácico e contenção para baixar o tônus de estresse sem perder potência.
+  - Referência completa (7 Couraças, Raiva/Medo/Tristeza, Curva Orgástica): `Obsidian-Cofre-Montanha/Referencias/Workshop-Anatomia-Emocional.md`.
 
 ---
 
