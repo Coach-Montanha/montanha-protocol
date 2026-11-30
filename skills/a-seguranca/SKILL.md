@@ -6,7 +6,7 @@ description: Portao Mestre de Auditoria de Seguranca, Blindagem de Credenciais R
 # 🛡️ `/a-seguranca` (ou `/gatekeeper`, `@gatekeeper`) — Portão Mestre de Segurança & Auditoria
 
 O **`/a-seguranca`** é a muralha de segurança obrigatória pré-commit e pré-deploy de todo o ecossistema, garantindo proteção contra vulnerabilidades, injeções e vazamentos de segredos.
-Funde oficialmente **13 skills satélites**: `gatekeeper`, `Claude-BugHunter`, `security-audit`, `coderabbit`, `review`, `open-kritt`, `skillspector`, `ghostaction-defense`, `seguranca-api-keys`, `turnitout`, `osint-footprint`, `deepeval`, `sugestao-ativa`.
+Funde oficialmente **14 skills satélites**: `gatekeeper`, `safe-anything`, `Claude-BugHunter`, `security-audit`, `coderabbit`, `review`, `open-kritt`, `skillspector`, `ghostaction-defense`, `seguranca-api-keys`, `turnitout`, `osint-footprint`, `deepeval`, `sugestao-ativa`.
 
 ---
 
@@ -32,3 +32,5 @@ Funde oficialmente **13 skills satélites**: `gatekeeper`, `Claude-BugHunter`, `
    - Blindagem contra injeções de scripts maliciosos em workflows do GitHub Actions.
 5. **Higienização Determinística (`turnitout`)**:
    - Remoção automática de caracteres invisíveis Unicode (*zero-width spaces*), rastreadores de IA e metadados C2PA antes do salvamento final.
+6. **Scanner Nativo em Rust (`safe-anything` — `v1.2.0` instalado)**:
+   - Varredura local pré-commit ultrarrápida (110 regras, 9 linguagens, 15 lockfiles) para código, segredos, configs mobile/cloud e **setups de agentes de IA** (`safe-anything . --offline --fail-on high`).

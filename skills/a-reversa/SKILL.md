@@ -26,3 +26,4 @@ Funde oficialmente **22 skills satélites**: `replica`, `replica-*` (11 sub-skil
 ### Módulos Especiais de Descompilação
 - **APKs & Android (`apktool-modifier`)**: Descompilação em smali, ajuste de permissões no `AndroidManifest.xml` e reassinatura com chave própria.
 - **Engenharia Reversa Visual (`screenshot-to-code`)**: Conversão direta de prints de telas ou mockups do Figma em código HTML/Tailwind limpo a 60 FPS.
+- **Hardware USB (`usb-rea` — `pip install usb-rea`)**: Inferência de protocolo byte a byte a partir de capturas `pcap`/`pcapng` (USBPcap/usbmon) com geração automática de driver aberto `pyusb` e relatório Markdown.
