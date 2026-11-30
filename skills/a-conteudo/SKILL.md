@@ -50,3 +50,7 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Zero Auto-Apresentação no Topo de Funil**: Nunca abrir vídeo/perfil com *"oi, eu sou..."*; abrir direto na dor ou curiosidade do nicho.
 - **Formatos *Faceless* (Sem Aparecer)**: Roteiro pronto antes de gravar (nunca improvisar escrevendo e falando); priorizar narração humana com ênfase sobre B-roll/tela.
 - **Batching (Viral Planner)**: Separar criação (roteiro + legenda) da gravação em lote para manter constância diária.
+
+### 7. Storytelling de Alta Performance & Executivos 40+ (Acervo *André Assunção*)
+- **Estrutura em 6 Atos**: *Incidente Inicial (0–15%) → Tempestade Química (15–30%) → Reconfiguração/Escolha → Flow (60–75%) → Linha de Chegada → Legado (o que resta quando o ego silencia)*.
+- **Metáfora do Caça a Jato (Tanque Vazio)**: Excelente gancho para executivos/alunos 40+ em alta velocidade externa, mas com painel biológico piscando (sono curto, modo sobrevivência).

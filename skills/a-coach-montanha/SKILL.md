@@ -43,6 +43,10 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
 ### 3. Sistemas de Força Bruta & Periodização (`strength-systems-programming`, `nsca-conditioning-standards`)
 - **Modelos Lineares & Ondulatórios**: Starting Strength (3x5 linear), Texas Method (Volume 5x5, Recuperação Leve, Intensidade 1x5/1RM) e Wendler 5/3/1 (com Joker Sets e FSL).
 - **Autorregulação RPE / RIR (Mike Tuchscherer)**: RIR 1 a 3 para hipertrofia miofibrilar e sarcoplasmática; RPE 8 a 9.5 para força máxima sem falha concêntrica prematura.
+- **Endurance & Longevidade 50+ (Autorregulação Prática)**:
+  - *Teste dos 20 Minutos*: Acordou exausto? Treinar leve por 20 min (piorou → encerrar; melhorou → seguir; igual → manter leve).
+  - *Regra Anti-Compensação*: Perdeu um treino, esqueça e siga a planilha normal (proibido dobrar volume no dia seguinte).
+  - *Escala Respiratória de 10s*: Ritmo Moderado = respiração recupera em 10s (sustentável); sono como âncora #1 acima dos 40–50 anos.
 
 ### 4. Biomecânica da Coluna & Mobilidade Articular (`supple-leopard-mobility`)
 - **Stuart McGill Big 3 (Prevenção e Reabilitação de Lombar)**:
