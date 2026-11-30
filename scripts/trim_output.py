@@ -15,6 +15,7 @@ Uso:
 
 import sys
 import re
+import shlex
 import subprocess
 import argparse
 
@@ -74,7 +75,14 @@ def main():
     args = parser.parse_args()
 
     if args.command:
-        proc = subprocess.Popen(args.command, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        cmd_parts = shlex.split(args.command, posix=(sys.platform != "win32"))
+        if not cmd_parts:
+            parser.error("--command cannot be empty")
+        try:
+            proc = subprocess.Popen(cmd_parts, shell=False, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        except FileNotFoundError:
+            print(f"[ @eco trimmer: command not found: {cmd_parts[0]} ]")
+            sys.exit(127)
         stdout, _ = proc.communicate()
         filtered = trim_text(stdout)
         print(filtered)
