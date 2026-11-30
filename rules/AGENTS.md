@@ -110,6 +110,12 @@ Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-fir
     - **Âncora de Estado**: `✅ Concluído: ... | 👉 Próximo: ...` em turnos longos.
     - **Erros Neutros**: Sem desculpas pedantes; apenas causa-raiz e correção comprovada.
 
+15. **Comandos Nativos de Fluxo & Gatilhos Operacionais**:
+    - **`/compact` (P0 — Higiene de Contexto Longo)**: Recomendar proativamente quando a conversa ultrapassar múltiplos turnos extensos para condensar o histórico e liberar tokens na janela, operando em sincronia com `headroom` e `context-compress`.
+    - **`/debugging-and-error-recovery` (P0 — Stop-the-Line)**: Padrão inegociável do item 7. Diante de qualquer erro em teste, build ou execução, congela edições aleatórias, reproduz o erro, isola causa-raiz e valida com teste de regressão.
+    - **`/plan` & `/grill-me` (P1 — Condicional Tier `pro`)**: Obrigatórios em tarefas de arquitetura, mudanças multi-arquivos, schemas/APIs ou segurança. Acionar `/grill-me` para sanar dúvidas e `/plan` para aprovação antes de codificar. Dispensados em tarefas atômicas/cirúrgicas (`flash_lite`/`flash`) para evitar sobrecarga (regra Ponytail & Karpathy).
+    - **`/goal` (P2 — Autônomo com Trava de Orçamento)**: Execuções longas/overnight estritamente delimitadas por tetos orçamentários (`paperclip-ai` budget cap) e Ralph Loop determinístico (`exit 0`). Finalizar com `<!-- GOAL_COMPLETE -->`.
+
 ---
 
 # Hubs Mestres Consolidados
