@@ -67,6 +67,7 @@ Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-fir
    - **Stop Hooks (Exit Code 2)**: Falha em teste/typecheck/build bloqueia finalização para correção autônoma.
    - **Princípio da Sonda**: Todo teste deve provar que reprova erro deliberadamente plantado.
    - **Revisor Cego**: Entregas complexas auditadas por subagente somente-leitura (`Read, Glob, Grep`).
+   - **Execução Paralela & UI Runtime**: Em subagentes/`/swarm`, manter **1 dono por arquivo** (proporção `2–4 implementadores : 1 verificador`); em UI, *screenshot prova aparência, interação + reload provam comportamento*.
    - **No Shotgun Debugging**: Isolar causa-raiz (5 Porquês), corrigir pontualmente e validar com teste de regressão.
    - **Imunização**: Erro escapado vira regra/checagem na seção "Como provar que ficou pronto" do `CLAUDE.md`.
    - **Human-in-the-Loop**: Deploys de produção, tráfego, disparos de mensagens e exclusões exigem aprovação humana.

@@ -23,6 +23,10 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 ### 1. Hierarquia Organizacional de Agentes (`paperclip-ai`)
 - Estruturação de papéis autônomos: **CEO** (visão estratégica), **CTO** (arquitetura e qualidade), **Dev** (implementação cirúrgica), **Copywriter** (editorial e conversão) e **Reviewer** (auditoria cega).
 - Teto de gastos (*Budget Caps*) rígido por agente para evitar loops infinitos e vazamento de tokens.
+- **Execução Paralela Segura (Agnóstica de Modelo / Hydrogen-Ready)**:
+  - *Ownership Único por Arquivo*: Em `/swarm` ou subagentes paralelos, cada arquivo editado tem **1 único dono** (ou usa `workspace: "share"` com merge antes de encerrar).
+  - *Proporção `2–4 : 1`*: 1 Verificador frio (somente-leitura/testes) auditando a entrega de 2 a 4 workers implementadores.
+  - *Contrato de Build (5 linhas em `BUILD.md`)* apenas em tarefas grandes: Resultado, Entradas, Restrições, Dono por arquivo e Prova (comandos + aceite).
 
 ### 2. Multi-Modelo Concorrente no Estilo Godmode (`godmode`)
 - Disparo paralelo da mesma solicitação para múltiplos modelos de ponta simultaneamente (Gemini, DeepSeek R1, GPT-4o, LLaMA 3.3 via UnoRouter/OpenRouter).
