@@ -5,6 +5,7 @@
 
 $RepoBase = "https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main"
 $MasterSkills = @(
+    "eco",
     "a-agente", "a-atendimento", "a-browser", "a-coach-montanha", "a-conteudo",
     "a-desktop", "a-gsd", "a-healing", "a-impeccable", "a-infra",
     "a-legal", "a-obsidian", "a-procedimento", "a-reversa", "a-seguranca",
@@ -13,11 +14,13 @@ $MasterSkills = @(
 
 Write-Host "🌿 Eco Protocol Installer — Suite Master Skills" -ForegroundColor Green
 
-# Determinar diretório de destino
+# Determinar diretório de destino (suporta Antigravity, .agents/skills universal, Claude e Cursor)
 if ($Platform -eq "claude") {
     $BaseDir = "$HOME\.claude\skills"
 } elseif ($Platform -eq "cursor") {
     $BaseDir = "$PWD\.cursor\skills"
+} elseif ($Platform -eq "agents") {
+    $BaseDir = "$PWD\.agents\skills"
 } else {
     $BaseDir = "$HOME\.gemini\config\skills"
 }

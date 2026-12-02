@@ -6,6 +6,7 @@ PLATFORM="${2:-antigravity}"
 REPO_BASE="https://raw.githubusercontent.com/Coach-Montanha/montanha-protocol/main"
 
 MASTER_SKILLS=(
+    "eco"
     "a-agente" "a-atendimento" "a-browser" "a-coach-montanha" "a-conteudo"
     "a-desktop" "a-gsd" "a-healing" "a-impeccable" "a-infra"
     "a-legal" "a-obsidian" "a-procedimento" "a-reversa" "a-seguranca"
@@ -18,6 +19,8 @@ if [ "$PLATFORM" == "claude" ]; then
     BASE_DIR="$HOME/.claude/skills"
 elif [ "$PLATFORM" == "cursor" ]; then
     BASE_DIR="$(pwd)/.cursor/skills"
+elif [ "$PLATFORM" == "agents" ]; then
+    BASE_DIR="$(pwd)/.agents/skills"
 else
     BASE_DIR="$HOME/.gemini/config/skills"
 fi
@@ -40,6 +43,11 @@ for s in "${SKILLS_TO_INSTALL[@]}"; do
     curl -fsSL "$REPO_BASE/skills/$s/README.md" -o "$TARGET_FOLDER/README.md" 2>/dev/null || true
     echo -e "  \033[0;32m✅ [$s] instalada com sucesso.\033[0m"
 done
+
+# Instalar diretiva global de eficiência AGENTS.md
+RULES_DIR="$HOME/.gemini/config/plugins/efficiency-toolkit/rules"
+mkdir -p "$RULES_DIR"
+curl -fsSL "$REPO_BASE/rules/AGENTS.md" -o "$RULES_DIR/AGENTS.md" 2>/dev/null || true
 
 echo ""
 echo -e "\033[0;36m🎉 Instalação concluída com sucesso!\033[0m"

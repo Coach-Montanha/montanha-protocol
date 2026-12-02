@@ -27,7 +27,8 @@ Aplicado automaticamente para tarefas pesadas da web (varredura de múltiplos UR
 - **Inspeção Cirúrgica Web (`git-url-tricks`)**: Prioriza extração via URLs brutas do GitHub (`raw.githubusercontent.com`, `.diff`, `.patch`) em vez de clonar repositórios inteiros (`git clone`), cortando I/O de disco e leitura excessiva de arquivos.
 - **Braço Operacional de Código Pesado (Freebuff Engine)**: Acionado de forma condicional para tarefas de refatoração massiva de código e geração de scaffolds volumosos a custo zero de tokens.
   - *Blindagem de Segurança RLAUR*: Sanitização prévia obrigatória — jamais expor segredos, `.env`, chaves de API, credenciais ou dados pessoais de clientes/alunos.
-  - *Quality Gate Local*: Todo retorno é auditado localmente por `gatekeeper` (segurança) e `unslop` (higienização de código e anti-slop) antes da persistência.
+  - *Quality Gate Local*: Todo retorno é auditado localmente por `gatekeeper` + `safe-anything` (scanner Rust pré-commit) e `unslop` + `Hallmark` (higienização de código e anti-slop de UI) antes da persistência.
+- **Execução Paralela & UI Runtime**: Em `/swarm` ou subagentes, manter **1 dono por arquivo** (`2–4 implementadores : 1 verificador`); em UI, *screenshot prova aparência, interação + reload provam comportamento*.
 - **Diretriz de Retorno**: Formato bruto, cirúrgico e direto (JSON ou Markdown limpo), sem saudações, cortesias ou preâmbulos.
 
 ---
@@ -52,7 +53,7 @@ Docs/Atas/PDFs     → anydoc → llmlingua-2 (40–80%) → análise
 ## 3. Ingestão Local Zero-Tokens (`pdf-triagem` + `pdfcraft` + `anydoc` + `defuddle`)
 
 Proibido gastar tokens de modelos multimodais caros ou de OCR na leitura de documentos e páginas web quando ferramentas locais offline estiverem disponíveis:
-- **Triagem Determinística de PDFs (`pdf-triagem`)**: Executa triagem local instantânea em Python antes de qualquer inferência. Se o documento contiver camada de texto vetorial, extrai diretamente com zero tokens via `pypdf`/`fitz`. Apenas PDFs escaneados ou baseados exclusivamente em imagens são encaminhados para `pdfcraft` (OCR cirúrgico), economizando até 95% de tokens.
+- **Triagem Determinística de PDFs em 3 Níveis (`pdf-triagem`)**: (1) PDF digital → extração imediata a zero tokens via `pypdf`/`anydoc`/`pdfcraft`; (2) PDF escaneado impresso/tabelado → **LiteParse + OCRia-nano-1** (`lit parse ... --format markdown`) em CPU local; (3) Manuscritos/gráficos → VLM. Economiza até 95% de tokens.
 - **Formulários e PDFs Complexos (`pdfcraft`)**: Processar e extrair texto localmente via CLI nativa offline.
 - **Arquivos Office (Word, Excel, PPT) e CSVs (`anydoc`)**: Converter instantaneamente em Markdown limpo (GitHub-Flavored) sem gastar tokens com parsers remotos.
 - **Páginas e Artigos Web (`defuddle` / `git-url-tricks`)**: Extrair corpo limpo em Markdown sem ruído de layout via `defuddle`. Para o GitHub, usar endpoints `raw` e `.patch` via `git-url-tricks`.
