@@ -6,11 +6,12 @@ description: Navegacao Web Autonoma, Scraping Furtivo Antibot, Playwright e Hand
 # 🌐 `/a-browser` — Navegação Web Autônoma, Scraping Furtivo & Handover no Microsoft Edge
 
 O **`/a-browser`** é o hub central de automação web, coleta de dados sem bloqueios e navegação inteligente no Microsoft Edge do Ecossistema Montanha.
-Funde oficialmente **7 skills satélites**: `agent-browser`, `stealth-browser`, `scrapling`, `ScrapeGraphAI`, `firecrawl`, `agent-reach`, `browser-handover`, `playwright`, `defuddle`.
+Funde oficialmente **8 skills satélites**: `agent-browser`, `api-anything`, `stealth-browser`, `scrapling`, `ScrapeGraphAI`, `firecrawl`, `agent-reach`, `browser-handover`, `playwright`, `defuddle`.
 
 ---
 
 ## ⚡ Motor `@eco` & Padrão Microsoft Edge Only
+- **API-First antes do Browser (`api-anything`)**: Antes de abrir navegador para ler dados web, verificar se há endpoint HTTP direto via `npx -y api-anything call <site> <op> --fields ... --max-tier 1` (JSON enxuto sem abrir Edge/Playwright).
 - **Microsoft Edge Obrigatório**: Toda automação, Playwright e inspeção roda estritamente no Microsoft Edge (`channel: 'msedge'`), aproveitando cookies e sessão ativa do usuário.
 - **Ingestão Zero-Tokens**: Conteúdos de páginas são convertidos localmente para Markdown limpo via `defuddle` ou `firecrawl` antes de qualquer inferência, poupando tokens de visão.
 

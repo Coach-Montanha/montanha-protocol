@@ -6,7 +6,7 @@ description: Hub Mestre de Engenharia Reversa (Deep, Visual, Full, Binarios, APK
 # 🧬 `/a-reversa` (ou `/replica`, `@replica`) — Hub Mestre de Engenharia Reversa & Reconstrução Clean-Room
 
 O **`/a-reversa`** é a central de engenharia reversa determinística, descompilação, análise de binários/APKs, clonagem visual e reconstrução limpa (clean-room) do Ecossistema Montanha.
-Funde oficialmente **22 skills satélites**: `replica`, `replica-*` (11 sub-skills de ciclo de vida), `engenhariareversa` (deep, visual, full), `apktool-modifier`, `projetor-hy320-otimizador`, `reverse-api-recorder`, `rea`, `clonar-interface-mimic`, `screenshot-to-code`, `craft-anything`.
+Funde oficialmente **23 skills satélites**: `replica`, `replica-*` (11 sub-skills de ciclo de vida), `engenhariareversa` (deep, visual, full), `apktool-modifier`, `projetor-hy320-otimizador`, `reverse-api-recorder`, `api-anything`, `rea`, `clonar-interface-mimic`, `screenshot-to-code`, `craft-anything`.
 
 ---
 
@@ -27,3 +27,4 @@ Funde oficialmente **22 skills satélites**: `replica`, `replica-*` (11 sub-skil
 - **APKs & Android (`apktool-modifier`)**: Descompilação em smali, ajuste de permissões no `AndroidManifest.xml` e reassinatura com chave própria.
 - **Engenharia Reversa Visual (`screenshot-to-code`)**: Conversão direta de prints de telas ou mockups do Figma em código HTML/Tailwind limpo a 60 FPS.
 - **Hardware USB (`usb-rea` — `pip install usb-rea`)**: Inferência de protocolo byte a byte a partir de capturas `pcap`/`pcapng` (USBPcap/usbmon) com geração automática de driver aberto `pyusb` e relatório Markdown.
+- **Web-to-API (`api-anything` — `npx -y api-anything`)**: Aprende tráfego de sites sem API oficial e expõe leituras em JSON (`tier: 1` HTTP puro) via CLI/MCP com filtro `--fields`.
