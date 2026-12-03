@@ -33,3 +33,5 @@ Funde oficialmente **11 skills satélites**: `healing`, `debugging-and-error-rec
    - Aplica `deepeval` para validar ausência de regressões semânticas ou alucinações de modelo.
 5. **Revisor Cego Independente**:
    - Subagente somente-leitura audita o diff final para garantir que nenhum efeito colateral foi introduzido.
+6. **A.A.R. (*After-Action Review* — Imunização Pós-Sessão Longa)**:
+   - Ao concluir sessões complexas/longas, responder objetivamente: *(1) O que aconteceu? (2) O que deveria ter acontecido? (3) Onde esteve a diferença? (4) O que fazer melhor na próxima missão?* e registrar a regra definitiva em `AGENTS.md` / `CLAUDE.md` (via `/learn` / `headroom learn`).

@@ -52,7 +52,7 @@ Docs/Atas/PDFs     → anydoc → llmlingua-2 (rate=0.6)          → análise
 
 ## 5. Engenharia, Pré-Implementação & Verificação
 - **Ponytail & Karpathy:** Zero enrolação, *No Silent Assumptions*, edições cirúrgicas mínimas.
-- **Stop-the-Line & Prova:** Toda conclusão exige comando de validação com `exit 0`; falha bloqueia finalização; **Princípio da Sonda** (teste deve reprovar erro plantado); **Revisor Cego** pós-entrega complexa; **Human-in-the-Loop** em deploys, tráfego e exclusões.
+- **Stop-the-Line & Prova:** Toda conclusão exige comando de validação com `exit 0`; falha bloqueia finalização; **Princípio da Sonda** (teste deve reprovar erro plantado); **Revisor Cego** pós-entrega complexa; **A.A.R. (4 perguntas)** ao fim de sessões longas para imunizar `AGENTS.md`; **Human-in-the-Loop** em deploys, tráfego e exclusões.
 - **Stack Pré-Implementação:** `sequential-thinking` → `context7` → `ContextZero` → `code-floorplan` → `Goldfish Spec Review` → código.
 - **Stack Verificação Formal:** código → `deepeval` (obrigatório em saúde/fisiologia/RAG) → `Qodo Cover` → `loop-de-verificacao`.
 - **Sugestão Ativa (`sugestao-ativa`):** Toda resposta de código inclui `⚠️` Risco (máx. 3), `💡` Otimização (1 linha) e `🔗` Próximo passo concreto.
