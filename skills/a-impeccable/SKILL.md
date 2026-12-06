@@ -39,3 +39,4 @@ Elimina sumariamente qualquer vestígio de estética "vibecoded" genérica de IA
 ### 3. Apple Bento Grid & HIG Apple (`apple-design`, `apple-bento-grid`)
 - Cantos contínuos (squircle) via `rounded-2xl` ou `rounded-3xl`.
 - Contenção visual rígida, hierarquia tipográfica precisa e separação clara entre áreas de toque e áreas de leitura.
+- **Open Graph Obrigatório (WhatsApp/Social):** Toda página/landing inclui `<meta property="og:title">`, `<meta property="og:description">` e `<meta property="og:image">` (`1200×630 px`) para nunca chegar "vazia" em prévias.

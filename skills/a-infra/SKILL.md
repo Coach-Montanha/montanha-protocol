@@ -22,8 +22,9 @@ Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
 
 1. **Backends Ultrarrápidos em Web Standards (`hono`, `pocketbase`)**:
    - Rotas, webhooks de pagamento Pix e APIs com latência sub-milissegundo consumindo menos de 50MB de RAM.
-2. **Hospedagem Gratuita 24/7 (`oracle-cloud-vps`)**:
-   - Instâncias gratuitas permanentes na Oracle Cloud (até 4 OCPUs ARM e 24GB de RAM) para serviços ininterruptos.
+2. **Hospedagem Gratuita 24/7 (`oracle-cloud-vps` & `gcp-always-free`)**:
+   - **Oracle Cloud:** Instâncias gratuitas permanentes (até 4 OCPUs ARM e 24GB de RAM).
+   - **Google Cloud Always Free (regiões EUA):** 1 VM `e2-micro` + 30 GB disco, Cloud Run (2M req/mês), BigQuery (1 TB/mês) e 5 GB Storage — configurar **alerta de gastos** obrigatório.
 3. **Hub Agregador de Cotas de IA Gratuitas (`free-llm-hub`)**:
    - Acesso a mais de 600 modelos de ponta sem custo de tokens para raciocínio contínuo do ecossistema.
 4. **Micro-Modelos Locais de Linguagem (`minimind`)**:
@@ -32,3 +33,6 @@ Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
    - Player e reprodutor com letras sincronizadas LRCLIB, equalizador AutoEq e normalização de volume EBU R128.
 6. **Acervo Audiovisual Self-Hosted (`immich`)**:
    - Gestão privada de fotos e vídeos via Docker Compose para B-rolls e registros de alunos (substituto Anti-SaaS do Google Fotos).
+7. **Utilitários Nativos em Rust (`OpenIDEA` & `SectorForge`)**:
+   - **`OpenIDEA` (`v0.1.57`):** IDE leve em Rust (~169 MB RAM, abertura < 1s) ideal para notebooks com pouca memória.
+   - **`SectorForge`:** Recuperador portátil de arquivos em HDs/HDDs (`SectorForge-windows-x64.exe` / `sf-cli`).
