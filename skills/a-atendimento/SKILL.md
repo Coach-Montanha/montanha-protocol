@@ -36,3 +36,8 @@ Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-t
 
 ### 5. Prospecção B2B & Parcerias Estratégicas (`prospeccao-b2b`)
 - Mapeamento de empresas locais, estúdios de fisioterapia e médicos ortopedistas para programas de saúde corporativa e encaminhamento cruzado.
+
+### 6. Dinâmica de Negociação & Influência Ética (Robert Greene)
+- **Lei 8 (Isca):** Usar diagnóstico/material gratuito para o lead vir até você no controle da conversa.
+- **Lei 9 & 43 (Demonstração & Interesse):** Nunca debater no grito; demonstrar prova e apelar para o ganho real do cliente (Lei 13).
+- **Lei 31 & 45 (Opções & Mudança Gradual):** Conduzir fechamento com duas opções favoráveis (Plano A vs. B) e apresentar mudanças de rotina como evolução natural.

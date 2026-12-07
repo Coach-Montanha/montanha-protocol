@@ -23,10 +23,11 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - Varredura em tempo real dos últimos 30 dias no Reddit, X, YouTube e comunidades para extrair dores reais da audiência.
 - Ingestão offline via `yt-dlp` e transcrição determinística via `faster-whisper`.
 
-### 2. Arquétipos Persuasivos (Jung & Robert Greene)
+### 2. Arquétipos Persuasivos (Jung & Robert Greene — *48 Leis do Poder*)
 - **Gancho da Sombra**: Evoca a dor ou frustração que a pessoa tenta esconder do personal.
 - **O Rebelde**: Desmonta mitos tradicionais da indústria fitness com ciência de trincheira.
 - **O Sábio Prático**: Traduz fisiologia complexa em ações aplicáveis amanhã de manhã.
+- **Leis de Atenção & Posicionamento (Greene)**: Lei 4 (concisão/mistério), Lei 6 (destaque visual imediato), Lei 16 (escassez estratégica), Lei 30 (execução aparentemente sem esforço), Lei 46 (humanidade/imperfeição controlada).
 
 ### 3. A Esteira de 30 Dias em 7 Fluxos
 1. *Áudio Bruto de 15 min*: Despejo de ideias do especialista.
