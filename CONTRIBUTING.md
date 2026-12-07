@@ -27,8 +27,8 @@ Toda contribuição (Pull Request) deve seguir rigorosamente os princípios do p
 
 1. Faça um Fork do projeto:
    ```bash
-   git clone https://github.com/SEU-USUARIO/eco-protocol.git
-   cd eco-protocol
+   git clone https://github.com/Coach-Montanha/montanha-protocol.git
+   cd montanha-protocol
    git checkout -b feature/minha-melhoria
    ```
 
