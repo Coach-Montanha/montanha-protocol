@@ -43,6 +43,12 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
 ### 3. Sistemas de Força Bruta & Periodização (`strength-systems-programming`, `nsca-conditioning-standards`)
 - **Modelos Lineares & Ondulatórios**: Starting Strength (3x5 linear), Texas Method (Volume 5x5, Recuperação Leve, Intensidade 1x5/1RM) e Wendler 5/3/1 (com Joker Sets e FSL).
 - **Autorregulação RPE / RIR (Mike Tuchscherer)**: RIR 1 a 3 para hipertrofia miofibrilar e sarcoplasmática; RPE 8 a 9.5 para força máxima sem falha concêntrica prematura.
+- **Precision Point Training (Marker Rep, Quality Ratios & 8 Perfis)**:
+  - *Marker Rep & Strong Sets Auto-Stop*: Diferenciar **Strong Reps** (velocidade constante) de **Weak Reps** (desaceleração). A *Marker Rep* é a rep exata em que a velocidade cai. Se ela normalmente ocorre na 3ª rep e passa a ocorrer na 2ª, o aluno perdeu força plena — **encerrar séries daquele grupamento**.
+  - *Quality Ratio*: Registrar como `Fortes/Fracas + RIR` (ex.: `7/2, 1 RIR`).
+  - *8 Perfis de Resposta (Responsive Lifters)*: Classificar o aluno antes de prescrever: **Precision** (norma 2-to-3/2-to-4), **Intensity** (falha, rest-pause, strip sets, negativas), **Volume** (10–14+ séries/pirâmides), **Density** (6x6 / 8x8 descanso curto), **High-Frequency** (preparação leve obrigatória antes de frequência 24h), **Speed** (velocidade de barra + single termômetro a 85% 1RM), **Minimalist** (básicos 10 reps, +5 lbs/sem) e **Never Miss a Lift** (0 falhas no ciclo, estilo Ed Coan).
+  - *Periodização & Protocolos PPT*: **Overload & Acclimate** (sobrecarregar e aclimatar antes de novo salto), **Phase Potentiation** (zigue-zague: Fases 1 e 3 Volume → Fases 2 e 4 Intensidade), **4-Way Loading / Escalating Ramps** (`3x12 @65% → 3x10 @70% → 3x8 @75%`), **Cluster Sets**, **Mini-Sets** (+40–50 lbs/ano), **High-Volume 5s** (50–65% 1RM, 60–90s) e **4x8 Power** (70/80/90% ascendente antes de 8 reps @75%).
+  - Referência completa: `Obsidian-Cofre-Montanha/Referencias/Precision-Point-Training-Estudo/Precision-Point-Training-Relatorio-a-Tutor.md`.
 - **Endurance & Longevidade 50+ (Autorregulação Prática)**:
   - *Teste dos 20 Minutos*: Acordou exausto? Treinar leve por 20 min (piorou → encerrar; melhorou → seguir; igual → manter leve).
   - *Regra Anti-Compensação*: Perdeu um treino, esqueça e siga a planilha normal (proibido dobrar volume no dia seguinte).
