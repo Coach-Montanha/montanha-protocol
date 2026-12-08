@@ -41,3 +41,7 @@ Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-t
 - **Lei 8 (Isca):** Usar diagnóstico/material gratuito para o lead vir até você no controle da conversa.
 - **Lei 9 & 43 (Demonstração & Interesse):** Nunca debater no grito; demonstrar prova e apelar para o ganho real do cliente (Lei 13).
 - **Lei 31 & 45 (Opções & Mudança Gradual):** Conduzir fechamento com duas opções favoráveis (Plano A vs. B) e apresentar mudanças de rotina como evolução natural.
+
+### 7. Valores (`TCM`) & Precificação Escalonada por Check-In
+- **Alavanca de Valores (`TCM`)**: Antes de ofertar, descobrir o que o objetivo traz de ganho emocional/prático para o lead e qual metáfora ele associa a saúde/dinheiro.
+- **Modelo de Pacotes Check-In**: Referência de ancoragem progressiva por volume (ex.: avulso `R$35`, 5x `R$30/un`, 10x `R$30/un`, 15x `R$25/un`, 20x `R$25/un`), incentivando compromisso mensal maior com menor custo unitário.

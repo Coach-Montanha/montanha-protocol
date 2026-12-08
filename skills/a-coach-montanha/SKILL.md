@@ -39,6 +39,13 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - *Alático (CP)*: 5–15s esforço máximo, descanso 1:5 a 1:10 (potência neural pura).
   - *Glicolítico Láctico*: 30–90s alta intensidade, descanso 1:3 a 1:5 (tolerância a lactato).
   - *Aeróbico Oxidativo (MAP)*: Trabalho contínuo em pacing sustentável, descanso 1:1 ou 1:2.
+- **Kettlebell Sport / GS (WKSF 2025) & WOD 5 Blocos**:
+  - *Índices Oficiais WKSF 2025*: Consultar `references/wksf-2025-qualificacao.md` (Provas Clássicas 10' e Maratona 30'/60' Feminino e Masculino).
+  - *Periodização GS por RPM*: Blocos de trabalho/pausa (ex.: Jerk `3x3'/3' Rest` → `1x2'/-`, Snatch `2x7'/3' Rest` → `1x5'/-`) com controle estrito de RPM (7–8 Jerk / 16–18 Snatch) e testes progressivos de pace por minuto.
+  - *Template Padrão de WOD (5 Blocos)*: `I) Mobilidade/Aquecimento → II) Força/Técnica (%) → III) GC/CC (Core/Ginástico) → IV) WOD (RX / SC / FIT) → V) MetCon`.
+- **Primal Endurance & Mobilidade Diária 3'**:
+  - *Endurance Aeróbico (Mark Sisson / Primal)*: Construir base aeróbica submáxima sem *cardio crônico* (evitar zona cinzenta inflamatória crônica); combinar sprints raros + força pesada + baixa frequência cardíaca.
+  - *Mobilidade Geral (3'/dia, ciclo 4 sem.)*: Semanas 1 e 3 (Glúteos, Cachorro Pequeno, Cobra, Cruz de Ferro, Escorpião, Vaca-Gato, Dragão); Semanas 2 e 4 (Pombo, Ísquios, Quadríceps, etc.).
 
 ### 3. Sistemas de Força Bruta & Periodização (`strength-systems-programming`, `nsca-conditioning-standards`)
 - **Modelos Lineares & Ondulatórios**: Starting Strength (3x5 linear), Texas Method (Volume 5x5, Recuperação Leve, Intensidade 1x5/1RM) e Wendler 5/3/1 (com Joker Sets e FSL).

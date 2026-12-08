@@ -55,3 +55,8 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 ### 7. Storytelling de Alta Performance & Executivos 40+ (Acervo *André Assunção*)
 - **Estrutura em 6 Atos**: *Incidente Inicial (0–15%) → Tempestade Química (15–30%) → Reconfiguração/Escolha → Flow (60–75%) → Linha de Chegada → Legado (o que resta quando o ego silencia)*.
 - **Metáfora do Caça a Jato (Tanque Vazio)**: Excelente gancho para executivos/alunos 40+ em alta velocidade externa, mas com painel biológico piscando (sono curto, modo sobrevivência).
+
+### 8. Briefing `[CEM]`, Metáforas & Quebra dos 4 Mitos / Bloqueios
+- **Briefing `[CEM]` Pré-Copy**: Antes de escrever, definir: (1) objetivo da copy, (2) ação exata esperada e (3) retrato do prospecto ideal.
+- **4 Mitos Criativos a Destruir**: *Mito do Artista*, *Mito do Dom*, *Mito da Criação* e *Mito do Acaso* — excelentes para desbloquear produção diária e criar conteúdo anti-desculpa.
+- **Bloqueios & Metáforas (`TCM`)**: Mapear metáforas ocultas do público e atacar *Bloqueio do Gabarito*, *Bloqueio do Especialista*, *Bloqueio do Sucesso* e *Bloqueio do Tesão*.
