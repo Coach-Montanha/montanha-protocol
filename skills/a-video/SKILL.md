@@ -39,3 +39,7 @@ Funde oficialmente **20 skills satélites**: `montanha-video-studio`, `claude-an
 - **Captura 4K Nativa**: Gravar sempre na câmera nativa em 4K antes de importar/cortar para manter nitidez.
 - **Split-Screen & Fundo Verde**: Dividir tela (principal + B-roll/reação) e sobrepor prints/posts para comentários visuais rápidos.
 - **Legendas Limpas**: Tipografia de alta legibilidade (ex.: Montserrat), sombra de contraste e **sem efeitos/transições piscantes** que cansam a leitura.
+
+### 6. Pipeline 100% Gratuito de Cortes & Voz (`Kokoro`, `AutoClip`, `herk-edit-kit`)
+- **Voz + B-Roll Zero Custo**: Síntese local com **Kokoro** + junção **FFmpeg** + cortes/transcrição **Whisper** + B-rolls gratuitos (Pexels, Pixabay, Unsplash).
+- **Garimpo de Lives & Corte de Silêncio**: **`AutoClip`** (MIT) para extrair os melhores cortes de gravações longas e **`nateherkai/herk-edit-kit`** para remover silêncios/erros e sobrepor motion em fluxos HyperFrames.

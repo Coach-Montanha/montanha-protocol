@@ -36,3 +36,6 @@ Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
 7. **Utilitários Nativos em Rust (`OpenIDEA` & `SectorForge`)**:
    - **`OpenIDEA` (`v0.1.57`):** IDE leve em Rust (~169 MB RAM, abertura < 1s) ideal para notebooks com pouca memória.
    - **`SectorForge`:** Recuperador portátil de arquivos em HDs/HDDs (`SectorForge-windows-x64.exe` / `sf-cli`).
+8. **PaaS Self-Hosted & Edge Free Tier (`Coolify` & `Cloudflare Workers + D1`)**:
+   - **`Coolify` (Apache-2.0):** Alternativa self-hosted ao Vercel/Heroku com push-to-deploy HTTPS e 1-clique para Postgres, MongoDB e Redis.
+   - **`Cloudflare Workers + D1`:** Plano gratuito com 100 mil reqs/dia + banco SQLite D1 (5 GB, 100 mil linhas gravadas/dia) via `wrangler` em 4 comandos.

@@ -34,3 +34,7 @@ Funde oficialmente **14 skills satélites**: `gatekeeper`, `safe-anything`, `Cla
    - Remoção automática de caracteres invisíveis Unicode (*zero-width spaces*), rastreadores de IA e metadados C2PA antes do salvamento final.
 6. **Scanner Nativo em Rust (`safe-anything` — `v1.2.0` instalado)**:
    - Varredura local pré-commit ultrarrápida (110 regras, 9 linguagens, 15 lockfiles) para código, segredos, configs mobile/cloud e **setups de agentes de IA** (`safe-anything . --offline --fail-on high`).
+7. **Checklist Pré-Publish Web & Vibe Coding Hardening**:
+   - **OAuth / Google Login**: Cadastrar URLs de retorno exatas (curingas só em dev), ativar `state` + `PKCE`, validar assinatura com chaves públicas do provedor + conferir `iss`, `aud`, `exp` e `nonce` no backend.
+   - **Lógica & Reset de Senha**: Preço/assinatura sempre validados no servidor (nunca no cliente); bloquear *Host Header Injection* no "esqueci minha senha" usando URL base fixa no servidor.
+   - **Smoke Check de Produção**: Testar `/.env` (`404` obrigatório), `/.git/config` (`404` obrigatório) e garantir que `/robots.txt` nunca liste rotas secretas/admin.
