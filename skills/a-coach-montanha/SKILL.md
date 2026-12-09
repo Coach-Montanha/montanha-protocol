@@ -60,6 +60,11 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - *Teste dos 20 Minutos*: Acordou exausto? Treinar leve por 20 min (piorou → encerrar; melhorou → seguir; igual → manter leve).
   - *Regra Anti-Compensação*: Perdeu um treino, esqueça e siga a planilha normal (proibido dobrar volume no dia seguinte).
   - *Escala Respiratória de 10s*: Ritmo Moderado = respiração recupera em 10s (sustentável); sono como âncora #1 acima dos 40–50 anos.
+- **Treino Híbrido / Concorrente (`The Hybrid Athlete` — Alex Viada & `Power Speed Endurance` — Brian MacKenzie)**:
+  - Conciliar força máxima e corrida/endurance separando sessões de alta intensidade neural/excêntrica das rodagens aeróbicas de baixo impacto (Zona 2), evitando fadiga concorrente crônica.
+- **Compulsão, Ansiedade & UD 2.0 (`Judson Brewer` & `Lyle McDonald`)**:
+  - *Platô do Prazer & Loops de Hábito*: Mapear `Gatilho → Comportamento → Recompensa` e treinar atenção plena até o platô de saciedade/prazer para eliminar comer emocional sem dieta punitiva.
+  - *Ultimate Diet 2.0 (UD 2.0)*: Ciclo semanal avançado (depleção de glicogênio + déficit → recarga estratégica de carboidratos + treino de tensão/potência) para quebra de platô em BF baixo.
 
 ### 4. Biomecânica da Coluna & Mobilidade Articular (`supple-leopard-mobility`)
 - **Stuart McGill Big 3 (Prevenção e Reabilitação de Lombar)**:

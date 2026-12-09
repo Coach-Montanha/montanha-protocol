@@ -25,8 +25,9 @@ Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-t
 - **Implicação**: Amplificar visceralmente o custo da inércia ("Se você continuar mais 6 meses nessa mesma rotina, como vai estar sua disposição e saúde no final do ano?").
 - **Necessidade de Solução**: O lead verbaliza o valor antes de saber o preço ("Se você tivesse um treino sob medida que coubesse no seu tempo exato, você conseguiria manter a consistência?").
 
-### 2. Recuperação de Alunos Inativos (Anti-Churn Ativo)
+### 2. Recuperação de Alunos Inativos (Anti-Churn Ativo + Mini-Hábitos)
 - Abordagem de cuidado genuíno sem tom de cobrança: "Fala [Nome]! Lembrei de você hoje no box. Tá tudo bem contigo ou rolou algum imprevisto de trabalho/saúde? Sem cobranças, minha preocupação é você não perder o que conquistou. Quer que eu monte uma versão de 35 minutos pro seu treino dessa semana corrida?"
+- **Destravamento por Mini-Hábitos (Stephen Guise)**: Para alunos paralisados, reduzir a meta mínima ao ridículo (fricção zero — ex.: 10 min de mobilidade ou 1 bloco curto no box), lembrando que consolidação real leva de **18 a 254 dias** (não 21 dias).
 
 ### 3. Growth Marketing & Otimização de Conversão (`marketing-growth`)
 - Auditoria de taxas de conversão (CRO), testes A/B determinísticos de headlines e copys, e otimização de páginas de captura/checkout.
