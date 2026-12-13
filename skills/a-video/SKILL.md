@@ -6,7 +6,7 @@ description: Estudio Audiovisual Completo, Renderizador Local 9:16, FFmpeg, Lege
 # 🎬 `/a-video` (ou `/insta`, `@insta`) — Estúdio Audiovisual Completo & Renderizador 9:16
 
 O **`/a-video`** é a central audiovisual automatizada e local do ecossistema, combinando narração neural, sound design, legendas dinâmicas, animação 3D/2D local e renderização frame a frame.
-Funde oficialmente **20 skills satélites**: `montanha-video-studio`, `claude-animated-shorts`, `cobalt`, `video-edit`, `video-toolkit`, `video-understand`, `pixelle-video`, `producao-video-hypit`, `motionmaxxing`, `motion-skills`, `earshot-audio`, `rhubarb-lip-sync`, `cine`, `cinema-prompt-studio`, `higgsfield-effects`, `assistir-video-ia`, `onetake`, `ltx-video`, `kokon-photo`, `prompt-brand-reveal-916`.
+Funde oficialmente **35 skills satélites**: `montanha-video-studio`, `claude-animated-shorts`, `cobalt`, `video-edit`, `video-toolkit`, `video-understand`, `pixelle-video`, `producao-video-hypit`, `motionmaxxing`, `motion-skills`, `earshot-audio`, `rhubarb-lip-sync`, `cine`, `cinema-prompt-studio`, `higgsfield-effects`, `assistir-video-ia`, `onetake`, `ltx-video`, `kokon-photo`, `prompt-brand-reveal-916`, `hyperframes` (+ `animation`, `audio`, `cli`, `core`, `creative`, `keyframes`, `registry`), `media-use`, `bang-motion`, `artcraft`, `brag`, `gemini-omni-flash-api`, `website-to-video`, `youtube-agent-skills`.
 
 ---
 
@@ -43,3 +43,12 @@ Funde oficialmente **20 skills satélites**: `montanha-video-studio`, `claude-an
 ### 6. Pipeline 100% Gratuito de Cortes & Voz (`Kokoro`, `AutoClip`, `herk-edit-kit`)
 - **Voz + B-Roll Zero Custo**: Síntese local com **Kokoro** + junção **FFmpeg** + cortes/transcrição **Whisper** + B-rolls gratuitos (Pexels, Pixabay, Unsplash).
 - **Garimpo de Lives & Corte de Silêncio**: **`AutoClip`** (MIT) para extrair os melhores cortes de gravações longas e **`nateherkai/herk-edit-kit`** para remover silêncios/erros e sobrepor motion em fluxos HyperFrames.
+
+### 7. Ecossistema HyperFrames, Media-Use & Suíte Craft (`hyperframes-*`, `media-use`, `bang-motion`, `artcraft`)
+- **HyperFrames HTML-to-Video**: Composição HTML determinística (`data-*`, `class="clip"`, timeline única seek-safe) com adaptadores GSAP, Lottie, Three.js, Anime.js, WAAPI e TypeGPU; mixagem/ducking via `<hf-audio-group>` e catálogo de blocos (`hyperframes add`).
+- **Media-Use (Agent Media OS)**: Resolução unificada (`resolve`) de BGM, SFX, imagens, logos, TTS, transcrição, legendas e remoção de fundo com ledger local reutilizável.
+- **Bang-Motion & ArtCraft**: Motion graphics 100% em código (GSAP, Three.js, Canvas, SVG) sem custo de nuvem + suíte criativa Craft headless (Photo, Vector, Fig, Sound, Pdf, Deck).
+
+### 8. Vídeo Generativo, Demos & YouTube (`gemini-omni-flash-api`, `brag`, `website-to-video`, `youtube-agent-skills`)
+- **Gemini Omni 1.2 Flash**: Text-to-video, transição primeiro/último frame, extensão e edição turn-by-turn com pré-processamento FFmpeg.
+- **Demos & YouTube**: Conversão de páginas/URLs em vídeos (`website-to-video`), roteiros/storyboards de lançamento (`brag`) e validação de título, miniatura e retenção (`youtube-agent-skills`).

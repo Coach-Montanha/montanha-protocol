@@ -6,7 +6,7 @@ description: Hub Mestre de Fisiologia, Treino de Alta Performance, Nutricao Avan
 # 🏋️ `/a-coach-montanha` (ou `@montanha-coach`) — Hub Mestre de Fisiologia, Treino & Nutrição
 
 O **`/a-coach-montanha`** é a autoridade máxima e consolidada em fisiologia do exercício, periodização de força, biomecânica e nutrição científica do Ecossistema Montanha.
-Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching-system`, `lyle-mcdonald-nutrition`, `brad-pilon-fasting`, `nsca-conditioning-standards`, `strength-systems-programming`, `supple-leopard-mobility`, `nutricao-avancada-montanha`, `receitas-academia-montanha`, `minha-voz`, `montanha-coach`.
+Funde oficialmente **12 skills satélites**: `lpo-crosstraining`, `opex-coaching-system`, `lyle-mcdonald-nutrition`, `brad-pilon-fasting`, `nsca-conditioning-standards`, `strength-systems-programming`, `supple-leopard-mobility`, `nutricao-avancada-montanha`, `receitas-academia-montanha`, `minha-voz`, `montanha-coach`, `motion-tracking-pose`.
 
 ---
 
@@ -77,6 +77,7 @@ Funde oficialmente **11 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - Alunos com rigidez crônica em **mandíbula/cervical**, **diafragma travado** ou **peito apertado** frequentemente carregam sobrecarga simpática (não apenas encurtamento mecânico).
   - Aplicar desbloqueios simples antes do treino ou na recuperação: toque no masseter/digástrico, expiração prolongada, abertura/toque torácico e contenção para baixar o tônus de estresse sem perder potência.
   - Referência completa (7 Couraças, Raiva/Medo/Tristeza, Curva Orgástica): `Obsidian-Cofre-Montanha/Referencias/Workshop-Anatomia-Emocional.md`.
+- **Análise Biomecânica por Visão Computacional (`motion-tracking-pose`)**: Pipeline local com **MediaPipe** para rastreamento de pose, ângulos articulares (joelho, quadril, tornozelo, tronco) e trajetória de barra em vídeos de LPO e agachamento.
 
 ---
 

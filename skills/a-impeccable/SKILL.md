@@ -6,7 +6,7 @@ description: Hub Mestre de UI/UX, Design Systems, Eliminacao de Slop de IA (Unsl
 # ✨ `/a-impeccable` — Hub Mestre de UI/UX Craftsmanship & Anti-Slop de IA
 
 O **`/a-impeccable`** é a autoridade máxima em design de interface, engenharia de microinterações e acabamento refinado de software frontend no Ecossistema Montanha.
-Funde oficialmente **17 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits` (+ `uiverse-io/galaxy`), `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`.
+Funde oficialmente **22 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits` (+ `uiverse-io/galaxy`), `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`, `figma-mcp`, `modern-web-guidance`, `visual-style`, `img2threejs`, `openseo-audit`.
 
 ---
 
@@ -41,3 +41,8 @@ Elimina sumariamente qualquer vestígio de estética "vibecoded" genérica de IA
 - Cantos contínuos (squircle) via `rounded-2xl` ou `rounded-3xl`.
 - Contenção visual rígida, hierarquia tipográfica precisa e separação clara entre áreas de toque e áreas de leitura.
 - **Open Graph Obrigatório (WhatsApp/Social):** Toda página/landing inclui `<meta property="og:title">`, `<meta property="og:description">` e `<meta property="og:image">` (`1200×630 px`) para nunca chegar "vazia" em prévias.
+
+### 4. Plataforma Web Moderna, Figma, 3D & SEO Técnico (`modern-web-guidance`, `figma-mcp`, `visual-style`, `img2threejs`, `openseo-audit`)
+- **Modern Web Guidance**: Priorizar APIs nativas modernas (View Transitions, Popover API, CSS Subgrid, Container Queries, CSS Nesting) em vez de polyfills/JS legado.
+- **Figma & Design Tokens Portáteis**: Extrair tokens e componentes fiéis via `figma-mcp` e consolidar sistemas visuais portáteis (`visual-style.md`).
+- **Assets 3D & Auditoria SEO Local**: Converter logos/imagens em componentes Three.js leves (`img2threejs`) e rodar auditoria local de SEO, Core Web Vitals e OpenGraph via `openseo-audit`.

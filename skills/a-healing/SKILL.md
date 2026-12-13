@@ -6,7 +6,7 @@ description: Motor autonomo de autocura, diagnostico cirurgico de causa-raiz, co
 # 🩺 `/a-healing` (ou `/healing`) — Sistema Autônomo de Autocura & Resolução Definitiva
 
 O **`/a-healing`** é o comando mestre unificado de resolução de quebras de build, bugs, falhas em testes e exceções do Ecossistema Montanha.
-Funde oficialmente **11 skills satélites**: `healing`, `debugging-and-error-recovery`, `loop-de-verificacao`, `ralph-loop`, `ralpho`, `karpathy-skills`, `ponytail`, `meta-prompt-deep`, `superpowers`, `sequential-thinking`, `deepeval`, `headroom`.
+Funde oficialmente **13 skills satélites**: `healing`, `debugging-and-error-recovery`, `systematic-debugging`, `loop-de-verificacao`, `ralph-loop`, `ralpho`, `karpathy-skills`, `ponytail`, `meta-prompt-deep`, `superpowers`, `sequential-thinking`, `deepeval`, `headroom`.
 
 ---
 
@@ -21,8 +21,8 @@ Funde oficialmente **11 skills satélites**: `healing`, `debugging-and-error-rec
 
 ## 🧬 O Pipeline de Autocura Stop-the-Line em 5 Fases
 
-1. **Stop-the-Line & Isolamento (5 Porquês + `sequential-thinking`)**:
-   - Diante do erro, congele qualquer nova funcionalidade. Decomponha as hipóteses com `sequential-thinking`, isole o log exato e determine a causa primária.
+1. **Stop-the-Line & Isolamento (5 Porquês + `sequential-thinking` + `systematic-debugging`)**:
+   - Diante de qualquer bug ou falha inesperada, congele edições e **não proponha fixes antes de investigar**: reproduza deterministicamente, decomponha hipóteses com `sequential-thinking`, isole o log exato e valide a causa-raiz primária.
 2. **Princípio da Sonda (Anti-Cegueira / Erro Plantado)**:
    - "Conferência que nunca reprova não está conferindo nada". Escreva um teste ou sonda que comprove a falha antes da correção.
 3. **Correção Cirúrgica & Imunização**:
