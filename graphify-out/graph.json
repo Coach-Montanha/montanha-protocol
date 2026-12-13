@@ -1,0 +1,900 @@
+{
+  "nodes": [
+    {
+      "id": "CHANGELOG.md",
+      "label": "CHANGELOG.md",
+      "type": "code",
+      "size": 3059,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "CONTRIBUTING.md",
+      "label": "CONTRIBUTING.md",
+      "type": "code",
+      "size": 2083,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "plugin.json",
+      "label": "plugin.json",
+      "type": "code",
+      "size": 32,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 8992,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "rules/AGENTS.md",
+      "label": "AGENTS.md",
+      "type": "code",
+      "size": 26170,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "scripts/audit_secrets.py",
+      "label": "audit_secrets.py",
+      "type": "code",
+      "size": 2056,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "scripts/generate_assets.py",
+      "label": "generate_assets.py",
+      "type": "code",
+      "size": 12191,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "scripts/generate_master_readmes.py",
+      "label": "generate_master_readmes.py",
+      "type": "code",
+      "size": 38917,
+      "exports": [],
+      "functions": [
+        "generate_markdown"
+      ]
+    },
+    {
+      "id": "scripts/trim_output.py",
+      "label": "trim_output.py",
+      "type": "code",
+      "size": 2995,
+      "exports": [],
+      "functions": [
+        "is_critical",
+        "is_noise",
+        "trim_text",
+        "main"
+      ]
+    },
+    {
+      "id": "SECURITY.md",
+      "label": "SECURITY.md",
+      "type": "code",
+      "size": 2257,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1776,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-agente/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4399,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-agente/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 3541,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-atendimento/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4134,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-atendimento/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2941,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-browser/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3674,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-browser/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2195,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-coach-montanha/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4196,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-coach-montanha/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 5028,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-conteudo/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3982,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-conteudo/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2418,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-desktop/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4266,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-desktop/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2213,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-gsd/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3918,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-gsd/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2540,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-healing/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3762,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-healing/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2670,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-impeccable/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4535,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-impeccable/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2952,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-infra/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4379,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-infra/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2477,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-legal/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3204,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-legal/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1286,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-obsidian/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3567,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-obsidian/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1669,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-procedimento/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3636,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-procedimento/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1281,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-reversa/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3992,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-reversa/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2300,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-seguranca/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4400,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-seguranca/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2502,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-tutor/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 3667,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-tutor/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1819,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-understand/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 4430,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-understand/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2547,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-video/README.md",
+      "label": "README.md",
+      "type": "code",
+      "size": 5015,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/a-video/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2493,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/agent-browser/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 892,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/brainstorm/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 698,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/cine/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1804,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/cinema-prompt-studio/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 3446,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/code-floorplan/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 3628,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/coderabbit/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 688,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/context-compress/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2441,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/context7/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2327,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/deepeval/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 3042,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/eco/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 19983,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/emil-design-eng/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1082,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/figma-mcp/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 949,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/gatekeeper/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1507,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/graphify/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1276,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/gsd-core/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 732,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/headroom/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2295,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/healing/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 10334,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/higgsfield-effects/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 850,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/impeccable/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2791,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/insta/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 3266,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/llmlingua/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2666,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/resources/guia_loop_verificacao.md",
+      "label": "guia_loop_verificacao.md",
+      "type": "code",
+      "size": 41840,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "label": "conferir_video.py",
+      "type": "code",
+      "size": 11482,
+      "exports": [],
+      "functions": [
+        "rodar",
+        "ff",
+        "info",
+        "silencios",
+        "pretos",
+        "congelados",
+        "volume",
+        "cortes",
+        "palavras",
+        "plantar_erro",
+        "main"
+      ]
+    },
+    {
+      "id": "skills/loop-de-verificacao/scripts/testar_sonda.py",
+      "label": "testar_sonda.py",
+      "type": "code",
+      "size": 1619,
+      "exports": [],
+      "functions": [
+        "main"
+      ]
+    },
+    {
+      "id": "skills/loop-de-verificacao/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 11740,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/templates/CLAUDE.md",
+      "label": "CLAUDE.md",
+      "type": "code",
+      "size": 1156,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/templates/prompts-loop.md",
+      "label": "prompts-loop.md",
+      "type": "code",
+      "size": 7567,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/templates/revisor.md",
+      "label": "revisor.md",
+      "type": "code",
+      "size": 782,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/loop-de-verificacao/templates/settings.json",
+      "label": "settings.json",
+      "type": "code",
+      "size": 242,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/obsidian-flow/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1822,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/omniroute/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 781,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/openreply/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 831,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/playwright/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 854,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/ponytail/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1164,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/pro/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1569,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/ralph-loop/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 733,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/replica/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2551,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/roo-code/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 675,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/router/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 694,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/router2/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 698,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/sequential-thinking/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2204,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/skillspector/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 657,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/spec-kit-magoo/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 695,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/sugestao-ativa/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 2939,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/taste-skill/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 993,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/vibe-coding-toolkit/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 1552,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/video-studio/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 689,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/web-design-guidelines/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 966,
+      "exports": [],
+      "functions": []
+    },
+    {
+      "id": "skills/writing-plans/SKILL.md",
+      "label": "SKILL.md",
+      "type": "code",
+      "size": 832,
+      "exports": [],
+      "functions": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "scripts/audit_secrets.py",
+      "target": "os",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/audit_secrets.py",
+      "target": "re",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/generate_assets.py",
+      "target": "os",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/generate_master_readmes.py",
+      "target": "os",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/trim_output.py",
+      "target": "sys",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/trim_output.py",
+      "target": "re",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/trim_output.py",
+      "target": "subprocess",
+      "type": "imports"
+    },
+    {
+      "source": "scripts/trim_output.py",
+      "target": "argparse",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "argparse",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "difflib",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "json",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "os",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "re",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "shutil",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "subprocess",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "sys",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "tempfile",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/conferir_video.py",
+      "target": "pathlib",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/testar_sonda.py",
+      "target": "subprocess",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/testar_sonda.py",
+      "target": "sys",
+      "type": "imports"
+    },
+    {
+      "source": "skills/loop-de-verificacao/scripts/testar_sonda.py",
+      "target": "pathlib",
+      "type": "imports"
+    }
+  ]
+}
