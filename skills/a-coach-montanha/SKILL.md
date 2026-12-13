@@ -29,6 +29,14 @@ Funde oficialmente **12 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - 10 min aquecimento + 10-15 min HIIT (disparo de catecolaminas) + 5 min repouso total (lipólise) + 30-45 min LISS (oxidação de ácidos graxos livres).
 - **Jejum Flexível Eat Stop Eat (Brad Pilon)**:
   - 1 a 2 períodos de 24 horas de jejum por semana. Sem rigidez de janelas diárias de 16/8; foco no déficit semanal sustentável e estímulo resistido pesado.
+- **Carb Back-Loading (John Kiefer)**:
+  - Manhã e tarde com ultra-baixo carboidrato (proteína + gordura + café) e concentração dos carboidratos de alto índice glicêmico no pós-treino noturno.
+- **Cetogênica (Clássica / Modificada), Carnívora & Paleolítica**:
+  - *Cetogênica*: <20–30 g carboidrato/dia, proteína moderada-alta por LBM, gordura completando a meta + eletrólitos (Na, K, Mg).
+  - *Carnívora*: 100% proteína e gordura animal (zero vegetais/carbos); exige monitorização lipídica.
+  - *Paleo*: alimentos integrais não processados (carnes, ovos, raízes, frutas, oleaginosas), sem grãos refinados, açúcar ou laticínios industriais.
+- **Matriz Base de 50 Dietas Baseadas em Evidência**:
+  - Consultar `references/matriz-50-dietas.md` (50 padrões avaliados com nível de evidência A–D, referências âncora PREDIMED/DASH/Cochrane/BMJ e salvaguarda clínica obrigatória).
 
 ### 2. LPO, CrossTraining & Sistemas Energéticos (`lpo-crosstraining`, `opex-coaching-system`)
 - **Metodologia Greg Everett (Snatch & Clean & Jerk)**:
