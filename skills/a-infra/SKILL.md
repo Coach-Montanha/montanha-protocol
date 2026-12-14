@@ -39,3 +39,8 @@ Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
 8. **PaaS Self-Hosted & Edge Free Tier (`Coolify` & `Cloudflare Workers + D1`)**:
    - **`Coolify` (Apache-2.0):** Alternativa self-hosted ao Vercel/Heroku com push-to-deploy HTTPS e 1-clique para Postgres, MongoDB e Redis.
    - **`Cloudflare Workers + D1`:** Plano gratuito com 100 mil reqs/dia + banco SQLite D1 (5 GB, 100 mil linhas gravadas/dia) via `wrangler` em 4 comandos.
+9. **Automação Desktop, Scripts em UI & LLM Local Híbrida (`Windmill`, `Strata`, `AIO Sandbox`, `Base dos Dados`)**:
+   - **`Windmill` (`windmill-labs/windmill`):** Transforma scripts Python/TS/Go/Bash em painéis com formulário, webhook e agendamento via Docker Compose.
+   - **`AIO Sandbox`:** Container Docker completo (navegador, terminal, editor, Jupyter) para agentes rodarem em segundo plano.
+   - **`Strata` (`Niko1221/Strata`, MIT):** Divide modelos grandes (ex.: 35B/Qwen4) entre GPU (a partir de 6 GB VRAM) e RAM local.
+   - **Utilitários Open-Source Zero-Custo:** `LocalSend` (transferência LAN), `RustDesk` (acesso remoto), `KeePassXC` (cofre local), `PowerToys` e **Base dos Dados + BigQuery Free (1 TB/mês)** para dados públicos BR (IBGE/INEP/TSE/SUS).

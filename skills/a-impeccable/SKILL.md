@@ -20,7 +20,7 @@ Funde oficialmente **22 skills satélites**: `impeccable`, `unslop` (Unslop Anyt
 
 ### 1. Auditoria Unslop Anything & Hallmark Floor (`unslop`, `hallmark`)
 Elimina sumariamente qualquer vestígio de estética "vibecoded" genérica de IA:
-1. *Superfície e Cores*: Tokens obrigatórios em `:root`; substitui gradientes roxos/azuis de IA por paletas sóbrias com a regra 60-30-10 (60% neutro, 30% suporte escuro, 10% cor de destaque reservada exclusivamente ao CTA principal, selo de vagas e elementos que pedem ação).
+1. *Superfície e Cores*: Tokens obrigatórios em `:root`; antes de criar nova tela, varrer o repositório e contar cores existentes para manter identidade única (nunca inventar um cinza novo); aplicar regra 60-30-10 (60% neutro, 30% suporte escuro, 10% cor de destaque reservada exclusivamente ao CTA principal, selo de vagas e elementos que pedem ação).
    - *Data Tables Limpas*: Agrupar ações secundárias em menus contextuais para evitar poluição visual em tabelas densas.
 2. *Bordas & Glows*: Substitui brilhos artificiais e card dentro de card por bordas sutis de 1px (`border-white/[0.08]`) e sombras suaves multicamadas.
 3. *CSS & Layout Floor (`hallmark`)*:

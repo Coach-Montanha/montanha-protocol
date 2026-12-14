@@ -60,3 +60,5 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Briefing `[CEM]` Pré-Copy**: Antes de escrever, definir: (1) objetivo da copy, (2) ação exata esperada e (3) retrato do prospecto ideal.
 - **4 Mitos Criativos a Destruir**: *Mito do Artista*, *Mito do Dom*, *Mito da Criação* e *Mito do Acaso* — excelentes para desbloquear produção diária e criar conteúdo anti-desculpa.
 - **Bloqueios & Metáforas (`TCM`)**: Mapear metáforas ocultas do público e atacar *Bloqueio do Gabarito*, *Bloqueio do Especialista*, *Bloqueio do Sucesso* e *Bloqueio do Tesão*.
+- **Loop do Vício em Dopamina (Storytelling 4 Passos)**: (1) *O que está em jogo* (risco + urgência) → (2) *Grande pergunta* aberta → (3) *Finta* (espera A, entrega B) → (4) *Novo gancho* ao fechar o loop.
+- **Direção de Câmera em Prompts Visuais**: Sempre especificar *shot type, lens, angle, distance* (ex.: `Medium shot, 35mm, eye level, subject centred`) para evitar cortes aleatórios.

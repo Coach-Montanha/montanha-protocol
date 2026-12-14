@@ -70,6 +70,12 @@ Funde oficialmente **12 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - *Escala Respiratória de 10s*: Ritmo Moderado = respiração recupera em 10s (sustentável); sono como âncora #1 acima dos 40–50 anos.
 - **Treino Híbrido / Concorrente (`The Hybrid Athlete` — Alex Viada & `Power Speed Endurance` — Brian MacKenzie)**:
   - Conciliar força máxima e corrida/endurance separando sessões de alta intensidade neural/excêntrica das rodagens aeróbicas de baixo impacto (Zona 2), evitando fadiga concorrente crônica.
+- **Fisiologia Aplicada & Biomecânica Fina (Padrões Científicos)**:
+  - *Lactato como Combustível (George Brooks)*: Lactato não é lixo metabólico; é fonte energética transportada entre células até em condição aeróbica.
+  - *Anterior Tilt no Agachamento (Boston Barbell)*: Alunos hiperflexíveis frequentemente travam na paralela por *anterior pelvic tilt* / hiperextensão lombar, não por falta de alongamento.
+  - *Overtraining & Dose Mínima*: Força tem baixa sensibilidade precoce ao overtraining (CSCS 5ª ed. — quando a força cai, a fadiga já está avançada); 10–59 min/sem já reduzem mortalidade (n=88.140); sono é essencial, mas sem estímulo suficiente não há adaptação (Tim Gabbett).
+  - *Eficiência Proteica (g proteína/kcal)*: Avaliar o custo calórico por grama de proteína da fonte alimentar; café da manhã proteico melhora saciedade e síntese de neurotransmissores.
+  - *Concierge de Saúde (4 Fontes)*: Cruzar exames, histórico, dados de wearable e alimentação em resumo de 1 página + perguntas para o médico (nunca substituindo diagnóstico médico).
 - **Compulsão, Ansiedade & UD 2.0 (`Judson Brewer` & `Lyle McDonald`)**:
   - *Platô do Prazer & Loops de Hábito*: Mapear `Gatilho → Comportamento → Recompensa` e treinar atenção plena até o platô de saciedade/prazer para eliminar comer emocional sem dieta punitiva.
   - *Ultimate Diet 2.0 (UD 2.0)*: Ciclo semanal avançado (depleção de glicogênio + déficit → recarga estratégica de carboidratos + treino de tensão/potência) para quebra de platô em BF baixo.

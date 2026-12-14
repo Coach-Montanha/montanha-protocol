@@ -40,9 +40,11 @@ Funde oficialmente **35 skills satélites**: `montanha-video-studio`, `claude-an
 - **Split-Screen & Fundo Verde**: Dividir tela (principal + B-roll/reação) e sobrepor prints/posts para comentários visuais rápidos.
 - **Legendas Limpas**: Tipografia de alta legibilidade (ex.: Montserrat), sombra de contraste e **sem efeitos/transições piscantes** que cansam a leitura.
 
-### 6. Pipeline 100% Gratuito de Cortes & Voz (`Kokoro`, `AutoClip`, `herk-edit-kit`)
-- **Voz + B-Roll Zero Custo**: Síntese local com **Kokoro** + junção **FFmpeg** + cortes/transcrição **Whisper** + B-rolls gratuitos (Pexels, Pixabay, Unsplash).
-- **Garimpo de Lives & Corte de Silêncio**: **`AutoClip`** (MIT) para extrair os melhores cortes de gravações longas e **`nateherkai/herk-edit-kit`** para remover silêncios/erros e sobrepor motion em fluxos HyperFrames.
+### 6. Pipeline 100% Gratuito de Cortes & Voz (`Kokoro`, `AutoClip`, `herk-edit-kit`, `UVR`, `LosslessCut`)
+- **Voz + B-Roll Zero Custo**: Síntese local com **Kokoro** / **Chatterbox** (clonagem) + junção **FFmpeg** + cortes/transcrição **Whisper** / **Buzz** + B-rolls gratuitos (Pexels, Pixabay, Unsplash).
+- **Garimpo de Lives & Corte de Silêncio**: **`AutoClip`** (MIT) para extrair os melhores cortes de gravações longas, **`LosslessCut`** para corte sem re-encode e **`nateherkai/herk-edit-kit`** para remover silêncios/erros e sobrepor motion em fluxos HyperFrames.
+- **Separação de Voz/Música & Gravação de Tela**: **`Ultimate Vocal Remover (UVR)`** (MIT, offline) para isolar voz de instrumental e **`Recordly`** / **`Clipy`** para gravação de tela com zoom automático e transcrição para o agente.
+- **Motion & 3D Web**: **`ScrollCraft`**, **`Dioramas`** (3D Three.js), **`reanimate`** e **`Lemo-Opuscar`** (estilos visuais de animação).
 
 ### 7. Ecossistema HyperFrames, Media-Use & Suíte Craft (`hyperframes-*`, `media-use`, `bang-motion`, `artcraft`)
 - **HyperFrames HTML-to-Video**: Composição HTML determinística (`data-*`, `class="clip"`, timeline única seek-safe) com adaptadores GSAP, Lottie, Three.js, Anime.js, WAAPI e TypeGPU; mixagem/ducking via `<hf-audio-group>` e catálogo de blocos (`hyperframes add`).

@@ -36,8 +36,10 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 - Implementação em Python/Bash puro sem dependências pesadas de LangChain ou CrewAI.
 - Controle total de estado, histórico de chat e execução assíncrona orientada por arquivos.
 
-### 4. Conselho Consultivo de 7 Personas (`roast-room`)
-- Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas para identificar pontos cegos, falhas de modelo de negócio e vulnerabilidades antes do lançamento.
+### 4. Conselho Consultivo & Clientes Sintéticos (`roast-room`, `Founder Skill`)
+- Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas — ou **100 clientes sintéticos** com perfis e orçamentos distintos (`Founder Skill`) — para identificar pontos cegos antes do lançamento.
+- **Higiene de Prompt & Spec-First (`Spec Kit`, `Will Steuk`)**: Nunca acumular regras contraditórias em prompts longos (cada regra conflitante derruba precisão lógica); especificar requisitos antes de codar e testar a cada mudança.
+- **Modo Professor (`/output-style learning`)**: Quando o objetivo for aprender, o agente faz o boilerplate e delega o núcleo lógico ao usuário para revisão ativa.
 
 ### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)
 - Força a exposição minuciosa e auditável da cadeia de raciocínio lógico (CoT estruturado), justificando cada escolha técnica e decisão sem opacidade.
