@@ -6,7 +6,7 @@ description: Navegacao Web Autonoma, Scraping Furtivo Antibot, Playwright e Hand
 # 🌐 `/a-browser` — Navegação Web Autônoma, Scraping Furtivo & Handover no Microsoft Edge
 
 O **`/a-browser`** é o hub central de automação web, coleta de dados sem bloqueios e navegação inteligente no Microsoft Edge do Ecossistema Montanha.
-Funde oficialmente **8 skills satélites**: `agent-browser`, `api-anything`, `stealth-browser`, `scrapling`, `ScrapeGraphAI`, `firecrawl`, `agent-reach`, `browser-handover`, `playwright`, `defuddle`.
+Funde oficialmente **11 skills satélites**: `agent-browser`, `api-anything`, `stealth-browser` (`CloakBrowser`, `obscura` `v0.2.9`), `browser-use` (`1.0.12`, MIT), `scrapling`, `ScrapeGraphAI`, `firecrawl`, `agent-reach` (`v1.6.2`), `browser-handover`, `playwright`, `defuddle`.
 
 ---
 
@@ -19,9 +19,10 @@ Funde oficialmente **8 skills satélites**: `agent-browser`, `api-anything`, `st
 
 ## 🧬 Ferramentas & Estratégias Fundidas
 
-### 1. Scraping Furtivo & Antibot Adaptativo (`scrapling`, `stealth-browser`)
-- Contorna Cloudflare, DataDome e desafios antibot locais sem gastar tokens.
+### 1. Scraping Furtivo & Antibot Adaptativo (`scrapling`, `stealth-browser`, `browser-use`)
+- Contorna Cloudflare, DataDome e desafios antibot locais sem gastar tokens (`CloakBrowser`, `obscura`).
 - Emula assinaturas TLS reais, fingerprints HTTP/2 de navegadores de mesa e usa seletores adaptativos que não quebram com mudanças de classes CSS.
+- Para agentes autônomos em Python com visão/DOM completo frente a *bot walls*, acionar `browser-use` (`1.0.12`, MIT — 90,5% no Stealth Bench V2).
 
 ### 2. Extração Estruturada por Grafos (`ScrapeGraphAI`)
 - Pipelines orientados a grafos que extraem dados estruturados (JSON) de sites com DOM caótico sem necessidade de manutenção manual de scrapers.

@@ -32,9 +32,9 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 - Disparo paralelo da mesma solicitação para múltiplos modelos de ponta simultaneamente (Gemini, DeepSeek R1, GPT-4o, LLaMA 3.3 via UnoRouter/OpenRouter).
 - Comparação de divergências, síntese automática do melhor resultado e eliminação de alucinações individuais por consenso.
 
-### 3. Harness Minimalista sem Frameworks Pesados (`nano-agent-harness`)
-- Implementação em Python/Bash puro sem dependências pesadas de LangChain ou CrewAI.
-- Controle total de estado, histórico de chat e execução assíncrona orientada por arquivos.
+### 3. Harness Minimalista sem Frameworks Pesados (`nano-agent-harness` + `learn-claude-code`)
+- Implementação em Python/Bash puro (referência `shareAI-lab/learn-claude-code`, MIT) sem dependências pesadas de LangChain ou CrewAI.
+- Controle total de estado, histórico de chat, loop mínimo de tool-calling e execução assíncrona orientada por arquivos.
 
 ### 4. Conselho Consultivo & Clientes Sintéticos (`roast-room`, `Founder Skill`)
 - Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas — ou **100 clientes sintéticos** com perfis e orçamentos distintos (`Founder Skill`) — para identificar pontos cegos antes do lançamento.
@@ -44,7 +44,7 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 ### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)
 - Força a exposição minuciosa e auditável da cadeia de raciocínio lógico (CoT estruturado), justificando cada escolha técnica e decisão sem opacidade.
 
-### 6. Agentes Proativos & Gateway Multi-Canal (`hermes-agent`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`)
+### 6. Agentes Proativos & Gateway Multi-Canal (`hermes-agent` `v1.0.4`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`)
 - Criação de assistentes conectados ao WhatsApp, Telegram, Google Calendar e e-mail com loop fechado de aprendizado, memória curada pelo agente e rotinas agendadas proativas.
 
 ---

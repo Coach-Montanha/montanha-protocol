@@ -6,7 +6,7 @@ description: Hub Mestre de UI/UX, Design Systems, Eliminacao de Slop de IA (Unsl
 # ✨ `/a-impeccable` — Hub Mestre de UI/UX Craftsmanship & Anti-Slop de IA
 
 O **`/a-impeccable`** é a autoridade máxima em design de interface, engenharia de microinterações e acabamento refinado de software frontend no Ecossistema Montanha.
-Funde oficialmente **22 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits` (+ `uiverse-io/galaxy`), `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`, `figma-mcp`, `modern-web-guidance`, `visual-style`, `img2threejs`, `openseo-audit`.
+Funde oficialmente **23 skills satélites**: `impeccable`, `unslop` (Unslop Anything), `taste-skill`, `stageshow`, `astryx`, `ui-ux-pro-max`, `apple-design`, `apple-bento-grid`, `mobile-app-ui-design`, `mobile-ux-engine`, `emil-design-eng`, `react-bits` (+ `uiverse-io/galaxy`), `daisyui` (`v5.8.3`, MIT — Tailwind puro para painéis internos), `steacode-ui`, `midday-financial-ui`, `ux-laws-design`, `web-design-guidelines`, `front-end-checklist`, `figma-mcp`, `modern-web-guidance`, `visual-style`, `img2threejs`, `openseo-audit`.
 
 ---
 

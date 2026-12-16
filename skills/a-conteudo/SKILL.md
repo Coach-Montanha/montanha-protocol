@@ -38,7 +38,7 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 6. *Sequências de Stories 10x*: Narrativas diárias com enquetes de engajamento no direct.
 7. *Distribuição Agendada*.
 
-### 4. Decks & Apresentações Nativas B2B/Aulas (`ppt-master`)
+### 4. Decks & Apresentações Nativas B2B/Aulas (`ppt-master` `v7.1.0`)
 - Conversão de roteiros, notas do Obsidian ou PDFs em arquivos `.pptx` nativos (formas editáveis, gráficos, animações e narração de *speaker notes*) usando templates da marca.
 
 ### 5. Protocolo 19 Códigos Virais (Oney Araújo — `formato-roteiro`)
