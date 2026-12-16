@@ -22,7 +22,7 @@ A IA **não gera cada quadro** em vídeo — isso é caro, lento e sai cheio de 
 ## Anatomia (estrutura)
 
 1. **Gancho com número (0–3 s):** o dado mais forte em contagem animada ou número gigante. Ex.: contador subindo até "64.923 PESSOAS".
-2. **Pergunta/tese:** uma pergunta simples que o vídeo responde. Kicker "CENA 1 DE 5" reforça o ar de documentário e a retenção.
+2. **Pergunta/tese:** uma pergunta simples que o vídeo responde. Sem marcação de cenas numeradas em tela — a retenção vem do dado e da narração, não de contador de cena.
 3. **Blocos de prova em código**, um por cena, cada um com um elemento visual programático:
    - **Contagem animada** (count-up com easing) para tamanho de estudo/população.
    - **Gráfico de barras crescendo** para comparar associações/efeitos — barra do achado principal em cor de destaque, demais em cinza.
@@ -48,9 +48,13 @@ A IA **não gera cada quadro** em vídeo — isso é caro, lento e sai cheio de 
 2. **Roteiro por cena:** 1 ideia por cena, ~10–13 s de narração por cena (teste validado: 5 cenas, 64s). Linguagem simples, prática, voz do Coach.
 3. **Narração:** voz padrão dos Reels, uma chamada de TTS por cena (sincronia por cena, offsets = início da cena + 0,15 s).
 4. **Cenas em código:** renderizar frames programaticamente (PIL/ffmpeg na nuvem; Remotion/React no notebook via Antigravity — mesma anatomia, componentes `<Grafico>`, `<LinhaDoTempo>`, `<Contagem>`). Pipe de frames crus para ffmpeg, libx264, crf 19.
-5. **Mux:** narrações com `adelay` por cena + `amix` sem normalização.
+5. **Mux e mixagem:** narrações com `adelay` por cena + `amix`, trilha dramática baixa sob a narração (clima de documentário, sem competir com a voz) e mixagem final normalizada a **-14 LUFS** (padrão de loudness de YouTube/Instagram) — medir com `loudnorm` e conferir o resultado antes de entregar.
 6. **Capa de 1 s** no design do perfil (serifada branca/dourada, linha dourada) quando for Reels.
 7. **Apresentar completo e pedir autorização** antes de postar (regra permanente). Postou no Instagram, alimenta o Threads em conjunto.
+
+## Vídeo longo: estrutura em atos
+
+Acima de ~3 minutos, trocar a sequência plana de cenas por **atos** com título em tela (ex.: "ATO I — A DESCOBERTA", "ATO II — O CONFLITO", "ATO III — A VIRADA"): cada ato abre com cartão de título curto, agrupa 3–6 cenas programáticas e fecha com uma pergunta que puxa o ato seguinte. É a estrutura que segura retenção em documentário de 10+ minutos; em vídeo curto (até ~90 s), atos não cabem — fica a anatomia de cenas acima, sem numeração em tela.
 
 ## Limites honestos
 
