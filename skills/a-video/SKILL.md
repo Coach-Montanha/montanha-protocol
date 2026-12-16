@@ -46,6 +46,10 @@ Funde oficialmente **35 skills satélites**: `montanha-video-studio`, `claude-an
 - **Separação de Voz/Música & Gravação de Tela**: **`Ultimate Vocal Remover (UVR)`** (MIT, offline) para isolar voz de instrumental e **`Recordly`** / **`Clipy`** para gravação de tela com zoom automático e transcrição para o agente.
 - **Motion & 3D Web**: **`ScrollCraft`**, **`Dioramas`** (3D Three.js), **`reanimate`** e **`Lemo-Opuscar`** (estilos visuais de animação).
 
+### 7. Documentário em Código (`a-documentario-codigo` — satélite fundido)
+- **Princípio**: Nunca gerar cada quadro em vídeo de IA para dados/estudos; transformar roteiro em cenas programáticas (contagem animada, gráfico de barras, comparativo, linha do tempo, mapa, foto Ken Burns) + TTS por cena + render `1080×1920` 30 fps (`libx264` crf 19) e mixagem normalizada a **-14 LUFS**.
+- **Estrutura & Regras**: Gancho numérico (0–3s), sem numeração de cena em tela, dados ficam na tela até o fim da cena, atos para vídeo longo (>3 min). Detalhes completos em `skills/a-documentario-codigo/SKILL.md`.
+
 ### 7. Ecossistema HyperFrames, Media-Use & Suíte Craft (`hyperframes-*`, `media-use`, `bang-motion`, `artcraft`)
 - **HyperFrames HTML-to-Video**: Composição HTML determinística (`data-*`, `class="clip"`, timeline única seek-safe) com adaptadores GSAP, Lottie, Three.js, Anime.js, WAAPI e TypeGPU; mixagem/ducking via `<hf-audio-group>` e catálogo de blocos (`hyperframes add`).
 - **Media-Use (Agent Media OS)**: Resolução unificada (`resolve`) de BGM, SFX, imagens, logos, TTS, transcrição, legendas e remoção de fundo com ledger local reutilizável.

@@ -62,3 +62,7 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Bloqueios & Metáforas (`TCM`)**: Mapear metáforas ocultas do público e atacar *Bloqueio do Gabarito*, *Bloqueio do Especialista*, *Bloqueio do Sucesso* e *Bloqueio do Tesão*.
 - **Loop do Vício em Dopamina (Storytelling 4 Passos)**: (1) *O que está em jogo* (risco + urgência) → (2) *Grande pergunta* aberta → (3) *Finta* (espera A, entrega B) → (4) *Novo gancho* ao fechar o loop.
 - **Direção de Câmera em Prompts Visuais**: Sempre especificar *shot type, lens, angle, distance* (ex.: `Medium shot, 35mm, eye level, subject centred`) para evitar cortes aleatórios.
+
+### 9. Matriz de Confiança (`a-matriz-confianca` — satélite fundido)
+- **Eixos (`sou / faço / vendo` × `ensino / defendo / mostro`)**: Classificar toda pauta antes de produzir e priorizar o quadrante ★ **`o que eu faço × mostro`** (processo real rodando com decisões visíveis na tela, nunca encenado).
+- **Guardrails**: Consentimento obrigatório de aluno, sem promessa garantida e sem citar "Ecossistema Montanha" no post. Guia completo em `skills/a-matriz-confianca/SKILL.md`.
