@@ -58,3 +58,13 @@ Funde oficialmente **35 skills satélites**: `montanha-video-studio`, `claude-an
 ### 8. Vídeo Generativo, Demos & YouTube (`gemini-omni-flash-api`, `brag`, `website-to-video`, `youtube-agent-skills`)
 - **Gemini Omni 1.2 Flash**: Text-to-video, transição primeiro/último frame, extensão e edição turn-by-turn com pré-processamento FFmpeg.
 - **Demos & YouTube**: Conversão de páginas/URLs em vídeos (`website-to-video`), roteiros/storyboards de lançamento (`brag`) e validação de título, miniatura e retenção (`youtube-agent-skills`).
+
+### 9. Cinetic — direção de motion e revisão de ritmo (absorvido 2026-12-17)
+- **Fonte e auditoria**: método adaptado de `Leonxlnx/cinetic`, skill `cinetic-studio` (MIT), auditada sem instalar nem rodar scripts (sem chamada de rede; subprocess só ffmpeg/ffprobe com whitelist `file,pipe`; sem eval/pickle). Catálogo de sons do repo **fora** — licença por gravação; trilha/SFX só com licença verificada e registrada (artista, licença, URL).
+- **Adaptação ao padrão Coach**: o formato de origem (paisagem 1920×1080, filme de lançamento) vira vertical 9:16 Reels, título Anton, legendas Hormozi, voz padrão, capa de 1s no padrão da grade, mix -14 LUFS / abaixo de -1 dBTP, pessoa fotorrealista quando houver pessoa, texto nunca sobre o rosto.
+- **Ensaio das palavras**: roteiro cronometrado (~2,5 palavras/s) lido sozinho, sem imagem, antes de renderizar cena. Se só ouvindo não dá pra explicar o vídeo, o roteiro volta. Linha que só anuncia a próxima cena ou repete o que está na tela sai.
+- **Um lugar pra ler**: zona fixa de título/legenda, frase nova herdando a posição da anterior no corte, baseline estável enquanto o fundo se move. Frase curta ganha a cena; não apertar duas linhas.
+- **Movimento carrega a ideia**: mudança visível específica nos 2 primeiros segundos; ritmo interno por cena (2–3 desenvolvimentos visuais por linha legível, nada de tela parada por 3s); corte seco ou transferência curta (6–18 frames).
+- **Efeito com função**: matte que avança revelando o dado, costura abrindo errado × certo, bandas ordenando leitura, mudança de foco pra prova, luz no contato. Efeito sem função explicativa sai; um efeito por trabalho.
+- **Referência frame a frame**: estudar referência boa no ritmo normal e quadro a quadro nos trechos-chave (posição da palavra, espaço vazio, movimento de fundo, batida do som); copiar ritmo/estrutura, nunca conteúdo.
+- **Revisão dos segundos fracos + export**: marcar o trecho mais fraco contra o mais forte em velocidade real antes de fechar; espera acidental aperta, respiro intencional fica. Conferir o arquivo exportado decodificado (duração, frames, cor, dimensão, áudio, seek), em volume baixo e mono. Prova curta dos segundos difíceis antes do render longo.
