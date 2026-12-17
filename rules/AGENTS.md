@@ -153,3 +153,7 @@ Protocolos fundidos no `@eco`: `/omniroute`, `/router`, `/router2`, `/search-fir
 
 - **Acesso Web Irrestrito**: Proibido alegar falta de internet ou corte temporal. Usar `search_web` para pesquisa e `agent-browser`/`stealth-browser`/`scrapling`/`defuddle` para páginas.
 - **Microsoft Edge Only**: Usar estritamente `msedge` (Playwright/Puppeteer/Agent-Browser), nunca Google Chrome.
+
+# API oficial antes de intermediário pago (2026-12-17)
+
+Regra de economia absorvida (Threads @vitorbugianiyl, adaptado): ferramenta paga que só lê dado de outra plataforma cobrando por crédito/consulta é candidata a sair. Antes de pagar, checar se a fonte tem API oficial gratuita (ex.: YouTube Data API via Google Cloud) e conectar direto no assistente, com chave guardada no fluxo seguro, nunca colada em chat/código. Generaliza pra sistema interno com API (CRM, financeiro), respeitando API fechada/paga e permissão. Pergunta de auditoria a cada ferramenta paga nova: "isso só lê dado de outro lugar? a fonte tem API oficial?" Código promocional e isca de post descartados.
