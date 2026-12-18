@@ -75,3 +75,18 @@ Funde oficialmente **35 skills satélites**: `montanha-video-studio`, `claude-an
 - **Licença**: resolve o furo da seção 9 — catálogo de sons com licença por gravação fica fora; som procedural próprio não tem licença de terceiro.
 - **Regras**: som só onde há movimento/contato (luz no contato também sonoro); onomatopeia continua efeito, nunca falada; trilha sob narração a -14 LUFS sem competir com a voz padrão; conferir no export decodificado frame a frame nos pontos de impacto.
 - **Limite honesto**: qualidade de sound designer profissional não se promete; testar no próximo motion/Minimalista e medir retenção.
+
+## 11. Vídeo em código — mini-cenas de 1s (2026-12-18)
+
+Origem: ideia do Coach a partir de Reels de código/Remotion (@buildwithdarius.ai, itsflxkzy Reel Kit). CTA-isca descartado; método absorvido. Protótipo testado: "fazer menos" 35,5s 1080×1920 renderizado em código, zero cota de geração de vídeo.
+
+1. Roteiro aprovado em texto antes de renderizar (protocolo assertivo).
+2. Uma cena por frase; imagem-base única por cena — nunca repetir entre cenas (nem espelhada), pessoa não distante demais, texto nunca sobre rosto.
+3. Mini-cenas de 1s: a imagem-base deriva em continuidade a cada segundo (zoom progressivo, pan, crop), interpolado suave. Vídeo de 50s = 50 mini-cenas derivadas, não 50 imagens novas — tira o gargalo de produção e a dependência da cota semanal de vídeo.
+4. Headline serifada maiúscula branco/dourado alinhada à esquerda + linha dourada; qualidade mínima = carrossel tendinite (Dg52uTNj5LZ); legível já no card, respiros e margens respeitados.
+5. Legenda palavra a palavra sincronizada à narração (palavra atual em dourado), voz padrão.
+6. Biblioteca de cenas reutilizáveis (gancho, prova/número, virada, CTA): padrões de gancho, ritmo e legenda cinética decodificados de referência, sempre no preset único do Coach.
+7. Modo talking head: vídeo gravado entra, corta pausas e legenda palavra a palavra.
+8. QA de movimento antes de mostrar/postar: pontuar o movimento, corrigir segundos fracos (fecha com a seção 9/Cinetic), rosto livre, capa 1s no padrão da grade, verificação com comando (duração/resolução).
+
+Limite honesto: render em código não substitui take realista quando o conteúdo pede movimento corporal real; é frente para ideia/hábito/prova e para quando a cota de vídeo estoura.
