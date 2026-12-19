@@ -4,6 +4,34 @@ Todas as atualizações notáveis deste framework estão documentadas neste arqu
 
 ---
 
+## [v3.0.0] — 2026-12-19
+
+Consolidação de dezembro/2026 (PRs #1–#21, todos mergeados). Versão maior porque o protocolo mudou de escala: de 18 para 23 master skills, com método de conteúdo e vídeo substancialmente expandido por absorções avaliadas uma a uma.
+
+### ✨ Novas master skills
+- `/a-whiteboard` — vídeo desenhado à mão (PR #2).
+- `/a-matriz-confianca` — matriz de conteúdo que constrói confiança (PR #3).
+- `/a-documentario-codigo` — documentário em código, sem crédito de vídeo de IA (PR #4).
+- `/a-voz-base` — voz base: diferencial é ler a pessoa e decidir, não tutorial (PR #5).
+- `/a-editorial` — produção editorial (revista/ebook para alunos) (PR #5).
+
+### 🎬 a-video — seções novas
+- §9 Método Cinetic adaptado a 9:16 (PR #6); §10 sound design procedural sincronizado ao frame (PR #13); §11 vídeo em código, mini-cenas de 1s (PR #18); §12 checklist de motion para tirar a "cara de IA"; §13 vocabulário de restrições de edição de imagem (PR #19).
+
+### ✍️ a-conteudo — seções novas (§§10–22)
+- Dez levas de referências absorvidas e avaliadas (PRs #7–#12, #15, #16, #19–#21): ciclo da história, ideação em 4 partes, gancho triplo, estrutura em 8 blocos, álbum de ideias/pirâmide/conceito emprestado, tese-assinatura repetida, 5 moldes de conteúdo de especialista, contraste numérico exato no gancho, nicho por momento de vida e pautas científicas candidatas com verificação obrigatória de fonte.
+
+### 🛡️ Regras novas (rules/AGENTS.md)
+- API oficial gratuita da fonte antes de intermediário pago (PR #14).
+- Conector novo só com lacuna nomeada, API oficial, permissão e teste (PR #17).
+- Backup do acervo no Drive com cópia verificada; nada apagado sem aprovação explícita (PR #19).
+
+### 📚 Documentação
+- AGENTS.md na raiz como porta de entrada, onboarding e correção da URL de clone (PR #1).
+- Changelog consolidado nesta versão; limpeza de branches mergeadas aprovada pelo dono.
+
+---
+
 ## [v2.0.0] — 2026-11-28
 
 ### 🚀 Lançamento da Suíte Master Skills do Protocolo Montanha
