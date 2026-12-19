@@ -90,3 +90,16 @@ Origem: ideia do Coach a partir de Reels de código/Remotion (@buildwithdarius.a
 8. QA de movimento antes de mostrar/postar: pontuar o movimento, corrigir segundos fracos (fecha com a seção 9/Cinetic), rosto livre, capa 1s no padrão da grade, verificação com comando (duração/resolução).
 
 Limite honesto: render em código não substitui take realista quando o conteúdo pede movimento corporal real; é frente para ideia/hábito/prova e para quando a cota de vídeo estoura.
+
+## 12. Checklist de motion — tirar a "cara de IA" (absorvido 2026-12-18)
+
+- **Fonte**: Reel @victorbianchini.ia (DggPeBNuHo_) — 12 termos de motion design demonstrados. Método parafraseado; CTA de salvar/comentar descartado.
+- **Vocabulário de direção** (nomear o efeito certo no pedido/QA, em vez de "deixa mais dinâmico"): easing (acelera e freia como coisa real, nunca velocidade constante), motion blur (borrão que comunica velocidade), pullback (câmera sai do detalhe e revela o todo), parallax (cada camada no seu ritmo = profundidade), match cut (a forma atravessa o corte), track matte (letra vira janela), wipe (uma cena varre a outra), glitch (imagem quebra — uso raro, só com função), mask reveal (palavra sobe de trás da linha), split text (palavra a palavra no ritmo da fala — já é a legenda Hormozi), grain (tira o plástico do digital), glow (mostra onde olhar) e som assinando cada movimento (fecha com a seção 10, sound procedural).
+- **Uso no QA de cena**: antes de fechar cena de motion/vídeo em código, passar o checklist — o movimento tem easing ou está robótico? há profundidade (parallax) ou tudo se move junto? a transição tem função (match cut/wipe) ou é enfeite? o som marca o contato? Efeito sem função continua fora (seção 9); o checklist nomeia, não obriga usar todos.
+- **Princípio**: estilo próprio é detalhe somado a detalhe — consistência dos mesmos detalhes no preset do Coach, não efeito novo a cada vídeo.
+
+## 13. Vocabulário de restrições de edição de imagem (absorvido 2026-12-18)
+
+- **Fonte**: carrossel @bruno.ia1 (Dgs2mwTjHfj) — "códigos" de atalho pra edição de foto. Registrado como vocabulário de restrição em prompt, **não** como código oficial nem mágico: funciona porque nomeia a restrição com clareza, e é assim que se escreve o pedido.
+- **Restrições nomeadas**: preservar rosto idêntico ao trocar cena/fundo; mudar só a pose (rosto, cabelo e roupa intactos); aumentar resolução/detalhe sem reinterpretar; converter foto casual em retrato de estúdio (luz/fundo, pessoa intacta); remover pessoas/objetos do fundo sem tocar no sujeito; mudar só a expressão, todo o resto idêntico.
+- **Regra de uso**: toda edição de imagem declara o que muda e o que **não** muda, item a item — uma restrição por pedido quando a identidade importa (rosto do Coach/aluno com consentimento). Se o resultado quebrou a restrição, regenera-se a partir da referência, não se empilha edição sobre edição. Descartado: guia isca de "20 códigos" e a mística do atalho.
