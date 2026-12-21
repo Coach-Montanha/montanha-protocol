@@ -48,3 +48,7 @@ Funde oficialmente **10 skills satélites**: `spin-selling-fitness`, `personal-t
 - **Modelo de Pacotes Check-In**: Referência de ancoragem progressiva por volume (ex.: avulso `R$35`, 5x `R$30/un`, 10x `R$30/un`, 15x `R$25/un`, 20x `R$25/un`), incentivando compromisso mensal maior com menor custo unitário.
 - **Script de Reajuste com Entrega de Valor (`Tom Silva`)**: Comunicar reajuste conectando ao investimento feito na qualidade + **nova implementação mensal** no serviço + lembrança concreta da evolução do aluno.
 - **Radar Local & Tributário (João Pessoa / 2027)**: Considerar chegada de redes de grande porte (ex.: *Panobianco Mandacaru*) para reforçar posicionamento high-ticket personalizado; alertar personal trainers sobre transição CPF → CNPJ técnico (IBS/CBS vs. Simples Nacional Anexo III a 6% com Fator R — validar com contador).
+
+### 8. Scorecard Marketing & `$100M Offers` (Qualificação & Oferta)
+- **Quiz Diagnóstico (`Scorecard Marketing`)**: Trocar formulários genéricos por quiz rápido de prontidão/dor que identifica automaticamente leads prontos para comprar.
+- **Oferta de Alto Valor (`$100M Offers` + `StoryBrand` + `Obviously Awesome`)**: Aumentar valor percebido (garantias, bônus de acompanhamento, clareza do posicionamento) em vez de competir por preço baixo.

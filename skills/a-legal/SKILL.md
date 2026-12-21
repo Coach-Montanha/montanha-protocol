@@ -26,3 +26,5 @@ Funde oficialmente **4 skills satélites**: `legal-brazil`, `lgpd-web-compliance
   - Canal direto do titular de dados para exclusão de conta e dados pessoais.
 - **Pagamentos Pix Diretos (`hyperswitch-gateway`)**:
   - Orquestração de recebimentos sem intermediação de gateways que cobram taxas percentuais abusivas sobre assinaturas.
+- **Calculadoras Oficiais da Reforma Tributária (Receita Federal — GitHub Open-Source)**:
+  - Consultar/rodar os 3 repositórios abertos da Receita Federal (Regime Regular CBS/IBS/IS, Simples Nacional e DANFSe) para simular cenários e comparar com o sistema atual **sempre validando a classificação fiscal com contador**.

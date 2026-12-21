@@ -39,6 +39,7 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 ### 4. Conselho Consultivo & Clientes Sintéticos (`roast-room`, `Founder Skill`)
 - Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas — ou **100 clientes sintéticos** com perfis e orçamentos distintos (`Founder Skill`) — para identificar pontos cegos antes do lançamento.
 - **Higiene de Prompt & Spec-First (`Spec Kit`, `Will Steuk`)**: Nunca acumular regras contraditórias em prompts longos (cada regra conflitante derruba precisão lógica); especificar requisitos antes de codar e testar a cada mudança.
+- **Loop Auto-Corretivo (Karpathy / `Our Free Model`)**: Entregar objetivo fechado para que o agente revise as próprias saídas e corrija falhas em rodadas iterativas; usar agregadores open-source (`Our Free Model`) para alternância automática entre provedores gratuitos sem interromper o loop.
 - **Modo Professor (`/output-style learning`)**: Quando o objetivo for aprender, o agente faz o boilerplate e delega o núcleo lógico ao usuário para revisão ativa.
 
 ### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)

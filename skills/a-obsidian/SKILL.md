@@ -27,3 +27,5 @@ Funde oficialmente **8 skills satélites**: `obsidian-flow`, `obsidian-cli`, `ob
    - Diagramas visuais interativos `.canvas` com nós, grupos e conexões para mapeamento mental de projetos.
 4. **Ingestão Zero-Tokens (`knap`)**:
    - Conversão e renderização instantânea de templates a partir de dados JSON.
+5. **Padrão `Kepano` (CEO Obsidian) & `Obsidian Wiki`**:
+   - Estruturas enxutas baseadas no vault oficial `Kepano Obsidian`, `Obsidian Skills` (bases/canvas por agente) e `Obsidian Wiki` (transformar leituras em notas ligadas e atualizadas automaticamente).

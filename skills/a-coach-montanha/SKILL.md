@@ -68,6 +68,8 @@ Funde oficialmente **12 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - *Teste dos 20 Minutos*: Acordou exausto? Treinar leve por 20 min (piorou → encerrar; melhorou → seguir; igual → manter leve).
   - *Regra Anti-Compensação*: Perdeu um treino, esqueça e siga a planilha normal (proibido dobrar volume no dia seguinte).
   - *Escala Respiratória de 10s*: Ritmo Moderado = respiração recupera em 10s (sustentável); sono como âncora #1 acima dos 40–50 anos.
+  - *Modelo Norueguês / Limiar de Lactato (Casado et al., 2023)*: Aplicar a lógica de controle estrito de intensidade no limiar sem precisar treinar 2x/dia.
+  - *Athlete AI Dashboard*: Consolidar em painel único diário: prontidão/sono/wearables, blocos de treino, nutrição registrada por texto e contagem regressiva de provas/metas.
 - **Treino Híbrido / Concorrente (`The Hybrid Athlete` — Alex Viada & `Power Speed Endurance` — Brian MacKenzie)**:
   - Conciliar força máxima e corrida/endurance separando sessões de alta intensidade neural/excêntrica das rodagens aeróbicas de baixo impacto (Zona 2), evitando fadiga concorrente crônica.
 - **Fisiologia Aplicada & Biomecânica Fina (Padrões Científicos)**:
