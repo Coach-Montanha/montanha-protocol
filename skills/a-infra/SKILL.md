@@ -44,3 +44,8 @@ Funde oficialmente **19 skills satélites**: `pocketbase`, `hono`, `matriz-anti-
    - **`AIO Sandbox`:** Container Docker completo (navegador, terminal, editor, Jupyter) para agentes rodarem em segundo plano.
    - **`Strata` (`Niko1221/Strata`, MIT):** Divide modelos grandes (ex.: 35B/Qwen4) entre GPU (a partir de 6 GB VRAM) e RAM local.
    - **Utilitários Open-Source Zero-Custo:** `LocalSend` (transferência LAN), `RustDesk` (acesso remoto), `KeePassXC` (cofre local), `PowerToys` e **Base dos Dados + BigQuery Free (1 TB/mês)** para dados públicos BR (IBGE/INEP/TSE/SUS).
+10. **Auditoria & Otimização Windows Replicável (`pc_audit.ps1` + `WinUtil` + `BCU` + `AtlasOS`)**:
+   - **Diagnóstico Rápido Sem Travamento**: Rodar `powershell -ExecutionPolicy Bypass -File skills/a-infra/scripts/pc_audit.ps1` para mapear RAM livre, processos pesados, startup, pagefile, Win32 duplicados/pesados via registro, Appx bloatware e Temp/Downloads/Desktop.
+   - **`ChrisTitusTech/winutil` (`winutil.ps1`):** Limpa telemetria, serviços supérfluos e ajusta plano de energia em Windows 10/11 (preferir tweaks *Standard* sem desativar segurança crítica em máquina de trabalho).
+   - **`Klocman/Bulk-Crap-Uninstaller` (BCU):** Desinstalação em lote de programas duplicados/pesados e limpeza de sobras de registro (portátil em `Pasta de Programas e Apps\PC-Optimizer\BCU\`).
+   - **`Atlas-OS/Atlas` (Playbook AME Wizard):** Reduz consumo de RAM e processos em segundo plano, porém exige backup completo, >15 GB livres em `C:` e aprovação humana explícita (nunca rodar automaticamente em máquina de produção).
