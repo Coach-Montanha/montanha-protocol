@@ -46,3 +46,10 @@ Elimina sumariamente qualquer vestígio de estética "vibecoded" genérica de IA
 - **Modern Web Guidance**: Priorizar APIs nativas modernas (View Transitions, Popover API, CSS Subgrid, Container Queries, CSS Nesting) em vez de polyfills/JS legado.
 - **Figma & Design Tokens Portáteis**: Extrair tokens e componentes fiéis via `figma-mcp` e consolidar sistemas visuais portáteis (`visual-style.md`).
 - **Assets 3D & Auditoria SEO Local**: Converter logos/imagens em componentes Three.js leves (`img2threejs`) e rodar auditoria local de SEO, Core Web Vitals e OpenGraph via `openseo-audit`.
+
+### 5. Arquitetura de Dois Modos — Vender e Reter (absorvido em 2026-12-21)
+Fonte avaliada: demonstração de site de academia gerado por prompt (@sergey_glov). Absorvido só o modelo, adaptado; nome, texto, paleta e sistema do autor fora.
+- **Dois modos na mesma tela**: modo que vende (vitrine cinematográfica da oferta) e modo que retém (área do aluno com medidas, registro de treino e gráficos de progresso). Aplicação: pacote 2027 — página de venda do personal/coaching e acompanhamento do aluno na mesma experiência, com a identidade do Coach (dourado como acento, regra 60-30-10), não a paleta da fonte.
+- **Camada visual de demonstração**: avatar/animação de movimento e músculo em destaque como recurso da página de venda para mostrar o que se treina — sempre sem números inventados, métricas ou depoimentos de demonstração apresentados como prova (reforça o item 4 da seção 1).
+- **Limite declarado — prompt gera a casca, não o produto**: site gerado por prompt entrega direção de arte e componentes; dados reais, login, persistência e segurança de dados de saúde são engenharia à parte, com autenticação, banco e proteção próprios. Demonstração com dados fictícios nunca é vendida como funcionalidade pronta.
+- Descartados: prompt como produto, CTA para canal externo como modelo de negócio e dados de demonstração como prova de resultado.
