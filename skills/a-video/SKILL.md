@@ -104,6 +104,34 @@ Limite honesto: render em código não substitui take realista quando o conteúd
 - **Restrições nomeadas**: preservar rosto idêntico ao trocar cena/fundo; mudar só a pose (rosto, cabelo e roupa intactos); aumentar resolução/detalhe sem reinterpretar; converter foto casual em retrato de estúdio (luz/fundo, pessoa intacta); remover pessoas/objetos do fundo sem tocar no sujeito; mudar só a expressão, todo o resto idêntico.
 - **Regra de uso**: toda edição de imagem declara o que muda e o que **não** muda, item a item — uma restrição por pedido quando a identidade importa (rosto do Coach/aluno com consentimento). Se o resultado quebrou a restrição, regenera-se a partir da referência, não se empilha edição sobre edição. Descartado: guia isca de "20 códigos" e a mística do atalho.
 
+## 14. Biblioteca visual licenciada — variar cada vídeo (absorvido 2026-12-22)
+
+- **Fonte**: catálogo auditado em 2026-12-22 (licenças conferidas nas fontes oficiais/repos; nada instalado no escuro), a partir do modelo visual de Reel blueprint de terceiro (@bohenrique.nutri, DhOtRFFTEg6 — pequenos desenhos, linhas, setas e formatos de gráfico). Regra de origem: aprende-se o **modelo** visual, nunca a arte, o conteúdo ou a identidade de outro criador. Catálogo completo com links e prova visual: `workspace/your_files/biblioteca-visual-videos/CATALOGO.md` (Muse) — esta seção é o resumo operacional.
+- **Princípio**: identidade fixa (preset do Coach), elemento variável. Cada vídeo traz alguma novidade visual — ícone, seta, gráfico, anotação ou transição diferentes do vídeo anterior do mesmo formato — sem virar efeito sem função (seções 9 e 12 continuam valendo). Custo de cota zero: tudo renderiza em código (SVG/PIL/HTML/ffmpeg).
+
+| Recurso | Licença | Uso |
+|---|---|---|
+| Rough.js / Rough Notation / perfect-freehand | MIT | Traço de esboço, anotação animada (sublinhar, circular, riscar), sublinhado com pressão de caneta; seed nova = desenho novo, mesma identidade |
+| Lucide | ISC (parte Feather sob MIT; manter aviso) | 2.000+ ícones de contorno em SVG, cor livre — os pequenos desenhos por conceito |
+| Tabler Icons / Phosphor / Heroicons | MIT | Cobertura maior, pesos como ênfase (fino = fundo, bold/duotone = destaque), selo sólido |
+| Apache ECharts | Apache-2.0 | Maior catálogo de gráficos animados (barras, medidor, funil, linha) |
+| Chart.js | MIT | Gráfico padrão rápido em canvas |
+| D3 / Observable Plot | ISC | Gráfico sob medida (pirâmide de evidência, curva de progresso) |
+| LeaderLine + SVG stroke-dashoffset próprio | MIT / próprio | Seta curva/tracejada ligando causa → efeito, linha que se desenha no ritmo da narração |
+| Noto Emoji | SVG Apache-2.0, fonte OFL 1.1 | Emoji colorido/contorno para pop-up de demonstração e Stories, sem crédito visível |
+| Fluent Emoji | MIT | Emoji 3D/flat moderno |
+| GSAP | Grátis inclusive comercial (licença Webflow); **não é open source** e proíbe embutir em ferramenta visual sem código concorrente | Timeline precisa, SplitText/DrawSVG/MorphSVG, sincronia palavra a palavra; registrar a condição |
+| Player Lottie (dotLottie) | MIT | Tocar animação vetorial leve; o **arquivo** Lottie tem licença por item — só com licença conferida e registrada |
+| Fontes Caveat, Patrick Hand, Kalam, Architects Daughter, Excalifont, JetBrains/IBM Plex Mono | SIL OFL 1.1 (usar/embutir livre, não vender a fonte sozinha, manter aviso; a antiga Virgil não é OFL) | Anotação manuscrita, letra de quadro branco, cota/coordenada técnica de blueprint |
+| Hero Patterns | CC BY 4.0 — crédito obrigatório | Padrão SVG repetível (quadriculado, topografia, pontos) |
+| Pattern.css | MIT | Padrão só em CSS |
+| ambientCG / Poly Haven | CC0 | Textura de papel/pedra sem crédito |
+| Grade blueprint, grão e pop-up próprios | próprio | Grade fina/grossa, marcas de cota, grão de filme/papel via PIL/numpy, pop-up 2–3s — zero licença |
+
+- **Rotação por formato** (escolher variação diferente da do vídeo anterior; detalhe no catálogo): blueprint — grade com cota, ícone circulado à mão, barra hachurada com anotação, pop-up variando o canto, tendência tracejada com selo; whiteboard — sublinhado sincronizado à palavra, caixa desenhada no número-chave, seta de esboço causa → efeito, emoji de contorno ao lado do texto, risco no mito e círculo na verdade; infográfico escuro dourado — ícone duotone dourado, medidor semicircular, linha dourada que se desenha, contador subindo, grão sutil; carrossel — selo sólido na lâmina de prova, mini-gráfico de comparação, seta de arrastar variando estilo, anotação manuscrita (nunca sobre rosto), padrão discreto atrás do texto com crédito quando exigido.
+- **Descartados com motivo**: emoji da Apple (proprietário, sem reuso comercial); OpenMoji sem crédito/share-alike (CC BY-SA 4.0 — só com crédito visível e compartilhamento igual; Twemoji idem, CC BY); arquivo Lottie sem licença por arquivo registrada e Lottie premium; bibliotecas da comunidade Excalidraw sem licença por item (o código do Excalidraw é MIT, a biblioteca não necessariamente); Font Awesome Pro e Highcharts comercial (pagos); Subtle Patterns (licença ambígua); arte de criador terceiro, incluindo a do Reel de referência; scraping e download em massa de catálogo.
+- **Handcraft descartado pelo Coach em 2026-12-22**: biblioteca de animações de mão (kevintngo/handcraft, MIT) auditada para o whiteboard e reprovada — mão robótica de porcelana, animação de caneta sem escrita de letras e movimento completo fora do arquivo público. Não adotar como solução de mão; o gargalo continua sendo modelo de mão humana com rig.
+
 ## 15. Ferramentas de animação em código candidatas e retenção com dado real (absorvido 2026-12-22)
 
 - **Fontes**: Reel @fabianocarvalhojr (lista de ferramentas de animação de código aberto) e Reel @anarocini (skill de terceiro para YouTube). Método parafraseado e adaptado; CTA-isca, curso e instalação no escuro descartados. Licenças conferidas nas fontes oficiais em 2026-12-22. Numeração §15 para não colidir com a §14 da biblioteca visual, que está em PR aberto.
