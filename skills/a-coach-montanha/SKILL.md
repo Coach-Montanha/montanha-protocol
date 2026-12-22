@@ -93,6 +93,9 @@ Funde oficialmente **12 skills satélites**: `lpo-crosstraining`, `opex-coaching
   - Alunos com rigidez crônica em **mandíbula/cervical**, **diafragma travado** ou **peito apertado** frequentemente carregam sobrecarga simpática (não apenas encurtamento mecânico).
   - Aplicar desbloqueios simples antes do treino ou na recuperação: toque no masseter/digástrico, expiração prolongada, abertura/toque torácico e contenção para baixar o tônus de estresse sem perder potência.
   - Referência completa (7 Couraças, Raiva/Medo/Tristeza, Curva Orgástica): `Obsidian-Cofre-Montanha/Referencias/Workshop-Anatomia-Emocional.md`.
+- **Captura de Movimento 3D Sem Marcadores (`freemocap/freemocap`, AGPL-3.0 — apenas PCs com ≥8–16 GB RAM)**:
+  - Reconstrução 3D de LPO/agachamento/corrida por webcams/vídeos sincronizados (exporta Blender/CSV/C3D).
+  - Instalação no PC potente (não rodar em máquinas de 4 GB RAM): `git clone https://github.com/freemocap/freemocap && cd freemocap && git switch development && uv venv && uv sync --no-default-groups --group cpu` (ou `uv sync` com GPU NVIDIA) + `cd freemocap-ui && npm install`.
 - **Análise Biomecânica por Visão Computacional (`motion-tracking-pose`)**: Pipeline local com **MediaPipe** para rastreamento de pose, ângulos articulares (joelho, quadril, tornozelo, tronco) e trajetória de barra em vídeos de LPO e agachamento.
 
 ---
