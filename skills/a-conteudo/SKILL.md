@@ -176,3 +176,10 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Conferência obrigatória**: o gancho não pode viver só de curiosidade. Verificar se ele também puxa emoção, identidade ou quebra de padrão — é isso que conecta com a leitura do aluno e separa frase bonita de abertura que segura. Se puxar só curiosidade, reescrever a primeira linha antes de produzir.
 - **Conexão com o sistema existente, sem duplicar regra**: o checklist é camada de conferência sobre o gancho triplo, a primeira linha que decide e a tese-assinatura repetida já absorvidos — não substitui nenhum deles nem vira fórmula de frases prontas. Autoridade/vendas só com prova real do Coach, nunca promessa.
 - **Descartado com motivo**: a lista pronta de ganchos (genérica, circula em perfil de marketing; gancho sem a leitura do aluno vira frase bonita), o CTA-isca pra receber a lista no privado e o sistema de IA vendido no fechamento do carrossel.
+
+## 26. Experiência pessoal e estrutura promessa→prova (2026-12-21, avaliado)
+
+- **Fonte**: carrossel @guilhermemorais.ia (DhBACAXkdmT). Parafraseado e adaptado; números de terceiro, produto e CTA-isca descartados.
+- **Confirmação sem duplicar: experiência pessoal vence dica genérica**: conteúdo que nasce da experiência e da leitura de pessoa real performa acima da dica genérica intercambiável. Confirmação externa da voz base do Coach — diferencial é ler a pessoa, avaliar e decidir, não tutorial commodity. Reforço registrado, nenhuma regra nova duplicada.
+- **Checklist de estrutura de carrossel**: promessa clara na capa → prova logo após a promessa (antes de explicar) → mapa do que vem → suspense que segura a leitura → passos em ordem → fechamento com uma ação única de salvamento. Usar como conferência de ordem das lâminas; prova é caso, dado ou bastidor real do Coach, nunca número de terceiro sem verificação.
+- **Descartado com motivo**: números de seguidores/resultado do autor sem verificação (não viram fato nem prova), produto e CTA-isca do fechamento, e tratar "gancho decide" e "lâmina 2 como segundo gancho" como novidade — já são regras absorvidas, aqui só se conectam.
