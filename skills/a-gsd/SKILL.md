@@ -33,3 +33,8 @@ Funde oficialmente **14 skills satélites**: `gsd`, `gsd-core`, `superpowers`, `
    - Aplica `deepeval` para aferição matemática de fidelidade, relevância e zero alucinação em outputs inteligentes.
 5. **Fase 5 — Validate & Sincronização**:
    - Atualiza o Memory Bank e registra decisões no cofre Obsidian.
+
+### 🛡️ Travas Anti-Chute & Hard Rules (`Project Blueprint` — absorvido)
+- **Marcadores Explícitos Pré-Código**: Lacunas críticas (auth, dados sensíveis, pagamento, compliance, backup) devem ser marcadas com `[NEEDS CLARIFICATION: <pergunta>]` e padrões assumidos com `[ASSUMPTION: <regra>]` antes da Fase 3 — proibido chutar requisito crítico em silêncio.
+- **Modo Lean vs. Full**: Usar modo **Lean** (enxuto) por padrão em projetos solo/ágeis e **Full** (especificação formal completa) apenas sob demanda B2B ou sistemas críticos; em projetos existentes (*brownfield*), ler design/código atual antes de propor mudanças.
+- **Backup `3-2-1-1-0` & Chaves Separadas**: Em SaaS/apps com banco de dados em produção, exigir 3 cópias, 2 mídias, 1 offsite, 1 imutável/offline, 0 erros de restauração e credenciais de produção separadas das de backup.
