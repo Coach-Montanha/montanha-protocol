@@ -38,3 +38,27 @@ Funde oficialmente **14 skills satélites**: `gsd`, `gsd-core`, `superpowers`, `
 - **Marcadores Explícitos Pré-Código**: Lacunas críticas (auth, dados sensíveis, pagamento, compliance, backup) devem ser marcadas com `[NEEDS CLARIFICATION: <pergunta>]` e padrões assumidos com `[ASSUMPTION: <regra>]` antes da Fase 3 — proibido chutar requisito crítico em silêncio.
 - **Modo Lean vs. Full**: Usar modo **Lean** (enxuto) por padrão em projetos solo/ágeis e **Full** (especificação formal completa) apenas sob demanda B2B ou sistemas críticos; em projetos existentes (*brownfield*), ler design/código atual antes de propor mudanças.
 - **Backup `3-2-1-1-0` & Chaves Separadas**: Em SaaS/apps com banco de dados em produção, exigir 3 cópias, 2 mídias, 1 offsite, 1 imutável/offline, 0 erros de restauração e credenciais de produção separadas das de backup.
+
+---
+
+## 📐 Contrato de escopo enxuto e portões de segurança (Project Blueprint — absorvido enxuto em 2026-12-22)
+
+Método adaptado de `ZeeMaicee/project-blueprint` (licença MIT conferida na fonte), sem copiar texto do autor e sem o volume original de documentos: o que entra é o contrato curto antes do código, não a papelada. Complementa as Travas Anti-Chute acima.
+
+### Quando usar
+- Projeto grande ou com risco: integração nova (ex.: Visão do Coach ao Montanha Personal Studio), migração, dado de aluno/saúde, pagamento, autenticação, produção.
+- Trabalho delegado ao Antigravity ou a outro agente, em que o contrato é o que segura o escopo longe da conversa.
+
+### Quando não usar
+- Tarefa pequena, correção pontual, protótipo descartável: vale o modo economia — agir, verificar, entregar. Contrato para tarefa de minutos é burocracia, não segurança.
+
+### O contrato (uma página, antes da Fase 3)
+1. **Escopo fechado**: o que entra, o que fica fora explicitamente e o que é proibido tocar (produção, dado real, credencial).
+2. **Fases com portão**: cada fase termina num portão de verificação — teste, leitura de volta, prova executada — e a fase seguinte só começa com o portão verde. Portão vermelho para a fila, não vira "depois a gente vê".
+3. **Portões de segurança nomeados**: autenticação, dado sensível, pagamento, backup e segredo entram como itens conferidos antes do código que os toca, com `[NEEDS CLARIFICATION]` onde faltar decisão do Coach.
+4. **Critério de pronto**: como se prova que terminou — comando, teste ou tela — declarado antes, não inventado depois.
+5. **Saída e retorno**: branch + PR para revisão, merge só com aprovação do Coach para aquele merge, e caminho de volta (reverter) conhecido antes de subir.
+
+### Descartado do original
+- O pacote de 14/21 documentos gerados: volume oposto ao modo economia; documento que ninguém lê não protege nada.
+- Qualquer texto, nome de sistema ou modelo pronto do autor: entra o método, adaptado, com atribuição.
