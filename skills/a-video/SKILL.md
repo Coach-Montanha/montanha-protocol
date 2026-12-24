@@ -191,3 +191,24 @@ por ficha, licença registrada por asset, QA com folha de contato e área
 segura. Instalador de terceiro nunca no escuro; render pesado/GPU/voz local
 no Antigravity com prompt em arquivo. Skill local satélite:
 `montanha_estilos_animacao_codigo`.
+
+**Adendo 2026-12-23 (2ª leva, carrossel @gut1n; CTA "T31" por DM é isca,
+descartado declarado).** Auditoria somente leitura, nada instalado:
+lemomo-ai/lemo-opuscar (99 estilos) — código MIT, guias CC BY-NC 4.0 com
+permissão adicional só para fazer o próprio filme (comercial incluído),
+sem republicar guias adaptados; referência de catálogo/ficha de estilo,
+30–60 min e muitos tokens por filme, 3 estilos gastam gerador de imagem.
+ManimCommunity/manim (MIT) — ferramenta candidata do blueprint/
+documentário para gráfico/transformação precisa, cota zero.
+patch-gg/pixelfx (MIT, fonte da galeria fora do MIT) — referência pixel;
+absorve timing antecipação → congelamento no contato → recuperação e
+frame determinístico com seed. librosa (ISC) — absorver detecção de
+batida/onset para sincronizar corte e entrada à BGM licenciada (conferir
+Python ≥3.13 da branch principal). Vincentwei1021/video-shotcraft
+(Apache-2.0; Remotion com licença própria, SFX/BGM com licença por
+arquivo) — referência de receita por plano e curva de energia, não
+formato oficial. ahujasid/mcp-for-blender (GPL-3.0-or-later, Python
+arbitrário no Blender vivo, telemetria e integrações pagas) e
+pmndrs/react-three-rapier (MIT, física WASM) — só Antigravity/notebook,
+cena 3D/física ocasional, nunca formato oficial nem dado de aluno.
+Detalhe na skill local `montanha_estilos_animacao_codigo`.
