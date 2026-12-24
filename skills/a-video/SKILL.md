@@ -262,3 +262,20 @@ mão só escrevendo os textos e apresentando/circulando/sublinhando as peças
 restante é a mão humana com rig, sincronia mão × peça quadro a quadro,
 nunca palitinho, só com nota dez dele. Provas v2 de 30 s arquivadas no
 Muse em `workspace/your_files/blueprint-whiteboard-v2/`.
+**Atualização 2026-12-24 — documentários clay/papercut/vox-suite/docuframe**
+(carrossel @gut1n; CTA "S45" descartado). Auditoria somente leitura, todos
+MIT, nenhum instalador rodado: clay-doc (massinha em código no Blender,
+cota de geração zero, render local pesado e voz opcional paga — referência/
+Antigravity); papercut (colagem de papel rasgado com foto de arquivo em
+domínio público/CC0 com crédito, recorte + halftone, voz local, cota zero
+— absorver o método, reforça o Dossiê Montanha); vox-style-suite (mapa
+antigo, mural de jornal, mesa quente em Remotion, mas imagem realista de
+gerador — gasta cota, referência de visual reproduzida em código);
+docuframe (tudo desenhado por código a partir de dados, estilo como pacote
+de dados, manifesto de fontes/licenças, re-render determinístico — absorver
+o método). Método que fica: fato com fonte antes do roteiro, foto licenciada
+com crédito registrado, manchete em tiras palavra a palavra, estilo como
+dado versionado, manifesto por peça. Exemplos de 30 s dos visuais novos
+(massinha, papel rasgado, mural de jornal, tipográfico de dados) para
+filtragem do Coach; nenhum vira formato oficial sem decisão dele, fusão só
+depois da filtragem.
