@@ -163,8 +163,10 @@ Candidatos a oficializar (escolha final dele, não fechar por ele):
 
 1. **Blueprint com pop-up** (regra aprovada 2026-12-21): grade, linha/seta,
    pop-up de demonstração 2–3 s com borda visível. Mecanismo e comparativo.
-2. **Documentário/Vox em código**: colagem, mapa, foto licenciada, quadro de
-   evidências, câmera contínua, fato com fonte aprovado antes de desenhar.
+2. **Dossiê Montanha** (documentário em código) e **Quadro de Evidências**
+   (cinema de evidências): colagem, mapa, foto licenciada, quadro com fios,
+   câmera contínua, fato com fonte aprovado antes de desenhar. (Oficiais
+   desde 2026-12-23, ver fechamento desta seção.)
 3. **Whiteboard pessoa realista**: nunca palitinho, nunca texto sobre rosto,
    só com nota dez dele; gargalo é mão humana com rig.
 4. **Movimento articulado/esqueleto (FreeMoCap)**: vídeo dele vira captura
@@ -212,3 +214,24 @@ arbitrário no Blender vivo, telemetria e integrações pagas) e
 pmndrs/react-three-rapier (MIT, física WASM) — só Antigravity/notebook,
 cena 3D/física ocasional, nunca formato oficial nem dado de aluno.
 Detalhe na skill local `montanha_estilos_animacao_codigo`.
+
+**Formatos oficiais aprovados pelo Coach em 2026-12-23** (viu os exemplos
+de 30 s de cada estilo e aprovou dois, "muito bons"; nomes oficiais dele,
+sem "Vox" e sem "Ecossistema Montanha"):
+
+1. **Dossiê Montanha** (documentário em código) — porquê: colagem editorial
+   com câmera contínua sobre um mundo único carrega fato com fonte sem
+   virar slide. Função editorial: estudo, história e autoridade — o que a
+   evidência diz e por que importa, com mapa, foto licenciada, cartões e
+   contador, fato aprovado antes de desenhar.
+2. **Quadro de Evidências** (cinema de evidências) — porquê: quadro com
+   fios ligando cartões e dolly/pan com parallax mostra a investigação se
+   montando peça a peça. Função editorial: montar o caso diante do aluno —
+   evidências que se conectam até a conclusão dele, contador de evidências.
+
+Blueprint com pop-up, esqueleto (FreeMoCap) e whiteboard pessoa realista
+seguem **candidatos em análise** na filtragem dele com exemplos de 30 s —
+nem oficiais, nem descartados, até ele decidir. Pixel art, PS2, palitinho
+e site cinematográfico ficam arquivados como referência para necessidade
+futura: referência, não formato oficial; uso só com decisão declarada do
+Coach; palitinho nunca no whiteboard.
