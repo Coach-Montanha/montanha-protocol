@@ -152,3 +152,42 @@ Limite honesto: render em código não substitui take realista quando o conteúd
 - **Fontes**: preferência por fontes livres do Google Fonts com licença conferida — Bebas Neue, Inter, Space Grotesk, Playfair Display e Montserrat são gratuitas também para uso comercial (conferir a licença de cada uma ao adotar, como na tabela da §14). **Alerta**: fonte paga para uso comercial (ex.: PP Mori) não entra em vídeo, capa ou carrossel do Coach sem licença comprada e registrada — na dúvida, troca-se pela equivalente livre.
 - **Aplicação por formato**: blueprint e infográfico em código — gráfico, contador e anotação entram com o easing padrão e stagger de 0,1s, blur só na varredura; whiteboard — sublinhado e círculo seguem o mesmo easing no ritmo da fala, sem blur sobre a escrita; SVideo e motion de texto — palavra e número-chave com a curva padrão, som só do acervo próprio/procedural.
 - **QA**: cena fechada confere os quatro números — entrada em 0,5s com a curva padrão, stagger de 0,1s, blur só no rápido, som licenciado ou silêncio. Desvio só com função declarada (ex.: gancho mais rápido que 0,5s para segurar os 3 primeiros segundos), registrado na revisão de ritmo da §9.
+
+## 17. Formatos oficiais de SVideo e referências de animação em código (absorvido 2026-12-23)
+
+Fonte: carrossel @davision.eth (8 skills gratuitas do Claude), auditoria
+somente leitura dos repos reais, método parafraseado sem copiar texto, arte,
+elenco ou nome de sistema alheio. Ordem do Coach: oficializar apenas 2–4
+formatos de produção de SVideo; todo o resto é referência, não formato.
+Candidatos a oficializar (escolha final dele, não fechar por ele):
+
+1. **Blueprint com pop-up** (regra aprovada 2026-12-21): grade, linha/seta,
+   pop-up de demonstração 2–3 s com borda visível. Mecanismo e comparativo.
+2. **Documentário/Vox em código**: colagem, mapa, foto licenciada, quadro de
+   evidências, câmera contínua, fato com fonte aprovado antes de desenhar.
+3. **Whiteboard pessoa realista**: nunca palitinho, nunca texto sobre rosto,
+   só com nota dez dele; gargalo é mão humana com rig.
+4. **Movimento articulado/esqueleto (FreeMoCap)**: vídeo dele vira captura
+   didática sem cota; técnica de exercício.
+
+Referência apenas (variação ocasional declarada, nunca padrão): pixel art
+(xikhar/pixelcore, MIT, luz calculada não pintada), PS2 em código
+(artemnovitckii `/ps2`, MIT; a sitcom PS2 do carrossel é sem licença e gasta
+crédito de imagem/vídeo — não é cota zero), palitinho (rig/timing; nilbuild/
+stick-scene é landing page, não Reel narrado), cinema 3D no navegador
+(michaelheina/threejs-cinematic-skill-for-agents, MIT, GPU/render pesado no
+Antigravity), templates cinematográficos de site (Motionsites-AI, licença
+mista e biblioteca paga — só receitas/QA), explainer histórico em colagem
+(case-file-story sem licença: só método geral, nunca copiar kit/cenas).
+Descartado: limpador de bloatware Android (fora de escopo, aparelho real).
+
+Repos MIT auditados: artemnovitckii/claude-animation-skills (~15 estilos,
+spec JSON → template → HyperFrames), charlie947/motion-graphics-skills
+(vox-explainer; fato antes do desenho, gancho em 3 s, QA de frame do meio),
+Moh4696/cinematic-skill (Python+Skia, câmera sobre evidências, crédito de
+foto registrado; `curl | bash` proibido sem ler). Método comum absorvido:
+spec por cena sincronizada à narração, render determinístico, consistência
+por ficha, licença registrada por asset, QA com folha de contato e área
+segura. Instalador de terceiro nunca no escuro; render pesado/GPU/voz local
+no Antigravity com prompt em arquivo. Skill local satélite:
+`montanha_estilos_animacao_codigo`.
