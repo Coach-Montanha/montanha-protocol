@@ -40,6 +40,9 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 - Submissão de propostas, produtos e decisões arquiteturais a uma banca de 7 personas críticas — ou **100 clientes sintéticos** com perfis e orçamentos distintos (`Founder Skill`) — para identificar pontos cegos antes do lançamento.
 - **Higiene de Prompt & Spec-First (`Spec Kit`, `Will Steuk`)**: Nunca acumular regras contraditórias em prompts longos (cada regra conflitante derruba precisão lógica); especificar requisitos antes de codar e testar a cada mudança.
 - **Loop Auto-Corretivo (Karpathy / `Our Free Model`)**: Entregar objetivo fechado para que o agente revise as próprias saídas e corrija falhas em rodadas iterativas; usar agregadores open-source (`Our Free Model`) para alternância automática entre provedores gratuitos sem interromper o loop.
+- **Revisão Cega (*Blind Review*) & Catálogo `agency-agents` (`msitarzewski/agency-agents`, MIT)**:
+  - O revisor somente-leitura **nunca** vê o raciocínio do produtor (evita viés de confirmação); retorna apenas *aprovado / reprovado com motivo / escalar para humano*.
+  - Ao usar `agency-agents` (283 agentes MIT), travar o `Agents Orchestrator` em máx. **3 tentativas** por tarefa e instruir o `Reality Checker` a capturar `npx playwright screenshot` em `390px` e `1440px` (nunca `./qa-playwright-capture.sh`).
 - **Modo Professor (`/output-style learning`)**: Quando o objetivo for aprender, o agente faz o boilerplate e delega o núcleo lógico ao usuário para revisão ativa.
 
 ### 5. Explicabilidade Profunda / Caixa de Vidro (`xai`)
@@ -47,6 +50,7 @@ Funde oficialmente **11 skills satélites**: `paperclip-ai`, `godmode`, `free-ll
 
 ### 6. Agentes Proativos & Gateway Multi-Canal (`hermes-agent` `v1.0.4`, `configurar-assistente-telegram`, `agendar-rotinas-assistente`)
 - Criação de assistentes conectados ao WhatsApp, Telegram, Google Calendar e e-mail com loop fechado de aprendizado, memória curada pelo agente e rotinas agendadas proativas.
+- **Limites Reais (`Hermes` + `Ollama` + `Composio`)**: Tool-calling local confiável exige ~32 GB RAM (8 GB falha em ferramentas); preferir **Telegram** (oficial, zero banimento) ou **API Oficial Meta** em vez de emulação não oficial de WhatsApp Web.
 
 ---
 

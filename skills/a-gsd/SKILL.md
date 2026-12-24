@@ -32,7 +32,7 @@ Funde oficialmente **14 skills satélites**: `gsd`, `gsd-core`, `superpowers`, `
    - Executa a suíte de testes e typecheck comprovando código de saída 0.
    - Aplica `deepeval` para aferição matemática de fidelidade, relevância e zero alucinação em outputs inteligentes.
 5. **Fase 5 — Validate & Sincronização**:
-   - Atualiza o Memory Bank e registra decisões no cofre Obsidian.
+   - Atualiza o Memory Bank, registra decisões no cofre Obsidian e aplica **Corrigir a Página, Não o Caso**: se uma etapa falhou, editar a instrução/SOP (antes/depois) com checagem de regressão em vez de remendar só no chat.
 
 ### 🛡️ Travas Anti-Chute & Hard Rules (`Project Blueprint` — absorvido)
 - **Marcadores Explícitos Pré-Código**: Lacunas críticas (auth, dados sensíveis, pagamento, compliance, backup) devem ser marcadas com `[NEEDS CLARIFICATION: <pergunta>]` e padrões assumidos com `[ASSUMPTION: <regra>]` antes da Fase 3 — proibido chutar requisito crítico em silêncio.

@@ -25,6 +25,7 @@ Funde oficialmente **7 skills satélites**: `deep-tutor`, `criar-tutor-idioma`, 
    - Transforma livros, PDFs e manuais técnicos em sessões interativas de perguntas e respostas com recuperação ativa da memória (*active recall*) e repetição espaçada.
 2. **Treinamento Imersivo de Idiomas (`criar-tutor-idioma`)**:
    - Conversação contextualizada simulando situações reais (viagens, conferências internacionais, atendimento a alunos estrangeiros) com correções fonéticas e gramaticais imediatas.
+   - *App Tutor 5 Abas (custo zero)*: `CONVERSA` (correção 1 linha), `CENARIO`, `ALFABETO`, `CARTOES` e `DESTRINCHAR` (análise palavra por palavra) usando **Browser Speech API nativa** sem chaves/custos externos.
 3. **Documentários Técnicos Interativos (`papermorph`)**:
    - Transforma relatórios e artigos densos em visualizações didáticas no navegador.
 4. **Ilustrações Técnicas Isométricas Interativas (`wheresryan22/anatomy`)**:
