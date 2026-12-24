@@ -152,3 +152,62 @@ Limite honesto: render em código não substitui take realista quando o conteúd
 - **Fontes**: preferência por fontes livres do Google Fonts com licença conferida — Bebas Neue, Inter, Space Grotesk, Playfair Display e Montserrat são gratuitas também para uso comercial (conferir a licença de cada uma ao adotar, como na tabela da §14). **Alerta**: fonte paga para uso comercial (ex.: PP Mori) não entra em vídeo, capa ou carrossel do Coach sem licença comprada e registrada — na dúvida, troca-se pela equivalente livre.
 - **Aplicação por formato**: blueprint e infográfico em código — gráfico, contador e anotação entram com o easing padrão e stagger de 0,1s, blur só na varredura; whiteboard — sublinhado e círculo seguem o mesmo easing no ritmo da fala, sem blur sobre a escrita; SVideo e motion de texto — palavra e número-chave com a curva padrão, som só do acervo próprio/procedural.
 - **QA**: cena fechada confere os quatro números — entrada em 0,5s com a curva padrão, stagger de 0,1s, blur só no rápido, som licenciado ou silêncio. Desvio só com função declarada (ex.: gancho mais rápido que 0,5s para segurar os 3 primeiros segundos), registrado na revisão de ritmo da §9.
+## 18. Personagem pixel art animado — boneco CC0 + restyle por IA (auditado 2026-12-24)
+
+Fonte auditada somente leitura: `cayden970207/nb3-pixel-character-craft`
+(GitHub, criado 2026-12-13, v3.0.0 em 2026-12-18, 11 commits, autor único).
+Método parafraseado, sem copiar texto, arte ou prompts do projeto. Pixel art
+segue **referência arquivada** (§17) — esta seção registra a ferramenta
+candidata para quando o Coach chamar o formato, não um formato oficial novo.
+
+### Veredito da auditoria
+
+- **Licença dupla, com uma ressalva**: o arquivo `LICENSE` do repo declara
+  CC0 1.0 para `mannequins/` e `samples/` (bonecos e amostras: uso comercial
+  livre, sem atribuição) e MIT para `tools/`, `viewer/` e documentação. O
+  README afirma CC0 também para `starters/` (modelos de estilo), mas a pasta
+  **não consta no texto do `LICENSE`** — antes de usar um starter em produto
+  vendido, registrar a divergência e preferir boneco CC0 + visual próprio.
+  O GitHub classifica a licença como "Other" justamente por ser dupla.
+- **Dependência real de geração externa**: o boneco anda sozinho, mas o
+  visual do personagem nasce de restyle em gerador de imagem (o projeto é
+  desenhado para o Nano Banana 3, do Google). Sem gerador, só há boneco cinza.
+  Orçamento do método: 1 chamada p/ lateral, 3 p/ cima-baixo 4 direções,
+  5 p/ isométrico 8 direções (o resto é espelhamento automático), mais
+  1 chamada de desenho do personagem. Conta/créditos do Google são custo e
+  limite de quem roda no notebook; **aqui no Muse, a geração interna de
+  imagem substitui essa etapa** — mesma lógica, sem conta externa, respeitando
+  a cota de geração e o protocolo assertivo.
+- **O que roda sem gerador**: os 6 scripts Python locais (extração da folha,
+  espelhamento/montagem, estabilização e QC de marcha, geradores de boneco)
+  dependem só de Pillow + NumPy via `uv`; o visualizador é HTML local.
+- **Segurança**: busca no código não achou rede, subprocesso, `eval` nem
+  socket — scripts locais de imagem, sem chamada externa. Risco residual é o
+  de qualquer repo novo de autor único: instalar por clone fixado num commit
+  conferido, nunca atualização automática cega.
+- **Manutenção**: repo de 11 dias na auditoria, ritmo alto (v1→v3 em 5 dias),
+  autor único, sem releases formais. Promissor, não consolidado: tratar como
+  candidato, reauditar antes de virar dependência de produto.
+- **Qualidade/limites**: bonecos procedurais com IK de 2 ossos, cabeça
+  estável e QC de marcha declarado; arquétipos 32/48/64/128 px, lateral,
+  cima-baixo 4 direções, isométrico 8 direções e quadrúpedes. Limite honesto:
+  a folha final depende da fidelidade do gerador ao boneco — vazamento de
+  fundo, tremida de cabeça e membro trocado são falhas conhecidas do método,
+  com estabilizador e porta de piloto (1 direção aprovada antes do lote).
+  Espelhar direção economiza geração, mas personagem assimétrico (logo,
+  acessório de um lado só) quebra no espelho.
+
+### Uso no ecossistema do Coach
+
+- **Jogo da landing page e DOOM**: personagem do Coach andando/correndo em
+  sprite de verdade, sem desenhar frame a frame; folha exportável p/ Phaser
+  (web) e, se um dia sair da web, Godot/Unity/RPG Maker com pivô documentado.
+- **Avatar animado e SVideo pixel**: ciclo curto reaproveitável como cena,
+  sempre como referência até o Coach oficializar; easing/stagger da §16 e
+  sincronia da §11 continuam valendo.
+- **Fluxo padrão adaptado**: escolher arquétipo/perspectiva → gerar visual
+  (interno aqui; Nano Banana só no notebook, com custo declarado antes) →
+  piloto de 1 direção aprovado pelo Coach → lote das direções canônicas →
+  extração + espelhamento + QC de marcha → folha + metadados no repo do jogo.
+- **Descartes**: isca de comentário, promessa de venda de sprite/pacote e
+  qualquer uso de starter em produto sem resolver a ressalva de licença.
