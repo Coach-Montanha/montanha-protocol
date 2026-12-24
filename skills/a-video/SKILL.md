@@ -152,3 +152,113 @@ Limite honesto: render em código não substitui take realista quando o conteúd
 - **Fontes**: preferência por fontes livres do Google Fonts com licença conferida — Bebas Neue, Inter, Space Grotesk, Playfair Display e Montserrat são gratuitas também para uso comercial (conferir a licença de cada uma ao adotar, como na tabela da §14). **Alerta**: fonte paga para uso comercial (ex.: PP Mori) não entra em vídeo, capa ou carrossel do Coach sem licença comprada e registrada — na dúvida, troca-se pela equivalente livre.
 - **Aplicação por formato**: blueprint e infográfico em código — gráfico, contador e anotação entram com o easing padrão e stagger de 0,1s, blur só na varredura; whiteboard — sublinhado e círculo seguem o mesmo easing no ritmo da fala, sem blur sobre a escrita; SVideo e motion de texto — palavra e número-chave com a curva padrão, som só do acervo próprio/procedural.
 - **QA**: cena fechada confere os quatro números — entrada em 0,5s com a curva padrão, stagger de 0,1s, blur só no rápido, som licenciado ou silêncio. Desvio só com função declarada (ex.: gancho mais rápido que 0,5s para segurar os 3 primeiros segundos), registrado na revisão de ritmo da §9.
+
+## 17. Formatos oficiais de SVideo e referências de animação em código (absorvido 2026-12-23)
+
+Fonte: carrossel @davision.eth (8 skills gratuitas do Claude), auditoria
+somente leitura dos repos reais, método parafraseado sem copiar texto, arte,
+elenco ou nome de sistema alheio. Ordem do Coach: oficializar apenas 2–4
+formatos de produção de SVideo; todo o resto é referência, não formato.
+Candidatos a oficializar (escolha final dele, não fechar por ele):
+
+1. **Blueprint com pop-up** (regra aprovada 2026-12-21): grade, linha/seta,
+   pop-up de demonstração 2–3 s com borda visível. Mecanismo e comparativo.
+2. **Dossiê Montanha** (documentário em código) e **Quadro de Evidências**
+   (cinema de evidências): colagem, mapa, foto licenciada, quadro com fios,
+   câmera contínua, fato com fonte aprovado antes de desenhar. (Oficiais
+   desde 2026-12-23, ver fechamento desta seção.)
+3. **Whiteboard pessoa realista**: nunca palitinho, nunca texto sobre rosto,
+   só com nota dez dele; gargalo é mão humana com rig.
+4. **Movimento articulado/esqueleto (FreeMoCap)**: vídeo dele vira captura
+   didática sem cota; técnica de exercício.
+
+Referência apenas (variação ocasional declarada, nunca padrão): pixel art
+(xikhar/pixelcore, MIT, luz calculada não pintada), PS2 em código
+(artemnovitckii `/ps2`, MIT; a sitcom PS2 do carrossel é sem licença e gasta
+crédito de imagem/vídeo — não é cota zero), palitinho (rig/timing; nilbuild/
+stick-scene é landing page, não Reel narrado), cinema 3D no navegador
+(michaelheina/threejs-cinematic-skill-for-agents, MIT, GPU/render pesado no
+Antigravity), templates cinematográficos de site (Motionsites-AI, licença
+mista e biblioteca paga — só receitas/QA), explainer histórico em colagem
+(case-file-story sem licença: só método geral, nunca copiar kit/cenas).
+Descartado: limpador de bloatware Android (fora de escopo, aparelho real).
+
+Repos MIT auditados: artemnovitckii/claude-animation-skills (~15 estilos,
+spec JSON → template → HyperFrames), charlie947/motion-graphics-skills
+(vox-explainer; fato antes do desenho, gancho em 3 s, QA de frame do meio),
+Moh4696/cinematic-skill (Python+Skia, câmera sobre evidências, crédito de
+foto registrado; `curl | bash` proibido sem ler). Método comum absorvido:
+spec por cena sincronizada à narração, render determinístico, consistência
+por ficha, licença registrada por asset, QA com folha de contato e área
+segura. Instalador de terceiro nunca no escuro; render pesado/GPU/voz local
+no Antigravity com prompt em arquivo. Skill local satélite:
+`montanha_estilos_animacao_codigo`.
+
+**Adendo 2026-12-23 (2ª leva, carrossel @gut1n; CTA "T31" por DM é isca,
+descartado declarado).** Auditoria somente leitura, nada instalado:
+lemomo-ai/lemo-opuscar (99 estilos) — código MIT, guias CC BY-NC 4.0 com
+permissão adicional só para fazer o próprio filme (comercial incluído),
+sem republicar guias adaptados; referência de catálogo/ficha de estilo,
+30–60 min e muitos tokens por filme, 3 estilos gastam gerador de imagem.
+ManimCommunity/manim (MIT) — ferramenta candidata do blueprint/
+documentário para gráfico/transformação precisa, cota zero.
+patch-gg/pixelfx (MIT, fonte da galeria fora do MIT) — referência pixel;
+absorve timing antecipação → congelamento no contato → recuperação e
+frame determinístico com seed. librosa (ISC) — absorver detecção de
+batida/onset para sincronizar corte e entrada à BGM licenciada (conferir
+Python ≥3.13 da branch principal). Vincentwei1021/video-shotcraft
+(Apache-2.0; Remotion com licença própria, SFX/BGM com licença por
+arquivo) — referência de receita por plano e curva de energia, não
+formato oficial. ahujasid/mcp-for-blender (GPL-3.0-or-later, Python
+arbitrário no Blender vivo, telemetria e integrações pagas) e
+pmndrs/react-three-rapier (MIT, física WASM) — só Antigravity/notebook,
+cena 3D/física ocasional, nunca formato oficial nem dado de aluno.
+Detalhe na skill local `montanha_estilos_animacao_codigo`.
+
+**Formatos oficiais aprovados pelo Coach em 2026-12-23** (viu os exemplos
+de 30 s de cada estilo e aprovou dois, "muito bons"; nomes oficiais dele,
+sem "Vox" e sem "Ecossistema Montanha"):
+
+1. **Dossiê Montanha** (documentário em código) — porquê: colagem editorial
+   com câmera contínua sobre um mundo único carrega fato com fonte sem
+   virar slide. Função editorial: estudo, história e autoridade — o que a
+   evidência diz e por que importa, com mapa, foto licenciada, cartões e
+   contador, fato aprovado antes de desenhar.
+2. **Quadro de Evidências** (cinema de evidências) — porquê: quadro com
+   fios ligando cartões e dolly/pan com parallax mostra a investigação se
+   montando peça a peça. Função editorial: montar o caso diante do aluno —
+   evidências que se conectam até a conclusão dele, contador de evidências.
+
+3. **Infográfico dourado** (modelo 1) e **infográfico claro** (modelo 2) —
+   efetivados por ele em 2026-12-23 ("ótimos também, efetive eles"): peças/
+   barras que se constroem com contador acumulado; dourado × claro é escolha
+   de identidade/legibilidade, não de conteúdo.
+4. **Artigo em código** — efetivado por ele em 2026-12-23: tudo que é dito
+   aparece palavra a palavra em sincronia com a narração, diagrama por ideia,
+   referência resumida na tela (autores, título, ano, sem DOI).
+
+**Motor principal de movimento: FreeMoCap (decisão de 2026-12-23).** Pessoa
+em treinamento não é renderizada nem gerada; todo movimento humano de
+exercício vem da captura do vídeo real do Coach (esqueleto, ângulos e
+trajetória didáticos, sem cota). Nenhum formato oficial depende de gerar
+pessoa se movimentando. Ângulo 2D é leitura do movimento, não medida clínica.
+
+Blueprint com pop-up e whiteboard pessoa realista estão em **melhoria focada**
+por ordem dele em 2026-12-23 ("focar em melhorar ambos para produzir
+qualidade"), com provas v2 de 30 s — ainda não efetivados; whiteboard só com
+nota dez dele, gargalo segue mão humana realista com rig. Pixel art, PS2,
+palitinho e site cinematográfico ficam arquivados como referência para
+necessidade futura: referência, não formato oficial; uso só com decisão
+declarada do Coach; palitinho nunca no whiteboard.
+
+**Atualização 2026-12-24 — blueprint v2 e whiteboard v2 salvos para uso
+futuro** (ordem do Coach: não produzir v3 agora; retomar só quando ele
+chamar). Composição mista aprovada em princípio: o blueprint recebe como
+camadas sobre a prancha vídeo real, foto, imagem sem fundo, gráfico e
+SVideo do FreeMoCap (pop-up pode ser a execução real com cota/seta por
+cima; recorte sem fundo pede fundo limpo na gravação); o whiteboard tem a
+mão só escrevendo os textos e apresentando/circulando/sublinhando as peças
+(imagem sem fundo, gráfico, FreeMoCap), sem desenhar corpo — gargalo
+restante é a mão humana com rig, sincronia mão × peça quadro a quadro,
+nunca palitinho, só com nota dez dele. Provas v2 de 30 s arquivadas no
+Muse em `workspace/your_files/blueprint-whiteboard-v2/`.
