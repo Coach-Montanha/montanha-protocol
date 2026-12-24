@@ -35,3 +35,30 @@ Funde oficialmente **13 skills satélites**: `healing`, `debugging-and-error-rec
    - Subagente somente-leitura audita o diff final para garantir que nenhum efeito colateral foi introduzido.
 6. **A.A.R. (*After-Action Review* — Imunização Pós-Sessão Longa)**:
    - Ao concluir sessões complexas/longas, responder objetivamente: *(1) O que aconteceu? (2) O que deveria ter acontecido? (3) Onde esteve a diferença? (4) O que fazer melhor na próxima missão?* e registrar a regra definitiva em `AGENTS.md` / `CLAUDE.md` (via `/learn` / `headroom learn`).
+---
+
+## Enxame de agentes testadores (absorvido 2026-12-23, avaliado)
+
+Método de teste exploratório por enxame, adaptado por engenharia reversa do método do mobile-agent-testers (pierridotite/mobile-agent-testers, MIT — método, não código nem texto) ao que já existe no ecossistema: subagentes, navegador, Antigravity, conectores. Agnóstico de modelo: qualquer IA que orquestre agentes e subagentes executa com os mesmos papéis e relatório. Satélite local no Muse: `montanha_enxame_testes`. Não substitui teste escrito de pagamento, login e integridade de dado.
+
+**Papéis:** orquestrador (monta matriz, distribui, controla teto, entrega relatório; não testa a própria fatia); exploradores por persona com brief próprio; verificador cego (reproduz achado grave sem o raciocínio de quem achou); relator (deduplica, classifica, declara não coberto).
+
+**Personas padrão:** Coach no iPad (uma mão, pressa); aluno no telefone (tela pequena, primeira vez); fonte grande no máximo; tela pequena/aparelho antigo; usuário novo (cadastro, tela vazia); administrador — incluindo o caminho proibido: aluno tentando área do Coach tem de ser barrado.
+
+**Matriz de cobertura:** rotas/telas × botões e ações × estados (vazio, carregando, erro, sem permissão, dado cheio) × personas. Inventário de botões sai do código ou da tela real. Célula sem dono é buraco declarado. Todo botão da fatia é apertado ao menos uma vez, incluindo cancelar e voltar; o que não se pode apertar com segurança entra nos não testados com motivo.
+
+**Exploração:** roteiro dirigido primeiro (objetivo pelo caminho esperado, anotando fricção), depois exploração livre (voltar no meio, clique duplo, campo vazio, valor absurdo, girar tela, sessão expirada).
+
+**Evidência obrigatória:** captura ou registro salvo, passos exatos, persona e tela, esperado × obtido, rota e botão. Achado sem evidência não entra.
+
+**Severidade:** crítica (quebra fluxo, perde ou vaza dado, acesso indevido, cobra errado); alta (funcionalidade importante inacessível para uma persona); média (fricção com contorno); baixa (cosmético).
+
+**Deduplicação e verificação:** mesmo defeito de várias personas é um achado com todas as evidências; verificador cego reproduz crítica e alta; divergência vira reteste dirigido.
+
+**Teto e parada:** declarar antes agentes em paralelo (padrão econômico 4–6), tempo por explorador e teto de custo. Para quando a matriz fechar ou dois exploradores seguidos não acharem nada novo na fatia. Crítico de segurança ou perda de dado para a rodada e sobe para Coach.
+
+**Segurança inegociável:** nunca dado real de aluno, nunca conta de administrador em rodada pública — conta de demonstração e massa falsa. Ambiente de teste antes de produção; produção só leitura salvo ordem explícita. Nenhuma ação destrutiva, pagamento, envio ou exclusão sem aprovação nomeada. Credencial de teste fora de relatório e captura.
+
+**Relatório:** críticas/altas verificadas com evidência; médias/baixas por tela; cobertura com o não testado e o motivo; custo, tempo, agentes e regra de parada; próximo passo por achado grave.
+
+**Disparo:** "Enxame de testes no projeto X: todas as funcionalidades e botões, personas padrão, conta de demonstração, relatório priorizado com cobertura declarada."
