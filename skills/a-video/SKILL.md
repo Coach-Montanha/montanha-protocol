@@ -229,9 +229,24 @@ sem "Vox" e sem "Ecossistema Montanha"):
    montando peça a peça. Função editorial: montar o caso diante do aluno —
    evidências que se conectam até a conclusão dele, contador de evidências.
 
-Blueprint com pop-up, esqueleto (FreeMoCap) e whiteboard pessoa realista
-seguem **candidatos em análise** na filtragem dele com exemplos de 30 s —
-nem oficiais, nem descartados, até ele decidir. Pixel art, PS2, palitinho
-e site cinematográfico ficam arquivados como referência para necessidade
-futura: referência, não formato oficial; uso só com decisão declarada do
-Coach; palitinho nunca no whiteboard.
+3. **Infográfico dourado** (modelo 1) e **infográfico claro** (modelo 2) —
+   efetivados por ele em 2026-12-23 ("ótimos também, efetive eles"): peças/
+   barras que se constroem com contador acumulado; dourado × claro é escolha
+   de identidade/legibilidade, não de conteúdo.
+4. **Artigo em código** — efetivado por ele em 2026-12-23: tudo que é dito
+   aparece palavra a palavra em sincronia com a narração, diagrama por ideia,
+   referência resumida na tela (autores, título, ano, sem DOI).
+
+**Motor principal de movimento: FreeMoCap (decisão de 2026-12-23).** Pessoa
+em treinamento não é renderizada nem gerada; todo movimento humano de
+exercício vem da captura do vídeo real do Coach (esqueleto, ângulos e
+trajetória didáticos, sem cota). Nenhum formato oficial depende de gerar
+pessoa se movimentando. Ângulo 2D é leitura do movimento, não medida clínica.
+
+Blueprint com pop-up e whiteboard pessoa realista estão em **melhoria focada**
+por ordem dele em 2026-12-23 ("focar em melhorar ambos para produzir
+qualidade"), com provas v2 de 30 s — ainda não efetivados; whiteboard só com
+nota dez dele, gargalo segue mão humana realista com rig. Pixel art, PS2,
+palitinho e site cinematográfico ficam arquivados como referência para
+necessidade futura: referência, não formato oficial; uso só com decisão
+declarada do Coach; palitinho nunca no whiteboard.
