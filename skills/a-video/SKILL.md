@@ -250,3 +250,15 @@ nota dez dele, gargalo segue mão humana realista com rig. Pixel art, PS2,
 palitinho e site cinematográfico ficam arquivados como referência para
 necessidade futura: referência, não formato oficial; uso só com decisão
 declarada do Coach; palitinho nunca no whiteboard.
+
+**Atualização 2026-12-24 — blueprint v2 e whiteboard v2 salvos para uso
+futuro** (ordem do Coach: não produzir v3 agora; retomar só quando ele
+chamar). Composição mista aprovada em princípio: o blueprint recebe como
+camadas sobre a prancha vídeo real, foto, imagem sem fundo, gráfico e
+SVideo do FreeMoCap (pop-up pode ser a execução real com cota/seta por
+cima; recorte sem fundo pede fundo limpo na gravação); o whiteboard tem a
+mão só escrevendo os textos e apresentando/circulando/sublinhando as peças
+(imagem sem fundo, gráfico, FreeMoCap), sem desenhar corpo — gargalo
+restante é a mão humana com rig, sincronia mão × peça quadro a quadro,
+nunca palitinho, só com nota dez dele. Provas v2 de 30 s arquivadas no
+Muse em `workspace/your_files/blueprint-whiteboard-v2/`.
