@@ -12,7 +12,7 @@ Funde oficialmente **8 skills satélites**: `obsidian-flow`, `obsidian-cli`, `ob
 
 ## ⚡ Motor `@eco` & Gatilho Automático Permanente
 - **Knowledge Sync Silencioso**: Sempre que o motor `@eco` estiver ativo e uma tarefa gerar decisões arquiteturais, especificações, atas de reunião ou novas skills, o `/a-obsidian` é disparado automaticamente para persistir os arquivos no cofre e atualizar os índices (`INDICE_MESTRE_SKILLS.md` e `Hubs-Consolidados.md`) com sincronização Git.
-- **Auditoria Determinística (`manutencao-os`)**: Rodar `python "C:\Users\Administrator\.gemini\config\skills\manutencao-os\scripts\audit.py" "c:\Users\Administrator\Documents\Projetos\Obsidian-Cofre-Montanha"` mensalmente ou após grandes mudanças para detectar links quebrados, notas órfãs e inconsistências respeitando as convenções do próprio cofre.
+- **Auditoria Determinística (`manutencao-os`)**: Rodar `python "C:\Users\Administrator\.gemini\config\skills_arquivo\manutencao-os\scripts\audit.py" "c:\Users\Administrator\Documents\Projetos\Obsidian-Cofre-Montanha"` mensalmente ou após grandes mudanças para detectar links quebrados, notas órfãs e inconsistências respeitando as convenções do próprio cofre.
 - **Estruturação & Rituais (`os-builder`)**: Uso de `brain.py` (índice/busca determinística) e rituais (`/abrir`, `/capturar`, `/decidir`, `/fechar`, `/revisar`) para manter o cofre vivo e barato de ler.
 
 ---
