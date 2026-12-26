@@ -67,8 +67,10 @@ Funde oficialmente **11 skills satélites**: `esteira-30-dias-conteudo`, `esteir
 - **Eixos (`sou / faço / vendo` × `ensino / defendo / mostro`)**: Classificar toda pauta antes de produzir e priorizar o quadrante ★ **`o que eu faço × mostro`** (processo real rodando com decisões visíveis na tela, nunca encenado).
 - **Guardrails**: Consentimento obrigatório de aluno, sem promessa garantida e sem citar "Ecossistema Montanha" no post. Guia completo em `skills/a-matriz-confianca/SKILL.md`.
 
-### 10. Padrões Consolidados das Levas (§10–§28 — resumo operacional)
+### 10. Padrões Consolidados das Levas (§10–§30 — resumo operacional)
 - **Ideação & Ganchos:** Ideação em 4 partes; gancho triplo (visual + texto na tela + fala nos 2 primeiros segundos); categorias de gancho com contraste numérico exato; estrutura de vídeo curto em 8 blocos.
 - **Narrativa & Autoridade:** Experiência pessoal (`promessa → prova`) e tese-assinatura repetida em 7 ângulos; profundidade via 5 perguntas; 5 moldes de conteúdo de especialista (incl. *padrões × capacidades* e molde tabela).
 - **Stories & Evidência:** Sequência de 4 Stories de venda sem aparecer falando; alto esforço difícil de copiar; pirâmide de evidência com verificação obrigatória da fonte original.
-- **Histórico completo (§10–§28, fontes e itens descartados):** `references/historico-absorcoes.md`.
+- **Abertura de Caso (§29):** Resultado com número + pessoa específica + caminho ("[pessoa] saiu de [antes] para [depois], e tudo começou com [caminho]") e teste final de leitura do roteiro em voz alta; número verdadeiro, consentimento do aluno e sem forçar em pauta de ciência.
+- **Lâmina Animada de Carrossel (§30):** Cada lâmina é vídeo curto em loop (texto digitando, clipe embutido, elemento vivo), produzido em código sem cota; formato ocasional de método/passo a passo, sem substituir o carrossel intimista nem o formato X.
+- **Histórico completo (§10–§30, fontes e itens descartados):** `references/historico-absorcoes.md`.
