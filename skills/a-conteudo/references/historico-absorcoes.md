@@ -152,3 +152,39 @@
 - **Quando não usar**: pauta densa de ciência das 18h30 (referência e nuance pedem leitura parada e relível; animação atrapalha), confissão/história intimista (o carrossel normal escuro, serifada branco/dourado, é a casa desse tom), e qualquer lâmina cujo texto precise ser relido com calma. Animação sem função é enfeite: se o clipe embutido não mostra nada que a foto não mostraria, volta para imagem parada.
 - **Relação com os formatos existentes**: não substitui o carrossel normal intimista (padrão da grade, capa serifada) nem o formato X (texto com tensão sobre fundo claro, foto do Coach) — é um terceiro formato, com identidade própria e uso ocasional, para não banalizar o efeito. Capa segue legível e no padrão de reconhecimento da conta; novidade visual dentro da estrutura provada, sem trocar a estrutura. Threads: a primeira lâmina vira imagem clara e legível no primeiro post do fio, como nos demais formatos.
 - **Descartado com motivo**: copiar mascote/arte do autor, texto digitando sem parar legível (efeito que impede leitura), clipe embutido de pessoa gerada por IA (movimento vem de captura real, decisão de 2026-12-24) e usar o formato em toda pauta — repetição mata o destaque e cansa a leitura.
+
+## §31. Teste do batuque — QA de roteiro antes de gerar (2026-12-27)
+
+Aprovado pelo Coach em 2026-12-27, após análise quadro a quadro de dois
+vídeos enviados por ele. Método parafraseado; arte, paleta, mascote e isca
+de palavra-chave do autor descartados.
+
+- **O problema:** maldição do conhecimento — quem escreveu o roteiro ouve
+  a música inteira na cabeça e acha o texto claro; quem assiste pela
+  primeira vez ouve só as batidas. Referência do experimento: Newton,
+  1990, Stanford (dissertação sobre a maldição do conhecimento; quem
+  batucava previu que metade acertaria a música, acertaram 3 de 120).
+  Citar sempre com autor e ano conferidos — nunca "estudo de Stanford"
+  sem autor, e nunca número sem fonte primária localizada.
+- **Portão de QA obrigatório antes de gerar** (depois do teste de leitura
+  em voz alta da §29, antes de gastar cota ou renderizar):
+  1. **Caçar a palavra só sua:** varrer o roteiro atrás de jargão, sigla e
+     termo técnico que só quem treina/estuda conhece; cada um ou sai, ou
+     é explicado na primeira aparição em linguagem simples.
+  2. **Exemplo antes da regra:** conceito novo entra por exemplo concreto
+     da vida do aluno; a regra/formalização vem depois do exemplo, nunca
+     antes.
+  3. **Leitor frio:** passar o roteiro para uma IA (ou pessoa) ler como
+     quem não sabe nada do tema — criança de 12 anos como régua — e
+     apontar exatamente onde se perdeu, o que entendeu errado e qual
+     palavra travou. Reescrever os pontos apontados e repetir uma vez se
+     a perda foi estrutural.
+- **Critério de aprovação:** leitor frio consegue repetir a ideia central
+  e o próximo passo sem ajuda. Se não consegue, o roteiro não está
+  pronto — não é problema de edição, é de texto.
+- **Onde vale:** todo roteiro de Modelo 1, 2 e 3, carrossel denso e
+  legenda longa. Não substitui referência conferida, leitura em voz alta
+  nem QA visual; é o portão de compreensão que faltava entre eles.
+- **Descartado com motivo:** isca de comentar palavra-chave para receber
+  material, cartão de estudo ilegível/sem referência completa, paleta e
+  mascote do autor, metade da tela vazia com conteúdo pequeno.
