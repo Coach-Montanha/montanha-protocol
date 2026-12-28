@@ -69,3 +69,53 @@ Todos os modelos devem ser capazes de ser apresentados em **Reels, Stories e car
 - **Modelo 1:** o FMC entra como cartão vivo: esqueleto executando dentro do cartão, contador/gráfico alimentado pela métrica capturada (repetições, fase, ângulo, perda de velocidade), palavra emoldurada no momento da fase citada. Stories: quadro de movimento em loop curto com a métrica grande; carrossel: lâmina animada com o esqueleto e a leitura, frame inicial legível.
 - **Modelo 2:** blueprint com pop-up FMC de demonstração (2–3s) crescendo sobre a prancha com borda/fitas visíveis; ângulos ao vivo e gráfico do dado capturado na lâmina do artigo quando a pesquisa é sobre movimento. Stories/Reels e carrossel com a mesma lâmina de movimento.
 - **Modelo 3:** o movimento FMC acontece sobre o palco: esqueleto executando no ponto do mapa/corpo/linha do tempo que a câmera está visitando, trajetória desenhada no palco, métrica acendendo no elemento pregado correspondente. Stories: parada da câmera com o movimento em loop; carrossel: lâminas de fase (início, meio, fim) do mesmo movimento sobre o palco, com os ângulos de cada fase.
+
+### Linha do tempo de capítulos permanente — Modelo 1 (2026-12-27)
+
+Aprovado pelo Coach em 2026-12-27, após análise quadro a quadro de vídeo
+de motion em código enviado por ele. Recurso parafraseado; arte, paleta,
+mascote e isca do autor descartados.
+
+- **O que é:** cabeçalho de capítulo fixo no topo (nome da etapa atual) e
+  linha do tempo de progresso permanente na base da área segura, com os
+  capítulos da peça marcados e o atual aceso. O espectador sempre sabe
+  onde está, quanto falta e o que vem depois — sem precisar de corte.
+- **Regras:** capítulos nomeados pela etapa do argumento (não "parte 1");
+  progresso avança sincronizado com a narração, nunca como barra genérica
+  de tempo; dentro da área segura, sem cobrir legenda nem rosto; identidade
+  visual da casa (fundo claro pontilhado, cartões, palavra emoldurada) —
+  nada de importar paleta/ícone genérico do autor. Número gigante como
+  cena quando o dado é o ponto e checklist que acumula seguem valendo como
+  recursos do Modelo 1.
+- **Formatos:** Reels 1080×1920 com linha do tempo acima da legenda;
+  Stories com a mesma marcação respeitando topo/base da interface;
+  carrossel: capítulos viram índice na capa e marcador de etapa por lâmina.
+
+### Montagem paralela com placar — estrutura de história longa do Modelo 3 (2026-12-27)
+
+Aprovado pelo Coach em 2026-12-27, após análise quadro a quadro de vídeo
+anime "talento × disciplina" enviado por ele. Estrutura parafraseada;
+pipeline anime, personagem genérico e movimento falso descartados.
+
+- **O que é:** dois personagens em montagem paralela com código de cor
+  constante, hábitos contrastantes cena a cena, e um **placar numérico
+  como motor narrativo** (ex.: carga registrada subindo 145 → 150 → 162)
+  que o espectador acompanha até o desfecho. Terceiro personagem que lê a
+  pessoa (técnico/Coach) fecha a leitura — é o papel do Coach na peça.
+- **Execução obrigatória na casa:** personagens do Coach (ele e/ou aluno
+  com consentimento, ou figura da Análise 3D), movimento real via
+  FMC/Análise 3D — nunca pose a pose gerada com barra teleportando entre
+  fases, nunca anime genérico diluindo a marca. Díptico (duas fases do
+  mesmo movimento lado a lado) só com fases reais capturadas.
+- **Honestidade narrativa:** a imagem não pode contradizer a moral. Se o
+  placar mostra o talento ainda vencendo, a narração diz que a disciplina
+  fechou a distância e ganhou respeito — não promete o que o número
+  desmente. Número do placar só verdadeiro/conferível ou declarado como
+  ilustração; resultado de um não é promessa para outro.
+- **Estrutura de ~90s em atos:** apresentação dos dois e do placar inicial
+  → montagem paralela de hábitos → prova/competição com placar ao vivo →
+  leitura do Coach e fechamento. Palco contínuo do Modelo 3 continua
+  valendo: os dois lados da montagem pousam em lugares conhecidos do palco.
+- **Descartado com motivo:** pipeline anime (49 planos gerados custam cota
+  e o movimento é falso), personagem genérico, imagem ambígua que flerta
+  com doping, multidão borrada e erro de mão/anilha sem QA.
